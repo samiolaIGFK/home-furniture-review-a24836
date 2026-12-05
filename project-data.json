@@ -418,9 +418,132 @@
       "tour": 960,
       "dims": "MLS bonus 12 × 17 ft · height and exact identity unconfirmed",
       "keep": "An existing TV if useful; projector is a separate possible purchase.",
-      "intent": "Golf plus movies is the first-choice use. Test a clear swing zone first. A projector/impact-screen equipment allowance is selected; optional movie seating is separate.",
-      "open": "No fit approval yet. Test the separate flex room first with a specialist. Trackman iO DUO supports dual-handed bays as narrow as 10 ft, so width alone does not rule this out; depth, screen/enclosure, full driver swing from mat, fan/window protection and actual ceiling height remain decisive. Retain Elliott’s game room unless you choose a tradeoff.",
-      "frame": "0960s-flex-room.jpg"
+      "intent": "First-choice use: a shared golf and movie room. The $40,000 equipment allowance is split into eight selectable components. Keep movable movie seating outside the swing zone; seating and the room rug are separate choices.",
+      "open": "Survey the room, both-handed driver swings, ceiling fan, window protection, projector throw and circulation before choosing equipment. No measured fit is established. The diagram is an unmeasured equipment study.",
+      "frame": "0960s-flex-room.jpg",
+      "concept": "golf-flex-layout.svg",
+      "diagram": true,
+      "golfTags": [
+        [
+          "SG02",
+          38.2,
+          40.2
+        ],
+        [
+          "SG03",
+          37.6,
+          30.5
+        ],
+        [
+          "SG04",
+          38.2,
+          57.3
+        ],
+        [
+          "SG05",
+          48.4,
+          38
+        ],
+        [
+          "SG06",
+          12,
+          54.8
+        ],
+        [
+          "SG08",
+          60.7,
+          36.9
+        ],
+        [
+          "B01",
+          63,
+          78.5
+        ]
+      ],
+      "movieTags": [
+        [
+          "SG02",
+          38.2,
+          40.2
+        ],
+        [
+          "SG03",
+          37.6,
+          30.5
+        ],
+        [
+          "SG04",
+          38.2,
+          57.3
+        ],
+        [
+          "SG05",
+          48.4,
+          38
+        ],
+        [
+          "SG06",
+          12,
+          54.8
+        ],
+        [
+          "SG08",
+          60.7,
+          36.9
+        ],
+        [
+          "B01",
+          37.8,
+          82.9
+        ],
+        [
+          "B02",
+          27.8,
+          81.7
+        ],
+        [
+          "B03",
+          48.9,
+          88.5
+        ]
+      ],
+      "tags": [
+        [
+          "SG02",
+          38.2,
+          40.2
+        ],
+        [
+          "SG03",
+          37.6,
+          30.5
+        ],
+        [
+          "SG04",
+          38.2,
+          57.3
+        ],
+        [
+          "SG05",
+          48.4,
+          38
+        ],
+        [
+          "SG06",
+          12,
+          54.8
+        ],
+        [
+          "SG08",
+          60.7,
+          36.9
+        ],
+        [
+          "B01",
+          63,
+          78.5
+        ]
+      ]
     },
     {
       "id": "foyer",
@@ -1142,7 +1265,8 @@
       "category": "Furnishings",
       "basis": "Allowance",
       "rendered": false,
-      "optional": "cinema"
+      "optional": "cinema",
+      "visualReference": true
     },
     {
       "id": "B02",
@@ -1155,7 +1279,8 @@
       "category": "Furnishings",
       "basis": "Allowance",
       "rendered": false,
-      "optional": "cinema"
+      "optional": "cinema",
+      "visualReference": true
     },
     {
       "id": "B03",
@@ -1169,7 +1294,8 @@
       "basis": "Allowance",
       "rendered": false,
       "note": "Golf-package turf/mat is separate; do not overlap hitting area.",
-      "optional": "cinema"
+      "optional": "cinema",
+      "visualReference": true
     },
     {
       "id": "F05",
@@ -1400,7 +1526,8 @@
       "category": "Finishing",
       "basis": "Allowance",
       "rendered": false,
-      "note": "Whole-house allowance, including bedroom privacy/blackout. Subject to measured openings, controls and quotes; do not duplicate in room budgets."
+      "note": "Whole-house allowance, including bedroom privacy/blackout. Subject to measured openings, controls and quotes; do not duplicate in room budgets.",
+      "optional": "windows"
     },
     {
       "id": "A01",
@@ -1452,21 +1579,136 @@
       "category": "Professional fees",
       "basis": "Allowance",
       "rendered": false,
-      "note": "Optional paid professional support allowance, not a service quote or fee charged by this project."
+      "note": "Optional paid professional support allowance, not a service quote or fee charged by this project.",
+      "optional": "design"
     },
     {
-      "id": "SIM",
+      "id": "SG01",
       "room": "bonus",
-      "name": "Golf / projector / movie package",
+      "name": "Site survey, dual-handed swing test and layout",
       "qty": 1,
-      "unit": 40000,
-      "low": 25000,
-      "high": 70000,
+      "unit": 1500,
+      "low": 750,
+      "high": 2500,
       "category": "Specialty",
       "basis": "Allowance",
       "rendered": false,
       "optional": "golf",
-      "note": "Planning allowance only: launch monitor, enclosure/screen, impact protection, mat/turf, projector, computer, audio, installation. Vendor design and swing-clearance approval required. Movie seating already budgeted; no duplicate TVs."
+      "requiredForGolf": false,
+      "note": "Survey the actual room, ceiling fan, window, both swing envelopes and equipment locations before committing to installation. Survey can be selected on its own. Allocated from the existing $40,000 package, not a vendor quote.",
+      "visualReference": true
+    },
+    {
+      "id": "SG02",
+      "room": "bonus",
+      "name": "Launch monitor / tracking for right- and left-handed play",
+      "qty": 1,
+      "unit": 15000,
+      "low": 10000,
+      "high": 25000,
+      "category": "Specialty",
+      "basis": "Allowance",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Tracking-system allowance. Final mounting method and equipment must support both handednesses and the measured bay; no model or fit is approved. Allocated from the existing $40,000 package, not a vendor quote.",
+      "visualReference": true
+    },
+    {
+      "id": "SG03",
+      "room": "bonus",
+      "name": "Impact screen, enclosure and protective surfaces",
+      "qty": 1,
+      "unit": 6000,
+      "low": 4000,
+      "high": 10000,
+      "category": "Specialty",
+      "basis": "Allowance",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Includes an impact-rated screen/enclosure and local wall, ceiling and window protection as needed. This is separate from the optional whole-house window-treatment budget. Allocated from the existing $40,000 package, not a vendor quote.",
+      "visualReference": true
+    },
+    {
+      "id": "SG04",
+      "room": "bonus",
+      "name": "Hitting mat, stance surface and turf",
+      "qty": 1,
+      "unit": 2500,
+      "low": 1500,
+      "high": 4000,
+      "category": "Specialty",
+      "basis": "Allowance",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Allow for right- and left-handed hitting positions, a level stance surface and removable turf. Actual swing clearance remains unverified. Allocated from the existing $40,000 package, not a vendor quote.",
+      "visualReference": true
+    },
+    {
+      "id": "SG05",
+      "room": "bonus",
+      "name": "Projector, mount and projection allowance",
+      "qty": 1,
+      "unit": 4000,
+      "low": 2000,
+      "high": 7500,
+      "category": "Specialty",
+      "basis": "Allowance",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Shared golf/movie projector allowance. Throw distance, brightness, screen ratio and mounting must be designed together; no new TV purchase is budgeted. Allocated from the existing $40,000 package, not a vendor quote.",
+      "visualReference": true
+    },
+    {
+      "id": "SG06",
+      "room": "bonus",
+      "name": "Compatible computer, controls and first-year software",
+      "qty": 1,
+      "unit": 3000,
+      "low": 2000,
+      "high": 5500,
+      "category": "Specialty",
+      "basis": "Allowance",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Computer/control and first-year simulation software allowance. Compatibility depends on the final tracking system. Recurring subscriptions after year one are not included. Allocated from the existing $40,000 package, not a vendor quote.",
+      "visualReference": true
+    },
+    {
+      "id": "SG07",
+      "room": "bonus",
+      "name": "Simulator installation, wiring and calibration",
+      "qty": 1,
+      "unit": 6000,
+      "low": 4250,
+      "high": 12000,
+      "category": "Specialty",
+      "basis": "Allowance",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Simulator-specific installation, cabling, calibration and commissioning. Excludes major structural/electrical work. Does not duplicate the existing-TV mounting line or furniture delivery allowance. Allocated from the existing $40,000 package, not a vendor quote.",
+      "visualReference": true
+    },
+    {
+      "id": "SG08",
+      "room": "bonus",
+      "name": "Movie / simulator audio",
+      "qty": 1,
+      "unit": 2000,
+      "low": 500,
+      "high": 3500,
+      "category": "Specialty",
+      "basis": "Allowance",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": false,
+      "note": "Selectable audio allowance; can be omitted independently of the core golf equipment. Movable movie seating is budgeted separately. Allocated from the existing $40,000 package, not a vendor quote.",
+      "visualReference": true
     },
     {
       "id": "GYM",
@@ -1518,7 +1760,8 @@
     "design": true,
     "craft": false,
     "cinema": false,
-    "yoga": false
+    "yoga": false,
+    "windows": false
   },
   "notes": [
     "Preliminary planning allowances, not purchase approvals, vendor quotes or a final measured design.",
@@ -1529,7 +1772,9 @@
     "Design support is an optional cash reserve. Turning it off is available in the budget view.",
     "AI room views approximate product appearance and retain the photographed architecture as a visual reference. They are not dimensional fit verification.",
     "The Zillow scan and broker dimensions conflict; preserve both. No upstairs room dimension has been assigned solely by appearance.",
-    "Default scenario includes the higher-priority golf/projector allowance. Movie seating, yoga basics, exercise equipment, larger craft-table upgrade and island-stool replacement are separate optional scopes."
+    "Default scenario includes the higher-priority golf/projector components and excludes the optional $40,000 window-treatment allowance. Movie seating, yoga basics, exercise equipment, larger craft-table upgrade and island-stool replacement are separate optional scopes.",
+    "Every proposed new purchase can be checked or unchecked. Room images remain fixed concepts; unchecked pieces can remain pictured while their costs are excluded. Custom choices stay in the viewer's browser; Copy choices link carries the checked selection to family.",
+    "The former $40,000 golf package is replaced by eight component allowances totaling the same amount. Partial selections show missing core components; no package or room fit is approved."
   ],
   "alternates": [
     {
@@ -1563,11 +1808,58 @@
     "Dining: compare the value set shown with a larger/more substantial table and more generous chair options.",
     "Golf: specialist site measure of the separate flex room before committing to equipment or moving Elliott’s game room.",
     "Measure existing sofas, desk, beds and outdoor set, plus window openings and TV wall.",
-    "Confirm whether paid design/procurement help and new window treatments belong in your full project budget."
+    "Review the optional paid design support and window treatments; window treatments are excluded from the suggested plan."
   ],
   "sharing": {
     "requestedAudience": "Anyone with the link, view only",
     "hosting": "GitHub Pages",
     "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/"
+  },
+  "catalogVersion": "purchase-choices-2",
+  "selectionSchemaVersion": 2,
+  "optionGroups": [
+    {
+      "id": "windows",
+      "name": "Window treatments + installation",
+      "note": "$40,000 allowance · excluded by default"
+    },
+    {
+      "id": "golf",
+      "name": "Golf / projector components",
+      "note": "$40,000 full allowance · open the flex room to choose components"
+    },
+    {
+      "id": "cinema",
+      "name": "Movable movie seating / rug",
+      "note": "Separate from the golf equipment"
+    },
+    {
+      "id": "design",
+      "name": "Paid design / procurement support",
+      "note": "Optional professional support"
+    },
+    {
+      "id": "gym",
+      "name": "Exercise equipment upgrade"
+    },
+    {
+      "id": "yoga",
+      "name": "Yoga basics / storage"
+    },
+    {
+      "id": "craft",
+      "name": "Larger craft table & chairs"
+    },
+    {
+      "id": "stools",
+      "name": "Replace island stools if needed"
+    }
+  ],
+  "golfFit": {
+    "verified": false,
+    "room": "bonus",
+    "handedness": "Right- and left-handed",
+    "tallestPlayer": "Assumed 6 ft",
+    "note": "No measured upstairs room geometry or approved swing envelope. A selected equipment budget does not establish fit."
   }
 }
