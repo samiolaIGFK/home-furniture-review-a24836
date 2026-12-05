@@ -1536,7 +1536,7 @@
   ],
   "sharing": {
     "requestedAudience": "Anyone with the link, view only",
-    "nativePublisher": "Unavailable: Sites is not enabled in this workspace",
-    "status": "Preparing alternate hosting"
+    "hosting": "GitHub Pages",
+    "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/"
   }
 }
