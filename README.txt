@@ -23,3 +23,10 @@ Local continuation source is this folder. Do not edit only project-data.json and
 forget to rebuild index.html. Update the live site by pushing the rebuilt files.
 
 Sources and prompts are preserved in the project and linked from its footer.
+
+Elliott: Avengers removable wall graphics are added as E07, a $300 allowance
+including application. A retailer product photo and planned wall location are
+shown separately; the AI room rendering itself has not been revised.
+Direct room link: https://samiolaigfk.github.io/home-furniture-review-a24836/?room=elliott
+Budget cards now compare furnishings, full project before golf, and full project
+with golf/projector, with shared-cost inclusions stated below them.

@@ -21,7 +21,8 @@
     "sanna": "https://www.roomandboard.com/catalog/living/chairs/sanna-chair",
     "leighton": "https://www.arhaus.com/products/leighton-dining-table",
     "trackmanIO": "https://www.trackman.com/golf/launch-monitors/trackman-io",
-    "zillowGuidelines": "https://www.zillow.com/3d-home/guidelines/"
+    "zillowGuidelines": "https://www.zillow.com/3d-home/guidelines/",
+    "avengers": "https://www.homedepot.com/p/RoomMates-Avengers-Assemble-Personalization-Headboard-Peel-and-Stick-108-Piece-Wall-Decals-RMK2240GM/204265036"
   },
   "rooms": [
     {
@@ -244,7 +245,7 @@
       "inventory": "IMG_0841.jpg",
       "dims": "Video Bedroom 2 · MLS dimension match pending",
       "keep": "Wood bed, small wood nightstand; activity table, chairs and easel can move to the game room.",
-      "intent": "Reserve the bedroom shown as Bedroom 2 in the tour: its en-suite bath visibly has a tub/shower. Add durable storage and a reading/study corner that can grow with Elliott.",
+      "intent": "Reserve video Bedroom 2 and its adjoining tub/shower bath for Elliott. Keep his wood bed and nightstand, add durable storage and a study corner, and bring in colorful Avengers removable wall graphics above the desk, with an optional smaller hero above the bed.",
       "open": "Bathtub confirmed visually in tour Bathroom 2. Match this room to the upstairs plan and measure the sloped ceiling/window bench before choosing storage.",
       "concept": "elliott-concept.jpg",
       "frame": "0790s-elliott-bedroom-video-2.jpg",
@@ -283,8 +284,22 @@
           "KEEP",
           12,
           55
+        ],
+        [
+          "E07",
+          85,
+          27,
+          "planned wall graphics"
         ]
-      ]
+      ],
+      "wallTreatment": {
+        "item": "E07",
+        "title": "Avengers wall graphics",
+        "image": "https://images.thdstatic.com/productImages/e21b4f04-227a-44de-8815-e75f4e4ca6bb/svn/multi-roommates-wall-decals-rmk2240gm-64_600.jpg",
+        "url": "https://www.homedepot.com/p/RoomMates-Avengers-Assemble-Personalization-Headboard-Peel-and-Stick-108-Piece-Wall-Decals-RMK2240GM/204265036",
+        "placement": "Proposed placement: above the desk on the right wall; an additional smaller hero can go above the bed. Keep the bathroom opening, window and sloping ceiling clear.",
+        "note": "Retailer product photograph, shown separately from the room rendering. RoomMates Avengers Assemble set RMK2240GM is a style reference at $17.23; final decal sizes, combination and availability remain to be selected. The $300 project allowance covers graphics plus application."
+      }
     },
     {
       "id": "jessica",
@@ -899,6 +914,22 @@
       "category": "Furnishings",
       "basis": "Allowance",
       "rendered": true
+    },
+    {
+      "id": "E07",
+      "room": "elliott",
+      "name": "Avengers removable wall graphics + application",
+      "qty": 1,
+      "unit": 300,
+      "low": 100,
+      "high": 600,
+      "category": "Finishing",
+      "basis": "Allowance",
+      "rendered": false,
+      "visualReference": true,
+      "url": "https://www.homedepot.com/p/RoomMates-Avengers-Assemble-Personalization-Headboard-Peel-and-Stick-108-Piece-Wall-Decals-RMK2240GM/204265036",
+      "note": "$300 total allowance for a coordinated Avengers decal arrangement and application. Retailer style reference: RoomMates RMK2240GM, listed at $17.23 for one kit; that kit price is included within, not added to, the allowance. Final set, size and supplier remain open. The wall location is annotated in the concept; the decals are shown in a separate product reference.",
+      "productUrl": "https://images.thdstatic.com/productImages/e21b4f04-227a-44de-8815-e75f4e4ca6bb/svn/multi-roommates-wall-decals-rmk2240gm-64_600.jpg"
     },
     {
       "id": "J01",
