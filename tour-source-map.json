@@ -1,0 +1,167 @@
+{
+  "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+  "creator": "Selling Dallas — Sergio & Sheila Texas Real Estate",
+  "runtime": "18:45",
+  "identification": "Listing agents, verbatim specific listing description and 6,083 sq ft, facade, pool, kitchen and interiors visually matched against 2026 MLS 21379895 gallery.",
+  "frames": "Public YouTube storyboard, 320 x 180, 10-second cadence. Seek links give approximate time; adjacent screen changes may begin a few seconds earlier.",
+  "bedroom_numbering": "Labels are the video host’s numbering, not an assignment of the MLS bedroom dimensions.",
+  "first_floor_svg_source": "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg",
+  "first_floor_source_route": "6,083 sq ft Zillow listing with MLS 21379895 > Showcase > Floor plan preview, image source. The SVG labels first-floor rooms, stairs up, garage not shown. No individual ceiling heights.",
+  "dimension_qualification": "All dimensions approximate; Zillow 3D Home Guidelines https://www.zillow.com/3d-home/guidelines/ . Use MLS room figures as rough planning descriptions. Obtain independently measured / builder plans for procurement or installations.",
+  "frames_reviewed": [
+    {
+      "time": "0:00",
+      "seconds": 0,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=0s",
+      "review_frame": "0000s-facade.jpg",
+      "observation": "Front facade, trees and entry match MLS photos 1 to 4."
+    },
+    {
+      "time": "0:10",
+      "seconds": 10,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=10s",
+      "review_frame": "0010s-pool.jpg",
+      "observation": "Rear pool and rooflines match MLS photos 5 to 8."
+    },
+    {
+      "time": "5:00",
+      "seconds": 300,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=300s",
+      "review_frame": "0300s-living-to-glass.jpg",
+      "observation": "Living room view toward pool glazing, with fireplace right."
+    },
+    {
+      "time": "5:10",
+      "seconds": 310,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=310s",
+      "review_frame": "0310s-living-alternate-tv-wall.jpg",
+      "observation": "Visible solid perpendicular wall carries large colorful art over a narrow console, to the right of the fireplace as a viewer faces the fireplace. An eye-level TV here is a proposal, conditional on glare, sitting distance, power, blocking and routing."
+    },
+    {
+      "time": "12:00",
+      "seconds": 720,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=720s",
+      "review_frame": "0720s-upper-stairs.jpg",
+      "observation": "Wood stairs leading up with lateral natural light."
+    },
+    {
+      "time": "12:10",
+      "seconds": 730,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=730s",
+      "review_frame": "0730s-game-room-green-panel.jpg",
+      "observation": "On-screen Game Room label. Deep green vertically paneled long wall, large dropped woven shade, raised opening up a few steps."
+    },
+    {
+      "time": "12:20",
+      "seconds": 740,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=740s",
+      "review_frame": "0740s-game-room-windows.jpg",
+      "observation": "Two dormer windows at far end, sloping transitions at windows, green feature wall. Clear ceiling height unknown."
+    },
+    {
+      "time": "12:30",
+      "seconds": 750,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=750s",
+      "review_frame": "0750s-game-room-powder.jpg",
+      "observation": "On-screen Powder Bathroom 2 label, patterned wall and round mirror."
+    },
+    {
+      "time": "13:10",
+      "seconds": 790,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=790s",
+      "review_frame": "0790s-elliott-bedroom-video-2.jpg",
+      "observation": "On-screen Bedroom 2 label. Wide dormer window above built-in seat and sloped flanks, door into bright bath to right of seat."
+    },
+    {
+      "time": "13:20",
+      "seconds": 800,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=800s",
+      "review_frame": "0800s-elliott-bedroom-bath-door.jpg",
+      "observation": "Room-to-bath doorway in same tour sequence."
+    },
+    {
+      "time": "13:30",
+      "seconds": 810,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=810s",
+      "review_frame": "0810s-elliott-bath-vanity.jpg",
+      "observation": "On-screen Bathroom 2 label. Window next to blue-gray vanity and brass-framed mirror. MLS gallery image 32 matches."
+    },
+    {
+      "time": "13:40",
+      "seconds": 820,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=820s",
+      "review_frame": "0820s-elliott-alcove-bathtub.jpg",
+      "observation": "White alcove bathtub with wall controls/spout below vertical tile and a niche. High-confidence tub room paired with video Bedroom 2. MLS bedroom dimension remains unassigned."
+    },
+    {
+      "time": "14:00",
+      "seconds": 840,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=840s",
+      "review_frame": "0840s-next-bedroom-window-seat.jpg",
+      "observation": "Another upstairs bedroom also has a dormer/window bench. That feature alone does not identify Elliott’s room."
+    },
+    {
+      "time": "14:10",
+      "seconds": 850,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=850s",
+      "review_frame": "0850s-bathroom-3-shower.jpg",
+      "observation": "On-screen Bathroom 3 label on a glazed shower."
+    },
+    {
+      "time": "14:30",
+      "seconds": 870,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=870s",
+      "review_frame": "0870s-bedroom-black-fan.jpg",
+      "observation": "Second window-bench room has a black ceiling fan and dark bench base."
+    },
+    {
+      "time": "14:50",
+      "seconds": 890,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=890s",
+      "review_frame": "0890s-bedroom-4.jpg",
+      "observation": "On-screen Bedroom 4 label, wood floors and adjacent bath visible."
+    },
+    {
+      "time": "15:00",
+      "seconds": 900,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=900s",
+      "review_frame": "0900s-bathroom-4.jpg",
+      "observation": "On-screen Bathroom 4 label. Rounded drawer fronts on a timber/white vanity match MLS gallery image 33."
+    },
+    {
+      "time": "15:20",
+      "seconds": 920,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=920s",
+      "review_frame": "0920s-bathroom-4-shower.jpg",
+      "observation": "Gold hardware, pale tiled shower visible in Bathroom 4 sequence."
+    },
+    {
+      "time": "16:00",
+      "seconds": 960,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=960s",
+      "review_frame": "0960s-flex-room.jpg",
+      "observation": "On-screen Flex Room label. Wood floor, rear window, ceiling fan and recessed lights. Unknown headroom."
+    },
+    {
+      "time": "16:20",
+      "seconds": 980,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=980s",
+      "review_frame": "0980s-game-room-return.jpg",
+      "observation": "Game room on return to staircase; useful second angle."
+    },
+    {
+      "time": "17:10",
+      "seconds": 1030,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=1030s",
+      "review_frame": "1030s-patio.jpg",
+      "observation": "Staged patio with dining and lounge zones, grill area to left and pool/open side to right."
+    },
+    {
+      "time": "17:20",
+      "seconds": 1040,
+      "source": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=1040s",
+      "review_frame": "1040s-patio-grill.jpg",
+      "observation": "On-screen Outdoor Kitchen label; grill against brick under timber-clad hood."
+    }
+  ]
+}
