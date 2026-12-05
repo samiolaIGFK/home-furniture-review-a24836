@@ -9,7 +9,7 @@
   "golf_component_count": 11,
   "window_treatments_default": false,
   "previous_published_commit": "f19f1e640842253f708f79a226b00e58bdc31f0c",
-  "status": "Local verification complete; publication in progress",
+  "status": "Published and anonymously verified",
   "selected_costs": {
     "pre": 109587.74,
     "tax": 8050.98855,
@@ -35,20 +35,24 @@
     "priced": 30099.96
   },
   "checks": [
-    "All106physical products have direct retailer links, exact configurations, checked prices and photos.",
-    "All86original purchase IDs preserved;26new accessory/equipment IDs added.",
-    "Independent Decimal arithmetic agrees with browser totals.",
-    "All room/item selections, full/partial/no golf, required projector mount, windows off, v1/v2 migration, persistence, reset/undo, anonymous choice links and matching JSON exports passed.",
-    "All room/retailer/source images decode; mobile views do not overflow; no script errors.",
-    "Both corrected game-room angles independently checked by Astra against actual1080p video, preserving the stepped opening, other openings and window recesses."
+    "106 physical products have direct retailer links, specified configurations, checked prices and actual product photos.",
+    "All 86 original purchase IDs were preserved; 26 accessory/equipment IDs were added.",
+    "Independent Decimal arithmetic agrees with the local and published browser totals.",
+    "Purchase-flow checks passed: room/item selection, full/partial/no golf, required projector mount, windows off, saved-choice migration, persistence, reset/undo, anonymous choices links and matching JSON exports.",
+    "All room, product and source images decode. Desktop/mobile checks passed without script errors or page overflow.",
+    "Both corrected game-room angles independently matched by Astra to actual full-HD video, preserving steps, openings and window recesses.",
+    "Published project-data.json is byte-identical to the operative local data. A fresh anonymous browser verified catalog selected-products-3, 112 lines, 106 retailer lines and the default $128,597.50 scenario."
   ],
   "remaining": [
-    "Actual furniture and circulation clearances unmeasured; no verified upstairs floor plan.",
-    "Bedroom2andBedroom3exact14x13/16x12MLSassignment unresolved.",
-    "Golf on hold: nominal17-ft bonus depth below selected dealer18-ft minimum; ceiling, both swings, mounting and protection need installer approval.",
-    "Six service/window estimates need vendor quotes; all actual stock, checkout prices, shipping and finishes need order-time confirmation.",
-    "Existing patio TV mounting location unresolved and not pictured."
+    "Furniture, room and circulation clearances remain unmeasured; no verified upstairs plan.",
+    "Bedroom 2 versus Bedroom 3 assignment to the 14 x 13 / 16 x 12 MLS records remains unresolved.",
+    "Golf on hold: nominal 17-ft bonus depth is below selected dealer 18-ft minimum; installer must verify ceiling, both swings, mounting and protection.",
+    "Six service/window estimates need vendor quotes. Checkout prices, stock, shipping and exact finishes require order-time confirmation.",
+    "Existing patio TV mounting position remains unresolved and is not pictured."
   ],
   "data_sha256": "40b15ae0452b506ebc9f361f1ee5dbab4a0a2c67a1090ec935b6455a81230a7d",
-  "independent_consultant": "GPT-6.2 Astra"
+  "independent_consultant": "GPT-6.2 Astra",
+  "verified_content_commit": "463000118f8ab18dc9c7083bead902e48f66e816",
+  "pages_build_status": "built",
+  "receipt_note": "This records verified site content at the commit above. A subsequent metadata/preview-only commit may publish this receipt without changing app/data assets."
 }

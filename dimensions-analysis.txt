@@ -1,3 +1,14 @@
+CURRENT HD ADDENDUM
+Sixty additional actual 1920 x 1080 playback frames are documented in
+dimensions-hd-addendum.json and the Room dimensions & walkthrough tab.
+The initial storyboard-only retrieval limit described below has been superseded.
+Bedroom 4 has its own large window, white fan and shallow upper angle; Bedroom 3
+has deep dormer slopes. Neither view proves the 16 x 12 room assignment.
+The bonus room has an offset approach, which cannot be added to clear bay depth.
+Both corrected game-room angles were checked against the original HD frames.
+
+INITIAL ANALYSIS (preserved as the original reasoning record)
+
 5945 Royal Crest Drive • Room-dimension crosswalk
 Replacement house listed at 6,083 sq ft • NTREIS 21183855 and 21379895
 

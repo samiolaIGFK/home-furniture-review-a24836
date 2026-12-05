@@ -142,6 +142,6 @@
     "Independent Decimal arithmetic for baseline and no-golf totals.",
     "Browser purchase-flow checks: all room/item controls, persistence, old schema migration, sharing in fresh anonymous browser, JSON download, tax scenarios and mobile width passed.",
     "All106retailer-product reference photos decoded in browser.",
-    "Final local smoke check passed: corrected game-room/source views,27auditrows,5HDroomcrosswalks, allimages,112lines/106retailerproducts, exactcosts, anonymouschoicesandmobilewidth."
+    "Final local and anonymous live checks passed: corrected game-room/source views, 27 audit rows, five HD room crosswalks, all images, 112 lines / 106 retailer products, exact totals, anonymous choices and mobile width."
   ]
 }
