@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
 <title id="title">Movie mode equipment concept — not to scale</title>
-<desc id="desc">Unmeasured top view of the proposed flex-room equipment. Shared central mat, overhead tracking and projector, impact screen with protection, AV station and optional movable seating. The room outline, clearances and fit are unverified.</desc>
+<desc id="desc">Unmeasured top view of the proposed flex-room equipment. Two offset tee areas on separate full-turf mats, two overhead tracking units and a projector, impact screen with protection, AV station and optional movable seating. The room outline, clearances and fit are unverified.</desc>
 <defs>
  <pattern id="paper" patternUnits="userSpaceOnUse" width="24" height="24"><circle cx="6" cy="6" r="0.9" fill="#d5d6c9"/></pattern>
  <pattern id="turf" patternUnits="userSpaceOnUse" width="9" height="9"><path d="M2 7l2-4m1 4 1-3" stroke="#829582" stroke-width="1" /></pattern>
@@ -11,7 +11,7 @@
 <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#f6f3ec" stroke="none" stroke-width="1" />
 <text x="56" y="50" text-anchor="start" fill="#3a5946" font-size="16" font-weight="700" letter-spacing="3">UPSTAIRS FLEX ROOM</text>
 <text x="53" y="115" text-anchor="start" fill="#26392e" font-size="66" font-weight="400" font-family="Georgia,serif">Movie mode</text>
-<text x="57" y="158" text-anchor="start" fill="#5d685d" font-size="22" font-weight="400" >The projection system can serve both activities. Furniture moves only after play ends.</text>
+<text x="57" y="158" text-anchor="start" fill="#5d685d" font-size="22" font-weight="400" >Shared projection. Optional seating needs a verified parking footprint outside both swings.</text>
 <rect x="1284" y="56" width="259" height="48" rx="24" fill="#ece8de" stroke="#c9c8b8" stroke-width="1" />
 <text x="1413" y="86" text-anchor="middle" fill="#26392e" font-size="18" font-weight="700" letter-spacing="1.7">NOT TO SCALE</text>
 <rect x="54" y="191" width="1101" height="745" rx="16" fill="#fffdf7" stroke="#d9d7ca" stroke-width="2" />
@@ -29,20 +29,26 @@
 <text x="526" y="276" text-anchor="start" fill="#26392e" font-size="20" font-weight="600" >Screen &amp; protective enclosure</text>
 <path d="M530 831 L346 324 M673 831 L850 324" fill="none" stroke="#c3b99f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 9"/>
 <ellipse cx="611" cy="588" rx="296" ry="166" fill="#f2f0e8" fill-opacity=".89" stroke="#a7aea0" stroke-width="3" stroke-dasharray="10 8"/>
-<rect x="513" y="510" width="198" height="116" rx="8" fill="#b6c8b2" stroke="#3a5946" stroke-width="2" />
-<rect x="514" y="511" width="196" height="114" rx="8" fill="url(#turf)" stroke="none" stroke-width="1" />
-<rect x="598" y="523" width="29" height="90" rx="4" fill="#779276" stroke="none" stroke-width="1" />
-<circle cx="612" cy="571" r="6" fill="#fff" stroke="#47674d" stroke-width="2"/>
+<rect x="487" y="509" width="123" height="113" rx="7" fill="#b6c8b2" stroke="#3a5946" stroke-width="2" />
+<rect x="614" y="509" width="123" height="113" rx="7" fill="#b6c8b2" stroke="#3a5946" stroke-width="2" />
+<rect x="488" y="510" width="121" height="111" rx="7" fill="url(#turf)" stroke="none" stroke-width="1" />
+<rect x="615" y="510" width="121" height="111" rx="7" fill="url(#turf)" stroke="none" stroke-width="1" />
+<rect x="517" y="534" width="49" height="32" rx="4" fill="#789376" stroke="#3a5946" stroke-width="1" />
+<rect x="659" y="534" width="49" height="32" rx="4" fill="#789376" stroke="#3a5946" stroke-width="1" />
+<circle cx="541" cy="550" r="5" fill="#fff"/><circle cx="683" cy="550" r="5" fill="#fff"/>
+<text x="549" y="596" text-anchor="middle" fill="#26392e" font-size="14" font-weight="650" >Left-hand tee</text>
+<text x="675" y="596" text-anchor="middle" fill="#26392e" font-size="14" font-weight="650" >Right-hand tee</text>
 <rect x="571" y="634" width="69" height="27" rx="6" fill="#3a5946" stroke="none" stroke-width="1" /><text x="605.5" y="653" text-anchor="middle" fill="#fff" font-size="16" font-weight="700" >SG04</text>
-<text x="610" y="684" text-anchor="middle" fill="#26392e" font-size="20" font-weight="600" >Shared hitting mat</text>
-<text x="610" y="710" text-anchor="middle" fill="#5d685d" font-size="17" font-weight="400" >Position may require offset strike points.</text>
+<text x="610" y="684" text-anchor="middle" fill="#26392e" font-size="20" font-weight="600" >Two full-face hitting mats</text>
+<text x="610" y="710" text-anchor="middle" fill="#5d685d" font-size="16" font-weight="400" >One golfer at a time. Tee spacing requires calibration.</text>
 <text x="612" y="728" text-anchor="middle" fill="#3a5946" font-size="16" font-weight="600" >Golf equipment idle during movies</text>
-<rect x="572" y="388" width="80" height="28" rx="7" fill="#304758" stroke="none" stroke-width="1" />
-<rect x="581" y="396" width="23" height="7" rx="3" fill="#abc0c6" stroke="none" stroke-width="1" />
-<circle cx="639" cy="402" r="5" fill="#cad5cf"/>
-<path d="M570 402 H481 V386 H435" fill="none" stroke="#304758" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="540" y="394" width="145" height="11" rx="2" fill="#b6b6ab" stroke="none" stroke-width="1" />
+<rect x="513" y="385" width="57" height="29" rx="6" fill="#304758" stroke="none" stroke-width="1" />
+<rect x="656" y="385" width="57" height="29" rx="6" fill="#304758" stroke="none" stroke-width="1" />
+<circle cx="545" cy="400" r="5" fill="#cad5cf"/><circle cx="681" cy="400" r="5" fill="#cad5cf"/>
+<path d="M511 402 H481 V386 H435" fill="none" stroke="#304758" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
 <rect x="364" y="372" width="69" height="27" rx="6" fill="#304758" stroke="none" stroke-width="1" /><text x="398.5" y="391" text-anchor="middle" fill="#fff" font-size="16" font-weight="700" >SG02</text>
-<text x="333" y="360" text-anchor="start" fill="#26392e" font-size="17" font-weight="550" >Overhead tracking</text>
+<text x="333" y="360" text-anchor="start" fill="#26392e" font-size="17" font-weight="550" >Trackman iO DUO</text>
 <rect x="741" y="362" width="65" height="36" rx="8" fill="#304758" stroke="none" stroke-width="1" />
 <rect x="790" y="370" width="14" height="15" rx="3" fill="#a3bfc7" stroke="none" stroke-width="1" />
 <path d="M756 368 v10 m5 -10v10 m5 -10v10" fill="none" stroke="#a3b1b6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
@@ -76,7 +82,7 @@
 <path d="M1213 556 h296" fill="none" stroke="#cecdbf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
 <text x="1213" y="602" text-anchor="start" fill="#26392e" font-size="21" font-weight="650" >Place the sofa last</text><text x="1213" y="635" text-anchor="start" fill="#5d685d" font-size="18" font-weight="400" >The sofa position is illustrative.</text><text x="1213" y="662" text-anchor="start" fill="#5d685d" font-size="18" font-weight="400" >Verify space outside the swing</text><text x="1213" y="689" text-anchor="start" fill="#5d685d" font-size="18" font-weight="400" >zone, doors and circulation.</text>
 <path d="M1213 710 h296" fill="none" stroke="#cecdbf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
-<text x="1213" y="756" text-anchor="start" fill="#26392e" font-size="21" font-weight="650" >Confirm the room</text><text x="1213" y="789" text-anchor="start" fill="#5d685d" font-size="18" font-weight="400" >No measured room dimensions</text><text x="1213" y="816" text-anchor="start" fill="#5d685d" font-size="18" font-weight="400" >or installation approval. Survey</text><text x="1213" y="843" text-anchor="start" fill="#5d685d" font-size="18" font-weight="400" >the screen and projector throw.</text>
+<text x="1213" y="756" text-anchor="start" fill="#26392e" font-size="21" font-weight="650" >Measure before purchase</text><text x="1213" y="789" text-anchor="start" fill="#5d685d" font-size="18" font-weight="400" >Dealer minimum depth is 18 ft.</text><text x="1213" y="816" text-anchor="start" fill="#5d685d" font-size="18" font-weight="400" >MLS bonus room lists 17 ft.</text><text x="1213" y="843" text-anchor="start" fill="#5d685d" font-size="18" font-weight="400" >Its identity and fit are unverified.</text>
 <text x="55" y="977" text-anchor="start" fill="#5d685d" font-size="18" font-weight="400" >Planning diagram • Equipment positions and furniture sizes are illustrative.</text>
 <text x="1544" y="977" text-anchor="end" fill="#3a5946" font-size="15" font-weight="650" letter-spacing="2">ROYAL CREST</text>
 </g></svg>

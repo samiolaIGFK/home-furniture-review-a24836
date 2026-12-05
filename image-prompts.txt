@@ -1,3 +1,8 @@
+CURRENT SELECTED-PRODUCT RENDER PROMPTS
+Full prompts and corrections: selected-product-visuals.json. Product photos govern exact models/finishes. Game-room12:12and16:22views independently matched to unalteredHDframes.
+
+EARLIER DRAFT PROMPTS — HISTORICAL, NOT THE CURRENT CATALOG
+
 Image tool: built-in image generation. Each scene is a concept, not measured construction.
 
 

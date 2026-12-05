@@ -1,0 +1,54 @@
+{
+  "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/",
+  "audience": "Anyone with link, view-only baseline; no sign-in",
+  "repository": "https://github.com/samiolaIGFK/home-furniture-review-a24836",
+  "catalog_version": "selected-products-3",
+  "purchase_line_count": 112,
+  "retailer_priced_line_count": 106,
+  "room_count": 15,
+  "golf_component_count": 11,
+  "window_treatments_default": false,
+  "previous_published_commit": "f19f1e640842253f708f79a226b00e58bdc31f0c",
+  "status": "Local verification complete; publication in progress",
+  "selected_costs": {
+    "pre": 109587.74,
+    "tax": 8050.98855,
+    "cont": 10958.774,
+    "total": 128597.50255,
+    "furn": 45772.35,
+    "priced": 78587.74
+  },
+  "before_golf": {
+    "pre": 71987.78,
+    "tax": 4948.99185,
+    "cont": 7198.778,
+    "total": 84135.54985,
+    "furn": 45772.35,
+    "priced": 48487.78
+  },
+  "golf_only": {
+    "pre": 37599.96,
+    "tax": 3101.9967,
+    "cont": 3759.996,
+    "total": 44461.9527,
+    "furn": 0.0,
+    "priced": 30099.96
+  },
+  "checks": [
+    "All106physical products have direct retailer links, exact configurations, checked prices and photos.",
+    "All86original purchase IDs preserved;26new accessory/equipment IDs added.",
+    "Independent Decimal arithmetic agrees with browser totals.",
+    "All room/item selections, full/partial/no golf, required projector mount, windows off, v1/v2 migration, persistence, reset/undo, anonymous choice links and matching JSON exports passed.",
+    "All room/retailer/source images decode; mobile views do not overflow; no script errors.",
+    "Both corrected game-room angles independently checked by Astra against actual1080p video, preserving the stepped opening, other openings and window recesses."
+  ],
+  "remaining": [
+    "Actual furniture and circulation clearances unmeasured; no verified upstairs floor plan.",
+    "Bedroom2andBedroom3exact14x13/16x12MLSassignment unresolved.",
+    "Golf on hold: nominal17-ft bonus depth below selected dealer18-ft minimum; ceiling, both swings, mounting and protection need installer approval.",
+    "Six service/window estimates need vendor quotes; all actual stock, checkout prices, shipping and finishes need order-time confirmation.",
+    "Existing patio TV mounting location unresolved and not pictured."
+  ],
+  "data_sha256": "40b15ae0452b506ebc9f361f1ee5dbab4a0a2c67a1090ec935b6455a81230a7d",
+  "independent_consultant": "GPT-6.2 Astra"
+}
