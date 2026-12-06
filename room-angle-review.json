@@ -1,0 +1,46 @@
+{
+  "status": "Reviewed",
+  "reviewer": "GPT-6.2 Astra consultant, integrated and verified by primary agent",
+  "scope": "16new furnished images plus existing paired game/movie views",
+  "sourceManifest": "room-angle-source-manifest.json",
+  "findings": [
+    {
+      "room": "dining",
+      "resolution": "Corrected chair count to eight in use; ten retained in purchase quantities."
+    },
+    {
+      "room": "kitchen",
+      "resolution": "Corrected black stool backs, gray sofas and fireplace art in far background."
+    },
+    {
+      "room": "sam",
+      "resolution": "Reverse camera now shows owner chair back and visitor seat fronts; original desk direction preserved."
+    },
+    {
+      "room": "jessica",
+      "resolution": "Reverse camera retains original desk direction, laptop screen and reversed drawer/lighting sides."
+    },
+    {
+      "room": "primary",
+      "resolution": "Retained smooth gray owned headboard in second view."
+    },
+    {
+      "room": "elliott",
+      "resolution": "Twin and window-seat/closet access retained. Avengers decal shown on separate product board; owned source establishes exact bed design."
+    },
+    {
+      "room": "pool",
+      "resolution": "Two original proposed chaises remain small at far end of pool; no extra near-spa furniture."
+    },
+    {
+      "room": "bonus",
+      "resolution": "Physical surrounds shown provisionally with two rear speakers; AC, height, driver clearance and calibration await installer."
+    }
+  ],
+  "limits": [
+    "Furniture likeness and scale remain approximate.",
+    "Camera-based illustrations are not a measured3D model or verified fit.",
+    "Projection front-bar placement still awaits beam/drawer clearance approval.",
+    "Mudroom and upstairs attached bath are unaltered references; utility subspaces labeled separately."
+  ]
+}

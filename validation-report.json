@@ -1,5 +1,5 @@
 {
-  "status": "Local browser checks passed; public verification pending",
+  "status": "Published and verified anonymously",
   "catalog": "selected-products-10",
   "purchaseScopeLines": 125,
   "retailerPhotosDecoded": 118,
@@ -23,5 +23,8 @@
     "All15rooms fit390pxmobileviewport",
     "No active golf scope or controls"
   ],
-  "dataSHA256": "c1f36a5fcee1737c804358ef6c8625b6a6ba8b9ebd8f1902a87bb6bc21ffbf75"
+  "dataSHA256": "c1f36a5fcee1737c804358ef6c8625b6a6ba8b9ebd8f1902a87bb6bc21ffbf75",
+  "verified_content_commit": "a7e8d45d2ad936cd738aa83d37612574be00ffe8",
+  "verified_on": "2026-12-06T09:18:07.993591-06:00",
+  "publicDataMatchesLocalBytes": true
 }

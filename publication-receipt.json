@@ -1,7 +1,7 @@
 {
   "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/",
   "catalog_version": "selected-products-10",
-  "status": "Ready for publication; local verification passed; anonymous public verification pending",
+  "status": "Published and verified anonymously",
   "previous_published_commit": "ed55fd7488eda26ac1201ec9b5f39e01cfc718a8",
   "audience": "Anyone with link, view-only baseline; no sign-in",
   "repository": "https://github.com/samiolaIGFK/home-furniture-review-a24836",
@@ -21,8 +21,11 @@
     "1559.98Samsung/rearmountsharedaudiowithphysicalrears.",
     "Retailerphotosandmeasurementsgovern;imagessource-matchedbutnot3Dsurvey."
   ],
-  "verification": "Local Chrome user-flow tests passed. Public release verification pending.",
-  "metadata_note": "Content is ready for publication; public verification will record the content commit after deployment.",
+  "verification": "Published Chrome user-flow checks passed for33room angles and matching references,118product images,15mobile room pages, allowance toggles, exclusive cinema options, exact shared choices, old-local migration and retired-ID links.",
+  "metadata_note": "This verification record follows the tested content commit. Subsequent report-only commit does not change frontend, assets, catalog or budget.",
   "angle_views": 33,
-  "provisional_installed_shade_allowance": 22000
+  "provisional_installed_shade_allowance": 22000,
+  "verified_content_commit": "a7e8d45d2ad936cd738aa83d37612574be00ffe8",
+  "verified_on": "2026-12-06T09:18:07.993591-06:00",
+  "publicDataMatchesLocalBytes": true
 }
