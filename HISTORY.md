@@ -16,3 +16,17 @@ mobile layout. Projection image was corrected to omit unsafe/unresolved speaker 
 | --- | --- | --- | --- | --- |
 | Catalog6 data and UI | OLDER VERSIONS/2026-12-06 catalog 6 before movie and guest suite/ | SHA256 before equals after in archive README | README, app, product register, visuals, change record and publication receipt point to catalog7 | No Word twin |
 | Former yoga and earlier cinema furniture | retiredItems in project-data.json and catalog6 archive | Original item records retained | Current guest/cinema recipes use new IDs; old IDs cannot select replacements | Not applicable |
+
+
+2026-12-06: Catalog8 removes the abandoned golf plan, sets a movie-room default,
+and adds the requested LEGO station/self-tidy storage. Compared catalog7 by item ID;
+17 original lines retired with all fields preserved,7 new lines added, all15 room
+IDs retained. Original dimension audit is archived; current audit retains room
+identities and source frames while removing abandoned equipment requirements.
+New low-storage and LEGO views reviewed against actual footage and product photos.
+Four-door KALLAX correction applied. No Word twin or War Room receipt applies.
+
+| Retired file / scope | Destination | Hash/field check | Current pointers | Twin |
+| --- | --- | --- | --- | --- |
+| Catalog7 data/UI/readme/price/visual/dimension sources | OLDER VERSIONS/2026-12-06 catalog 7 before movie-only and child storage/ | SHA256 before=after in archive README | README, app, budget, visuals, change record | No Word twin |
+|17 abandoned purchase lines | retiredItems plus catalog7 snapshot | All original fields retained | Active catalog8 removes the old IDs | Not applicable |

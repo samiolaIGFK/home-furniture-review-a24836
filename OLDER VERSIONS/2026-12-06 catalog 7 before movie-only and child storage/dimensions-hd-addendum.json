@@ -1,0 +1,294 @@
+{
+  "subject": "5945 Royal Crest, 6,083-square-foot new house, upstairs",
+  "scope": "Full-HD visual addendum to dimensions-audit.json; stronger architectural and room-identity evidence, with no measured upstairs plan or survey.",
+  "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+  "method": {
+    "description": "Native video frames from ordinary YouTube browser playback. The player reported a 1920 × 1080 picture. Captured the displayed decoded frame at the recorded player position and verified output size. No AI enlargement, image reconstruction or image-derived room dimensions.",
+    "captured": 60,
+    "maxTimestampDifferenceSeconds": 0.256,
+    "manifests": [
+      "Source capture times retained in the local working record."
+    ]
+  },
+  "mls": "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+  "publishedBedroomRecords": [
+    "14 × 13 ft, no built-in feature listed",
+    "16 × 12 ft, built-in cabinets listed",
+    "14 × 13 ft, built-in cabinets listed"
+  ],
+  "rooms": [
+    {
+      "room": "Bedroom 2, Elliott",
+      "identityConfidence": "High, video label plus directly associated tub",
+      "publishedDimensionMatch": "14 × 13 or 16 × 12, unresolved",
+      "observations": [
+        "Twin-pane gridded window in dormer, pale blue-gray built-in drawer bench and sloped ceiling planes descending to low walls on both sides. Woven pendant above central part of room. The bench is integral to the window recess.",
+        "0790s/0799s connect the bedroom and its pale-vanity bath. The white bathtub with tiled surround is directly visible at 0818s–0822s. 0826s reverse angle confirms the roof slopes also affect the wall by the gray door."
+      ],
+      "bestRoomPhoto": 790,
+      "bestBathPhoto": 820,
+      "refs": [
+        {
+          "seconds": 785,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=785s",
+          "file": "tour-hd/0785s.jpg"
+        },
+        {
+          "seconds": 788,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=788s",
+          "file": "tour-hd/0788s.jpg"
+        },
+        {
+          "seconds": 790,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=790s",
+          "file": "tour-hd/0790s.jpg"
+        },
+        {
+          "seconds": 796,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=796s",
+          "file": "tour-hd/0796s.jpg"
+        },
+        {
+          "seconds": 799,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=799s",
+          "file": "tour-hd/0799s.jpg"
+        },
+        {
+          "seconds": 805,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=805s",
+          "file": "tour-hd/0805s.jpg"
+        },
+        {
+          "seconds": 818,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=818s",
+          "file": "tour-hd/0818s.jpg"
+        },
+        {
+          "seconds": 820,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=820s",
+          "file": "tour-hd/0820s.jpg"
+        },
+        {
+          "seconds": 826,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=826s",
+          "file": "tour-hd/0826s.jpg"
+        }
+      ]
+    },
+    {
+      "room": "Bedroom 3, unassigned spare upstairs bedroom",
+      "identityConfidence": "High, label plus continuous views",
+      "publishedDimensionMatch": "14 × 13 or 16 × 12, unresolved",
+      "observations": [
+        "Dark built-in drawer bench and paired reading lights under a recessed gridded window. Deep roof slopes descend on both sides of the dormer. A black ceiling fan projects into the central flat ceiling area. The slope across the wall at the closed gray door is explicit at 0841s/0842s.",
+        "0842s–0848s link the visible bath opening, entry door and gray interior door with the same bedroom. Glass shower and blue-gray vanity in this attached bathroom distinguish it from Elliott’s tub suite.",
+        "The full central ceiling height, width before slope starts, and distance across the swing positions cannot be recovered from the camera views."
+      ],
+      "bestRoomPhoto": 836,
+      "bestObstructionPhoto": 842,
+      "refs": [
+        {
+          "seconds": 833,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=833s",
+          "file": "tour-hd/0833s.jpg"
+        },
+        {
+          "seconds": 836,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=836s",
+          "file": "tour-hd/0836s.jpg"
+        },
+        {
+          "seconds": 839,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=839s",
+          "file": "tour-hd/0839s.jpg"
+        },
+        {
+          "seconds": 841,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=841s",
+          "file": "tour-hd/0841s.jpg"
+        },
+        {
+          "seconds": 842,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=842s",
+          "file": "tour-hd/0842s.jpg"
+        },
+        {
+          "seconds": 844,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=844s",
+          "file": "tour-hd/0844s.jpg"
+        },
+        {
+          "seconds": 848,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=848s",
+          "file": "tour-hd/0848s.jpg"
+        },
+        {
+          "seconds": 872,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=872s",
+          "file": "tour-hd/0872s.jpg"
+        }
+      ]
+    },
+    {
+      "room": "Bedroom 4, proposed Jessica office",
+      "identityConfidence": "High, video label and gallery-33 vanity match",
+      "publishedDimensionMatch": "14 × 13 with no built-in feature listed is the strongest working match, not proven",
+      "observations": [
+        "The camera clears the entry to show a large gridded window set in an ordinary wall, a white fan on a brass-colored downrod, a broad blank wall and an open doorway to the curved wood-front vanity bathroom. It also shows an upper change of plane/shallow angled perimeter over the blank wall.",
+        "0880s–0884s show a separate approach with its own window. That passage must not be combined with the apparent dimensions of the bedroom. 0887s–0893s show the actual bedroom and its own window.",
+        "The visible portion of the window wall has no obvious fitted bench. This supports, but cannot confirm, assignment to the MLS row with no built-in tag. The camera does not document every wall edge or the full fan/ceiling envelope."
+      ],
+      "bestRoomPhoto": 888,
+      "bestBathConnectionPhoto": 890,
+      "refs": [
+        {
+          "seconds": 880,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=880s",
+          "file": "tour-hd/0880s.jpg"
+        },
+        {
+          "seconds": 884,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=884s",
+          "file": "tour-hd/0884s.jpg"
+        },
+        {
+          "seconds": 887,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=887s",
+          "file": "tour-hd/0887s.jpg"
+        },
+        {
+          "seconds": 888,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=888s",
+          "file": "tour-hd/0888s.jpg"
+        },
+        {
+          "seconds": 889,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=889s",
+          "file": "tour-hd/0889s.jpg"
+        },
+        {
+          "seconds": 890,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=890s",
+          "file": "tour-hd/0890s.jpg"
+        },
+        {
+          "seconds": 892,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=892s",
+          "file": "tour-hd/0892s.jpg"
+        },
+        {
+          "seconds": 896,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=896s",
+          "file": "tour-hd/0896s.jpg"
+        }
+      ]
+    },
+    {
+      "room": "Video flex, proposed golf candidate",
+      "identityConfidence": "High video label, likely unique MLS bonus room",
+      "publishedDimensionMatch": "12 × 17 provisional, as the MLS bonus room",
+      "observations": [
+        "0959s–0965s show two long plain walls, a gridded paired window in the short end, ceiling vent, recessed lights and suspended pale fan. The center of the ceiling near the fan looks flat; no measured ceiling height.",
+        "0957s/0959s and 0967s/0969s show an offset approach/return and open doorway rather than a single contiguous clear rectangular floor strip extending into the adjoining passage. A second gray door appears on the left at 0959s. Do not add hallway depth to a possible swing bay."
+      ],
+      "bestRoomPhoto": 961,
+      "bestReturnPhoto": 967,
+      "refs": [
+        {
+          "seconds": 957,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=957s",
+          "file": "tour-hd/0957s.jpg"
+        },
+        {
+          "seconds": 959,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=959s",
+          "file": "tour-hd/0959s.jpg"
+        },
+        {
+          "seconds": 961,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=961s",
+          "file": "tour-hd/0961s.jpg"
+        },
+        {
+          "seconds": 963,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=963s",
+          "file": "tour-hd/0963s.jpg"
+        },
+        {
+          "seconds": 965,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=965s",
+          "file": "tour-hd/0965s.jpg"
+        },
+        {
+          "seconds": 967,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=967s",
+          "file": "tour-hd/0967s.jpg"
+        },
+        {
+          "seconds": 969,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=969s",
+          "file": "tour-hd/0969s.jpg"
+        },
+        {
+          "seconds": 971,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=971s",
+          "file": "tour-hd/0971s.jpg"
+        }
+      ]
+    },
+    {
+      "room": "Open upstairs game room and mandatory route to bedrooms",
+      "identityConfidence": "High, user-confirmed plus two complementary camera angles",
+      "publishedDimensionMatch": "16 × 20 as unique game room. No measured clear access width.",
+      "observations": [
+        "0732s looks along the green wall at left toward a central-right open passage with two risers and a separate right-hand opening. 0976s–0982s approach from the hall toward two tall recessed windows with green slats on the right. 0985s–0988s turn toward the landing/stair railing.",
+        "The images are distinct camera angles. Use one angle per room visualization, with unobstructed access paths."
+      ],
+      "bestPrimaryPhoto": 732,
+      "bestReversePhoto": 982,
+      "bestHallApproachPhoto": 979,
+      "refs": [
+        {
+          "seconds": 732,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=732s",
+          "file": "tour-hd/0732s.jpg"
+        },
+        {
+          "seconds": 976,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=976s",
+          "file": "tour-hd/0976s.jpg"
+        },
+        {
+          "seconds": 979,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=979s",
+          "file": "tour-hd/0979s.jpg"
+        },
+        {
+          "seconds": 982,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=982s",
+          "file": "tour-hd/0982s.jpg"
+        },
+        {
+          "seconds": 985,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=985s",
+          "file": "tour-hd/0985s.jpg"
+        },
+        {
+          "seconds": 988,
+          "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=988s",
+          "file": "tour-hd/0988s.jpg"
+        }
+      ]
+    }
+  ],
+  "dimensionInference": {
+    "conclusion": "The paired built-in window benches and differentiated bathroom fixtures strengthen identification of Bedrooms 2 and 3. Neither bedroom carries an MLS size label in the video. No unique evidence assigns the 16 × 12 record to one of them.",
+    "whyWindowComparisonDoesNotSettleIt": "Visible window and bench widths, dormer cheek proportions, door leaves and apparent floor expanse are uncalibrated. Bench width need not be standard. The MLS does not specify which side carries the 16-foot axis, or whether dormer recesses were included.",
+    "officeSwap": "A swap may move the office into the more sloped bedroom and free Bedroom 4 for testing. Its central ceiling is more promising than Bedroom 3’s under-eave portions. The office swap provides no documented extra depth or full-width swing height. Every candidate’s provisional longer listed side is at most 17 ft against the premium DUO dealer’s 18-ft minimum depth. Keep assignments pending actual clear floor-and-ceiling measurements and installer review."
+  },
+  "correctedGameImageQC": {
+    "sourceFrame": "tour-hd/0732s.jpg",
+    "imageReference": "exec-93d872a2-f0ac-4a90-a106-63c599a341a4.png",
+    "result": "Passes as a furnishing concept from this angle. The green-wall junction, pendant, vent, two-riser opening, deep hall/door and separate far-right opening retain their source positions. TV/storage occupy the green wall. Visible access routes stay clear. Real furniture and walking clearances still require field measurement."
+  }
+}

@@ -2,7 +2,7 @@
   "property": "5945 Royal Crest Drive, Dallas, TX · 6,083 sq ft replacement home",
   "checked": "2026-12-05",
   "scope": "Complete room/space crosswalk for retained tour and actual first-floor SVG. Room dimensions in feet; all field-clear dimensions and ceiling heights unverified.",
-  "primaryConclusion": "The provisional 12 × 17-ft flex room is still the longest listed available candidate. Eighteen feet is not a universal golf minimum. The selected fixed SIGPRO model recommends a 17-ft room, but this does not verify the full DUO / glass-protection / both-handed 3-wood installation. Keep current room assignments until measured; no bedroom swap creates more listed straight length.",
+  "primaryConclusion": "Movie room is the separate nominal12×17ft bonus space. Upstairs has Elliott’s bedroom, Jessica’s office and a second Queen guest suite, plus the open game room. Bedroom2 versus3 sizes remain unresolved; no measured upstairs plan was recovered.",
   "identityResolution": {
     "topic": "Which room is 16 × 12?",
     "strongestEvidence": "Feature triangulation supports Bedroom 4 as probably the 14×13 without a listed built-in. The 16×12 is more likely among the two bench rooms. Each of the other two rows has a built-in, walk-in closet and ensuite, without tub/shower labels.",
@@ -15,22 +15,14 @@
     "precision": "No room size derived from image pixels, number of floorboards, appliance/door size, room-list order or similar-house plan."
   },
   "userConfirmed": [
-    "Game room is the first upstairs space; users walk through it to every bedroom; no separating doors. Keep an unobstructed through path. Do not repurpose it for golf.",
-    "Latest clarification: stuffed animals belong in Elliott’s bedroom. Other toys, LEGO, Hot Wheels and video games belong in the game room.",
-    "Primary, guest, Sam’s office and Elliott’s tub suite are excluded from golf reassignment. Jessica’s assignment remains proposed."
+    "Game room is the open first upstairs space; everyone crosses it to reach bedrooms. Preserve an unobstructed route.",
+    "Downstairs: primary and guest bedrooms plus Sam’s front office. Upstairs: Elliott’s tub suite, Jessica’s office, second Queen guest suite, game room and dedicated movie room."
   ],
   "candidateOrder": [
     "bonus",
-    "jessica",
-    "flexbed"
+    "flexbed",
+    "jessica"
   ],
-  "roomComparison": {
-    "nominalArea": "12×17=204 ft², 16×12=192 ft², 14×13=182 ft². Neither floor area nor diagonal measures a playable bay.",
-    "nominalDepthShortfallVsDealer": "Available listed axes are 17 / 16 / 14 ft. Against this selected fixed model’s 17-ft room guidance, those are nominally equal / 1 ft short / 3 ft short, before any custom constraints. The dealer DUO build separately lists 18 ft; an approved custom implementation is required for a shorter room. No universal 18-ft cutoff is used.",
-    "behindTeeIllustration": "The selected SIGPRO model has published room guidance of 11′6″ W × 17′ D × 9′ H. Its maker advises standing 10–12 ft from the screen and allowing 12–16 inches behind the screen. In a truly clear 17-ft bay, those figures leave approximately 3′8″–6 ft behind the golfer reference plane before any extra guard depth, furniture or trim. This arithmetic does not establish ball position, either 3-wood swing, or a complete approved installation.",
-    "height": "Selected enclosure’s room guidance is 9 ft high; DUO dealer implementation lists 9 ft 4 in. Those do not establish sensor mounting or either golfer’s 3-wood clearance. Measure from finished mat height throughout both swing paths, under slopes, fan, lights and grilles.",
-    "priority": "Measure the separate flex room first, then Bedroom 4 if its ceiling is materially better, then the dormer bedroom. A 3-wood is only modestly shorter than many drivers: do not infer its clearance from omitting driver."
-  },
   "dimensionSources": [
     {
       "title": "New-house listing and media links",
@@ -110,46 +102,6 @@
       "title": "Listing agent site",
       "url": "https://www.sergioandsheila.com/listing-detail/1188810073/5945-Royal-Crest-Drive-Dallas-TX",
       "verified": "New-house MLS listing located. No upper-floor blueprint recovered from the public listing representation or alternate broker listings."
-    },
-    {
-      "title": "Trackman DUO manufacturer",
-      "url": "https://www.trackman.com/golf/launch-monitors/trackman-io",
-      "verified": "DUO permits two handednesses in bays as narrow as 10 ft. General sensor tracking language is not clearance approval."
-    },
-    {
-      "title": "Trackman simulator tech specs",
-      "url": "https://www.trackman.com/golf/simulator/tech-specs",
-      "verified": "Recommended room 15+ ft wide, 18+ ft deep, 10+ ft high. Its separate minimum section expressly addresses a single dexterity, off-center bay."
-    },
-    {
-      "title": "Selected US dealer DUO Home Edition",
-      "url": "https://shopindoorgolf.com/products/trackman-io-duo?variant=41944657723481",
-      "verified": "DUO-specific dealer table names minimum 9′6″ width, 18′ depth and 9′4″ ceiling, two tee zones and at least 8′6″ ball to screen."
-    },
-    {
-      "title": "Selected HomeCourse screen requirements",
-      "url": "https://homecoursegolf.com/resources/",
-      "verified": "Maker recommends screen 18″ from wall, says at least 10′6″ width with Pro-Arms fully extended and housing no more than 8′ above floor. Screen-mount height is independent of required tracker height."
-    },
-    {
-      "title": "Fixed SIGPRO model / protection guidance",
-      "url": "https://support.shopindoorgolf.com/en-US/sigpro-simulator-enclosure-dimensions-and-space-requirements-1135673",
-      "verified": "Exact fixed commercial 10 ft 5 in wide model and 11 ft 6 in × 17 ft × 9 ft room guidance."
-    },
-    {
-      "title": "Fixed SIGPRO model / protection guidance",
-      "url": "https://support.shopindoorgolf.com/en-US/how-to-clean-and-prevent-dirty-golf-simulator-screens-1125438",
-      "verified": "SIGPRO golfer-to-screen 10–12 ft bounce-back guidance."
-    },
-    {
-      "title": "Fixed SIGPRO model / protection guidance",
-      "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-wrinkles-in-your-impact-screen-1125434",
-      "verified": "12–16 in wall-to-screen airspace for impact absorption."
-    },
-    {
-      "title": "Fixed SIGPRO model / protection guidance",
-      "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-excess-ball-bounce-back-in-my-golf-simulator-1126520",
-      "verified": "Additional archery netting/backing layers may attenuate rebound. Does not certify window protection."
     }
   ],
   "rooms": [
@@ -719,7 +671,7 @@
       "scanFeetInches": null,
       "identityConfidence": "high",
       "visualEvidence": "Unique Game Room title, green slatted wall, pendant, window-end roof transitions and opening reached by steps. User directly confirms first area after stairs, open to circulation through it to all bedrooms.",
-      "limits": "No measured ceiling span or unobstructed 16×20 rectangle. Preserve walk-through route; store toys and LEGO, Hot Wheels and games here. Game room is excluded from golf choices.",
+      "limits": "No measured ceiling span or unobstructed 16×20 rectangle. Preserve walk-through route; store toys and LEGO, Hot Wheels and games here.",
       "video": [
         {
           "seconds": 720,
@@ -794,7 +746,7 @@
       "scanFeetInches": null,
       "identityConfidence": "high room/bath identification; exact dimension unresolved",
       "visualEvidence": "Pale paneled bench below inset dormer window, sloping flanks, bath doorway. Bathroom 2 label, pale grid vanity and blue-gray sconces in gallery 32. Tub and spout at 13:40.",
-      "limits": "Two bedroom MLS records list built-in cabinetry; only one is 16×12. Both this room and Bedroom 3 have benches. No listing row gives tub/shower identity. Occupied/excluded for golf.",
+      "limits": "Two bedroom MLS records list built-in cabinetry; only one is 16×12. Both this room and Bedroom 3 have benches. No listing row gives tub/shower identity.",
       "video": [
         {
           "seconds": 790,
@@ -893,26 +845,13 @@
         "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
       ],
       "likelyRecord": "One of the two built-in/ensuite/walk-in records. Both remaining assignments to Bedrooms 2/3 satisfy the physical evidence.",
-      "golf": {
-        "nominalBounds": "16′ long × 12′ wide or 14′ long × 13′ wide",
-        "boxAreaSqFt": [
-          182,
-          192
-        ],
-        "ceiling": "Center and slopes visible; unobstructed full-height width, fan clearance and flat span unknown.",
-        "surveyPriority": 3,
-        "officeImplication": "Desk use compatible in principle with a window recess. Substituting this room for golf loses listed depth and the dormer reduces usable overhead width.",
-        "historicalDealerDepthDeficitFt": [
-          2,
-          4
-        ]
-      },
       "bestView": {
         "seconds": 836,
         "time": "13:56",
         "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=836s",
         "frame": "tour-hd/0836s.jpg"
-      }
+      },
+      "currentUse": "Queen guest suite (video Bedroom3)"
     },
     {
       "id": "bath3",
@@ -977,20 +916,6 @@
         "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
       ],
       "likelyRecord": "14 × 13 without a listed built-in is the best provisional match by comparison with two window-bench bedrooms and two built-in records. Fallback 16 × 12.",
-      "golf": {
-        "nominalBounds": "Leading 14′ long × 13′ wide; fallback 16′ long × 12′ wide",
-        "boxAreaSqFt": [
-          182,
-          192
-        ],
-        "ceiling": "White suspended fan and shallow upper angled plane visible in HD. Measure full swing-height width across both offset tee positions; the flat-looking center is insufficient.",
-        "surveyPriority": 2,
-        "officeImplication": "Could offer a cleaner ceiling or a wider swing cross-section than the dormer room, but longest published bedroom has only 16′. No reason to move the office now.",
-        "historicalDealerDepthDeficitFt": [
-          2,
-          4
-        ]
-      },
       "bestView": {
         "seconds": 888,
         "time": "14:48",
@@ -1087,24 +1012,13 @@
         "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
       ],
       "likelyRecord": "Unique upper bonus 12 × 17, fan listed. 17′ is the longer axis irrespective of MLS length/width field names.",
-      "golf": {
-        "nominalBounds": "17′ long × 12′ wide, provisional",
-        "boxAreaSqFt": [
-          204
-        ],
-        "ceiling": "Central region looks flat in this view. End glass and hanging fan matter. Grille, joists, all soffits and overhead clear height remain to measure. HD also shows an offset entry return: do not add hallway length to the clear bay.",
-        "surveyPriority": 1,
-        "officeImplication": "Longest listed candidate. This fixed enclosure’s room guide names 17 ft; the unverified listing merely matches that recommendation, with no margin. Both-handed 3-wood swings, custom window protection and compatible overhead tracking remain unresolved.",
-        "historicalDealerDepthDeficitFt": [
-          1
-        ]
-      },
       "bestView": {
         "seconds": 961,
         "time": "16:01",
         "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=961s",
         "frame": "tour-hd/0961s.jpg"
-      }
+      },
+      "currentUse": "Dedicated movie room"
     },
     {
       "id": "patio",
@@ -1175,10 +1089,12 @@
     }
   ],
   "fieldChecks": [
-    "Record both tape/laser dimensions at the main walls of Bedroom 2 and Bedroom 3 first; a measured 16-ft main span versus about 14 ft will distinguish the two leading assignments. Also record the dormer recess separately. Check Bedroom 4 to confirm it is the no-bench room and its actual wall spans.",
-    "For all three golf candidates, sketch door locations/swings, bath/closet access, windows, dormer cheeks, fan sweep/drop, low ducts, returns and recessed lights. Measure clear width at the screen, each tee and back of the swing.",
-    "Measure actual straight depth from a candidate screen wall to rear obstruction; the screen face will sit forward of that wall. Record the largest continuous rectangle that fits below the lowest obstruction and beyond required egress, with furniture removed.",
-    "Take finished-floor height and subtract mat build-up. Check free overhead height at the center and both offset tee lines, including visible slopes. Ask installer for dimensioned two-handed swing, mounting and protection drawing before ordering."
+    "Movie room: clear long-wall span after gray door trim;125-inch sectional/64-inch chaise, ottoman, occupied passage and snack/fridge door openings.",
+    "Projection option: tape104.6-inch image width and roughly30-inch deployed cabinet depth plus actual service setback; verify screen elevation, power and beam path.",
+    "Guest suite:103-inch bed/nightstand run before gaps,45-inch headboard at slope, seated headroom and clear window-seat/bath/closet access.",
+    "Elliott’s room: measure low storage walls, twin bed and desk, preserve bath and dormer bench access.",
+    "Game room: measure mandatory route from stairs to every bedroom, including occupied chairs and open toy bins; tape new LEGO table and storage.",
+    "Measure the TV carton, sectional components and cabinet delivery route through stairs and turns."
   ],
   "hdAddendum": {
     "subject": "5945 Royal Crest, 6,083-square-foot new house, upstairs",
@@ -1263,8 +1179,7 @@
         "publishedDimensionMatch": "14 × 13 or 16 × 12, unresolved",
         "observations": [
           "Dark built-in drawer bench and paired reading lights under a recessed gridded window. Deep roof slopes descend on both sides of the dormer. A black ceiling fan projects into the central flat ceiling area. The slope across the wall at the closed gray door is explicit at 0841s/0842s.",
-          "0842s–0848s link the visible bath opening, entry door and gray interior door with the same bedroom. Glass shower and blue-gray vanity in this attached bathroom distinguish it from Elliott’s tub suite.",
-          "The full central ceiling height, width before slope starts, and distance across the swing positions cannot be recovered from the camera views."
+          "0842s–0848s link the visible bath opening, entry door and gray interior door with the same bedroom. Glass shower and blue-gray vanity in this attached bathroom distinguish it from Elliott’s tub suite."
         ],
         "bestRoomPhoto": 836,
         "bestObstructionPhoto": 842,
@@ -1366,12 +1281,11 @@
         ]
       },
       {
-        "room": "Video flex, proposed golf candidate",
+        "room": "Video flex / dedicated movie room",
         "identityConfidence": "High video label, likely unique MLS bonus room",
         "publishedDimensionMatch": "12 × 17 provisional, as the MLS bonus room",
         "observations": [
-          "0959s–0965s show two long plain walls, a gridded paired window in the short end, ceiling vent, recessed lights and suspended pale fan. The center of the ceiling near the fan looks flat; no measured ceiling height.",
-          "0957s/0959s and 0967s/0969s show an offset approach/return and open doorway rather than a single contiguous clear rectangular floor strip extending into the adjoining passage. A second gray door appears on the left at 0959s. Do not add hallway depth to a possible swing bay."
+          "0959s–0965s show two long plain walls, a gridded paired window in the short end, ceiling vent, recessed lights and suspended pale fan. The center of the ceiling near the fan looks flat; no measured ceiling height."
         ],
         "bestRoomPhoto": 961,
         "bestReturnPhoto": 967,

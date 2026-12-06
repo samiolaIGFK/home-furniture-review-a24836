@@ -82,7 +82,8 @@
     "editPrompts": [
       "Use case: precise-object-edit. Image1 is the EDIT TARGET, Elliott's selected-product bedroom rendering. Images2and3areactual IKEA storage products. Preserve the exact room architecture, dormer, slopes, window bench, bath opening, oak floor, camera and ALL existing bed, nightstand, navy quilt, blue rug, white lamp, wood desk and pale-blue chair. The only change is to add a substantial but tidy stuffed-animal storage area at the LEFTforeground wall in the portion nearest the camera, beside the existing nightstand and bed without blocking their use. Add TWO identical IKEA KALLAX2x4eightcubby units fromImage2, light white-stained oak finish, upright30inW15inD58inH each, four tiers/two columns each, two matching doors in the THIRD tier. They are side-by-side along the left wall into the foreground; it is fine to crop the nearest unit at the left image edge rather than widen the room. Use EIGHT actual white DRONA soft fabric cubby binsfromImage3acrossbothunits, four bins perunit in two full rows; leave the top two cubbiesofeachunit openforfavoriteplushanimals/bedtimebooks. Plush animals can peek from some bins. Show a large cute collectionof ordinary owned stuffedbears/rabbits/dinosaurs, no text or characterbranding. These are EXISTING plushtoys, not new purchases. Do not add cars, LEGO or actionfigures; other toys go to thegameroom. Do notadddresserornewdecor. Do not obstructbathdoor, bedaccessorwindowbench. Preserve all scaleexcept productplacementillustrative; do not remove orstretchthewindow tofitcabinetry. Nopeopleorlabels. RenderexactlightoakKALLAXandwhitefabricDRONAlook;thisisaprovisionalstoragelayoutnotameasuredfit.\n",
       "Use case: precise-object-edit. EDIT Image1 only to correct the two IKEA KALLAX shelving units. Image2 is the exact actual product reference. Both cabinets in Image1 were rendered too tall and with FIVE tiers; the actual product has exactly FOUR TIERS HIGH x TWO CUBBIES WIDE perunit, EIGHTcubbies perunit, and totaluprightheight57.6inches. Correct them to TWOunitswithFOURTIERSonly, each30.1W15.4D57.6Hinches. Both units sidebyside atleftwall. Row layout of EACHunit: TOPROW TWOopen cubbies with a favoriteownedplushorbooks; SECONDROW TWOwhitefabricbins; THIRDROW TWOoakmatchingdoors; BOTTOMROW TWOwhitefabricbins. Thus acrossbothunits:4opencubbies+4doors+8whitebins=16cubbiesTOTAL. Delete the extraopenrow, SHORTENbothcabinets correspondingly so their tops are around headboardheight, not nearceiling. Do not makefiveorsixrows;do not resizecubbiestoavoidshortening. Keep samewoodtone, actualplushanimalspeekingfromwhitebins, actualIKEAform. Preserve every other part of Image1pixelcomposition: bed/nightstand, lamp, navy quilt, rug, desk/chair, architecture, slopes, window, bathdoor,woodfloor,camera. No newobjects,art,doors,labelsorpeople.\n"
-    ]
+    ],
+    "status": "Historical concept; current view uses movie-only or child-storage update"
   },
   {
     "room": "game",
@@ -90,7 +91,8 @@
     "tool": "Built-in image generation",
     "prompt": "Use case: precise-object-edit. PHOTOGRAPHIC FURNITURE INSERTION. Image1 is the ACTUAL1920x1080game-roomvideo frame and is the EDITTARGET. Preserve its EXACT camera framing, projection, room dimensions and EVERY architectural edge as a locked photograph. Do not invent a more symmetrical or biggerroom. Architectural lock: green verticallyribbedwall fills LEFTside; its corner with WHITEendwall remains atsamepixels; whiteendwallhas central-right DOORLESSOPENINGWITHVISIBLETWO-STAGEOAKSTEPUPINTOHALL; preserve exactjambs,openingwidth,height,stepcount/height,litbeyondhallandfargraydoor. FAR RIGHT EDGE has another partialdoorlessopening; it MUSTremainopenandfullyvisible. Keepallceilingslopes,oakfloorboardlines,lowbaseboards,outlets,wallgrille,existingwovenpendantanddaylightasphotographed. Do not add windows in this direction and do not rotate to face the opposite windowwall. Removeonlytheburned-in GAME ROOMcaption atbottom;nootherarchitecturalalteration.\nInsert only: TWO exact IKEA TROFAST lowpinewhitebin unitsfromImage2 sidebysideflushalongGREENwallontheLEFT, towarditsneartomidsection, stoppingwellbeforethegreen/whitecorner. Eachunit36.6Wx17.4Dx20.5H,3shallowwhitebinsabove3deepwhitebins,12binstotalacrosstwo. AddtheownedflatTV(approximately60in)onGREENwallabovetheunits, plainblackscreen. Image3 is thereusedfurnitureinventory;theseotherownedpieces(creamsofa,roundcoffeetable,drumkit)areBEHINDCAMERAinthisparticularangleandMUSTNOTbeaddedacrossanyvisiblepassage. Image4istheactualArticleMurrayCheckeredGray9x12woolrug,largealternatinggrayandivorysubtlecheckerweave;onlyapartialedgeinLEFTFOREGROUNDplayzone, doNOTcoverapproachtostepsorblockanydooropening. Image5istheactualwovenIKE AALSEDAlow23.6inchfloorstool;showTWOstackedatfrontLEFTextremeedgebycabinet,clearofthepath. A fewownedLEGObuildsandtoycarsonTROFASTtops,notonthefloor. NOstuffiesorKALLAXunits,thoseareinbedroom. ThebroadCENTERandRIGHTfloorfromcameratoTHESTEPSandrightopeningmustremainEMPTYandCONTINUOUS. Noaddedsofa,cabinet,tables,chairs,plants,art,doors,fakewindowsorpeople. Exactroomgeometrybeforedecoration. Thisisonepartialroomangle,nottheentirefurnitureplan. Preserve originalimagephotographyandlightingratherthanrebuildanewroom. No textorlabels.\n",
     "source": "Actual paused1080p video at12:12",
-    "geometryReview": "Astra confirmed main wall junction, stepped opening, right opening, pendant and vent positions against the unaltered frame."
+    "geometryReview": "Astra confirmed main wall junction, stepped opening, right opening, pendant and vent positions against the unaltered frame.",
+    "status": "Historical concept; current view uses movie-only or child-storage update"
   },
   {
     "room": "game-reverse",
@@ -100,7 +102,8 @@
     "editPrompts": [
       "Use case: precise-object-edit. Edit Image1, a proposed game-room furnishing. Correct ONLY the cream sofa and coffee table locations. The sofa currently blocks the open doorway/passage on the left near the windows. That entire opening, its jamb, threshold and a generous continuous strip of bare wood floor in front of and leading to it MUST be visible and unobstructed. Move the cream sofa strongly TOWARD THE CAMERA and slightly inward toward the center of the rug, so its farthest end stops substantially BEFORE the doorway. Show only a cropped portion of this same sofa at bottom-left, with much of its length outside the image. Its farthest arm must be no higher in the image than the current coffee table top: sofa must NOT extend into the rear half of the room or obscure any part of the left passage. Leave a visible open bare-wood walking lane between sofa back and white left wall continuing to the doorway. Move coffee table toward camera too, cropped at bottom center if necessary. This is not a full sofa showcase; showing the accessible route matters more than showing the whole sofa. Do not shrink the sofa to cheat fit. Preserve EVERY architectural pixel line, windows, dormers, pendant, green slatted wall, floor vanishing perspective and drum-kit/rug in right corner. The two windows and opening positions must stay fixed; do not widen room or move door. Do not add objects, people, text or decor. The near-right TROFAST edge may stay as is. Only relocate/crop sofa and table and expose the existing doorway/floor formerly hidden behind them.\n"
     ],
-    "source": "Actual paused1080p video16:22"
+    "source": "Actual paused1080p video16:22",
+    "status": "Historical concept; current view uses movie-only or child-storage update"
   },
   {
     "room": "bonus",
@@ -116,7 +119,8 @@
       "SG05"
     ],
     "limitations": "Proposed fixed golf view edited from the actual 16:01 walkthrough frame. Fan removal is proposed work. The window stays behind the screen and a required independent custom protection assembly, which is concealed and unverified. Sensor, projector, tee positions and scale are illustrative; no swing or glass-safety approval is implied.",
-    "correctionPrompt": "Use case: precise-object-edit\nChange ONLY the orientation of the single nearest black ceiling projector at the top center of the first image. It is projecting in the wrong direction. Rotate this same projector 180 degrees horizontally so its lens faces the impact screen at the far end of the room. From this camera looking toward the golf screen, we must see ONLY its black rear housing, vents and connections; NO blue ring, no glass lens pointing at us. The second input is the exact selected black BenQ LU935ST product reference for styling only, not a request to face its lens toward camera. Keep the projector suspended on the existing mount and in the same location and size.\nKeep everything else in image 1 pixel-for-pixel as far as possible: the real white room geometry and ceiling, lights, vent, fan cover, TWO separate tracking devices and their dark crossbar, fixed black padded enclosure and side catch nets, golf-course projection, two hitting mats and balls, oak flooring, camera, perspective, lighting and crop. Do not change any sensor, add objects, add text, labels or dimensions. Only the nearest projector rotates to aim at the golf screen."
+    "correctionPrompt": "Use case: precise-object-edit\nChange ONLY the orientation of the single nearest black ceiling projector at the top center of the first image. It is projecting in the wrong direction. Rotate this same projector 180 degrees horizontally so its lens faces the impact screen at the far end of the room. From this camera looking toward the golf screen, we must see ONLY its black rear housing, vents and connections; NO blue ring, no glass lens pointing at us. The second input is the exact selected black BenQ LU935ST product reference for styling only, not a request to face its lens toward camera. Keep the projector suspended on the existing mount and in the same location and size.\nKeep everything else in image 1 pixel-for-pixel as far as possible: the real white room geometry and ceiling, lights, vent, fan cover, TWO separate tracking devices and their dark crossbar, fixed black padded enclosure and side catch nets, golf-course projection, two hitting mats and balls, oak flooring, camera, perspective, lighting and crop. Do not change any sensor, add objects, add text, labels or dimensions. Only the nearest projector rotates to aim at the golf screen.",
+    "status": "Historical concept; current view uses movie-only or child-storage update"
   },
   {
     "room": "bonus",
@@ -128,7 +132,8 @@
       "B05",
       "SG06T"
     ],
-    "limitations": "Actual 16:07 return-wall view with proposed West Elm 32-inch Acorn cabinet ($899), separate solid-door Summit fridge ($1,399) and the already budgeted $500 touchscreen with included wall mount. Combined body width 46¾ inches before gaps and doors. No spanning counter, sink, stool or desk is included. PC tower is not pictured: its dry, ventilated, protected service position remains to be designed. The open route and both swings take priority; relocate the bar if measured clearance is inadequate."
+    "limitations": "Actual 16:07 return-wall view with proposed West Elm 32-inch Acorn cabinet ($899), separate solid-door Summit fridge ($1,399) and the already budgeted $500 touchscreen with included wall mount. Combined body width 46¾ inches before gaps and doors. No spanning counter, sink, stool or desk is included. PC tower is not pictured: its dry, ventilated, protected service position remains to be designed. The open route and both swings take priority; relocate the bar if measured clearance is inadequate.",
+    "status": "Historical concept; current view uses movie-only or child-storage update"
   },
   {
     "room": "bonus",
@@ -140,7 +145,8 @@
       "B05",
       "SG06T"
     ],
-    "limitations": "Both studies use the actual 16:07 reverse view, looking toward the rear return; the golf screen is behind the camera. They remove the B04 cabinet and keep the B05 solid-door fridge and SG06T display. Neither proves a safe occupied position during live golf. Both seated people, swivel/pull-out, end access, the open route, door/fridge operation and both actual 3-wood swings need a measured integrated design. Until approved, keep spectators outside the room during swings. Best first layout to measure: shallower furniture and easier to move. Upright seating offers less movie comfort than a sofa. Seated feet and bodies remain part of the clearance test."
+    "limitations": "Both studies use the actual 16:07 reverse view, looking toward the rear return; the golf screen is behind the camera. They remove the B04 cabinet and keep the B05 solid-door fridge and SG06T display. Neither proves a safe occupied position during live golf. Both seated people, swivel/pull-out, end access, the open route, door/fridge operation and both actual 3-wood swings need a measured integrated design. Until approved, keep spectators outside the room during swings. Best first layout to measure: shallower furniture and easier to move. Upright seating offers less movie comfort than a sofa. Seated feet and bodies remain part of the clearance test.",
+    "status": "Historical concept; current view uses movie-only or child-storage update"
   },
   {
     "room": "bonus",
@@ -155,7 +161,7 @@
     ],
     "limitations": "Both studies use the actual 16:07 reverse view, looking toward the rear return; the golf screen is behind the camera. They remove the B04 cabinet and keep the B05 solid-door fridge and SG06T display. Neither proves a safe occupied position during live golf. Both seated people, swivel/pull-out, end access, the open route, door/fridge operation and both actual 3-wood swings need a measured integrated design. Until approved, keep spectators outside the room during swings. Space-hungry candidate. The pictured right corner projects toward the entry and the fridge restricts access at the left. Empty tucked stools do not establish room for two riders to enter, turn or exit. Move or reject this layout if those conflicts survive measurement; the counter provides no impact protection.",
     "supersededBy": "bonus-seating-swivel-drinks.jpg",
-    "status": "Historical rejected rectangular-counter view; not the active option B."
+    "status": "Historical concept; current view uses movie-only or child-storage update"
   },
   {
     "room": "bonus",
@@ -168,7 +174,8 @@
       "B05",
       "SG06T"
     ],
-    "limitations": "Both studies use the actual 16:07 reverse view, looking toward the rear return; the golf screen is behind the camera. They remove the B04 cabinet and keep the B05 solid-door fridge and SG06T display. Neither proves a safe occupied position during live golf. Both seated people, swivel/pull-out, end access, the open route, door/fridge operation and both actual 3-wood swings need a measured integrated design. Until approved, keep spectators outside the room during swings. 69¾ inches of body widths in a straight row: 2 × 20½-inch stools + 14-inch table + 14¾-inch fridge, before gaps and swivel/entry clearance. Removing the counter reduces front-to-back bulk, but this side-by-side arrangement needs more wall width. The worksheet tests a 36-inch occupied envelope: 19½-inch stool depth plus an illustrative 16½ inches for knees/feet. It is only a tape-out assumption, not a clearance standard. Test occupied rotation and table reach too."
+    "limitations": "Both studies use the actual 16:07 reverse view, looking toward the rear return; the golf screen is behind the camera. They remove the B04 cabinet and keep the B05 solid-door fridge and SG06T display. Neither proves a safe occupied position during live golf. Both seated people, swivel/pull-out, end access, the open route, door/fridge operation and both actual 3-wood swings need a measured integrated design. Until approved, keep spectators outside the room during swings. 69¾ inches of body widths in a straight row: 2 × 20½-inch stools + 14-inch table + 14¾-inch fridge, before gaps and swivel/entry clearance. Removing the counter reduces front-to-back bulk, but this side-by-side arrangement needs more wall width. The worksheet tests a 36-inch occupied envelope: 19½-inch stool depth plus an illustrative 16½ inches for knees/feet. It is only a tape-out assumption, not a clearance standard. Test occupied rotation and table reach too.",
+    "status": "Historical concept; current view uses movie-only or child-storage update"
   },
   {
     "room": "bonus",
@@ -182,7 +189,7 @@
       "products/MVAV01.jpg"
     ],
     "promptFile": "movie-guest-render-prompts.txt",
-    "status": "Current alternative",
+    "status": "Current movie-room alternative",
     "limitations": "TV mode. Actual window/fan retained. Gray side door is outside source view and must remain accessible.",
     "review": "Astra6.2 compared architecture and exact retailer references; dimensions remain unmeasured. Projection soundbar conflict corrected after review."
   },
@@ -195,7 +202,7 @@
       "products/MVPR01.jpg"
     ],
     "promptFile": "movie-guest-render-prompts.txt",
-    "status": "Current alternative",
+    "status": "Current movie-room alternative",
     "limitations": "Corrected projection alternative. Soundbar/subwoofer omitted pending placement clear of projector beam and cabinet movement. Brightness and screen height illustrative.",
     "review": "Astra6.2 compared architecture and exact retailer references; dimensions remain unmeasured. Projection soundbar conflict corrected after review."
   },
@@ -209,7 +216,7 @@
       "products/B05.jpg"
     ],
     "promptFile": "movie-guest-render-prompts.txt",
-    "status": "Current alternative",
+    "status": "Current movie-room alternative",
     "limitations": "Existing cabinet/fridge are counted once in any bonus-room recipe. No monitor, PC or extra counter.",
     "review": "Astra6.2 compared architecture and exact retailer references; dimensions remain unmeasured. Projection soundbar conflict corrected after review."
   },
@@ -228,5 +235,50 @@
     "status": "Current guest-suite concept",
     "limitations": "Queen guest proposal; verify103-inch bed/stand run,45-inch headboard/slope, seated headroom and bench/bath access.",
     "review": "Astra6.2 compared architecture and exact retailer references; dimensions remain unmeasured. Projection soundbar conflict corrected after review."
+  },
+  {
+    "room": "game",
+    "image": "game-lego-storage.jpg",
+    "status": "Current",
+    "tool": "Built-in image generation",
+    "promptFile": "child-storage-render-prompts.txt",
+    "references": [
+      "game-selected-products.jpg",
+      "products/LG01.jpg",
+      "products/LG02.jpg",
+      "products/LG03.jpg",
+      "products/LG05.jpg"
+    ],
+    "limitations": "Table/chair/bin arrangement is illustrative. Check occupied and deployed positions against every access route."
+  },
+  {
+    "room": "game-reverse",
+    "image": "game-lego-storage-reverse.jpg",
+    "status": "Current",
+    "tool": "Built-in image generation",
+    "promptFile": "child-storage-render-prompts.txt",
+    "references": [
+      "game-reverse-selected-products.jpg",
+      "products/LG01.jpg",
+      "products/LG02.jpg",
+      "products/LG03.jpg",
+      "products/LG05.jpg"
+    ],
+    "limitations": "Same selected products; movable chair/bin positions vary between the two AI perspectives."
+  },
+  {
+    "room": "elliott",
+    "image": "elliott-low-plush-storage-v2.jpg",
+    "status": "Current",
+    "tool": "Built-in image generation",
+    "promptFile": "child-storage-render-prompts.txt",
+    "references": [
+      "tour-hd/0826s.jpg",
+      "products/R07.jpg",
+      "products/E09.jpg",
+      "products/E03.jpg",
+      "products/E04.jpg"
+    ],
+    "limitations": "Storage-focused reverse view; bed remains behind camera. Four-door correction applied. Picture labels are DIY. Desk details/room scale approximate. Check115¼-inch wall run and door clearance."
   }
 ]

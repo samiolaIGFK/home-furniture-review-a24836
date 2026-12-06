@@ -1,0 +1,1477 @@
+{
+  "property": "5945 Royal Crest Drive, Dallas, TX · 6,083 sq ft replacement home",
+  "checked": "2026-12-05",
+  "scope": "Complete room/space crosswalk for retained tour and actual first-floor SVG. Room dimensions in feet; all field-clear dimensions and ceiling heights unverified.",
+  "primaryConclusion": "The provisional 12 × 17-ft flex room is still the longest listed available candidate. Eighteen feet is not a universal golf minimum. The selected fixed SIGPRO model recommends a 17-ft room, but this does not verify the full DUO / glass-protection / both-handed 3-wood installation. Keep current room assignments until measured; no bedroom swap creates more listed straight length.",
+  "identityResolution": {
+    "topic": "Which room is 16 × 12?",
+    "strongestEvidence": "Feature triangulation supports Bedroom 4 as probably the 14×13 without a listed built-in. The 16×12 is more likely among the two bench rooms. Each of the other two rows has a built-in, walk-in closet and ensuite, without tub/shower labels.",
+    "nonOrderSupportedAlternatives": [
+      "Elliott/Bedroom 2 = 16×12, Bedroom 3 = 14×13, Bedroom 4 = 14×13.",
+      "Elliott/Bedroom 2 = 14×13, Bedroom 3 = 16×12, Bedroom 4 = 14×13."
+    ],
+    "residualAlternative": "If Bedroom 4 has cabinetry out of frame or listing feature coding is incomplete, Bedroom 4 could be 16×12 and both bench rooms 14×13.",
+    "whyPhotosCannotBreakTie": "The two rooms show portions of dormer walls; opposing end walls and both terminals of the long dimension are not visible together, the camera is wide-angle, and no measured camera/lens/room object provides a scale. Closet and bathroom finishes identify the suites but their sizes are never cross-referenced.",
+    "precision": "No room size derived from image pixels, number of floorboards, appliance/door size, room-list order or similar-house plan."
+  },
+  "userConfirmed": [
+    "Game room is the first upstairs space; users walk through it to every bedroom; no separating doors. Keep an unobstructed through path. Do not repurpose it for golf.",
+    "Latest clarification: stuffed animals belong in Elliott’s bedroom. Other toys, LEGO, Hot Wheels and video games belong in the game room.",
+    "Primary, guest, Sam’s office and Elliott’s tub suite are excluded from golf reassignment. Jessica’s assignment remains proposed."
+  ],
+  "candidateOrder": [
+    "bonus",
+    "jessica",
+    "flexbed"
+  ],
+  "roomComparison": {
+    "nominalArea": "12×17=204 ft², 16×12=192 ft², 14×13=182 ft². Neither floor area nor diagonal measures a playable bay.",
+    "nominalDepthShortfallVsDealer": "Available listed axes are 17 / 16 / 14 ft. Against this selected fixed model’s 17-ft room guidance, those are nominally equal / 1 ft short / 3 ft short, before any custom constraints. The dealer DUO build separately lists 18 ft; an approved custom implementation is required for a shorter room. No universal 18-ft cutoff is used.",
+    "behindTeeIllustration": "The selected SIGPRO model has published room guidance of 11′6″ W × 17′ D × 9′ H. Its maker advises standing 10–12 ft from the screen and allowing 12–16 inches behind the screen. In a truly clear 17-ft bay, those figures leave approximately 3′8″–6 ft behind the golfer reference plane before any extra guard depth, furniture or trim. This arithmetic does not establish ball position, either 3-wood swing, or a complete approved installation.",
+    "height": "Selected enclosure’s room guidance is 9 ft high; DUO dealer implementation lists 9 ft 4 in. Those do not establish sensor mounting or either golfer’s 3-wood clearance. Measure from finished mat height throughout both swing paths, under slopes, fan, lights and grilles.",
+    "priority": "Measure the separate flex room first, then Bedroom 4 if its ceiling is materially better, then the dormer bedroom. A 3-wood is only modestly shorter than many drivers: do not infer its clearance from omitting driver."
+  },
+  "dimensionSources": [
+    {
+      "title": "New-house listing and media links",
+      "url": "https://www.zillow.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/26756842_zpid/",
+      "verified": "6,083 sq ft, 5 bedrooms, MLS 21379895. Floor-plan link resolves to first-floor SVG. The 3D link in the accessible listing representation resolves to a panorama thumbnail."
+    },
+    {
+      "title": "MLS room and feature table",
+      "url": "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+      "verified": "Snapshots of 21183855 and 21379895 repeat the room dimensions and three upper bedroom feature sets. Room numbers/order change between presentations; use type, dimensions and features together."
+    },
+    {
+      "title": "New listing room table",
+      "url": "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/",
+      "verified": "MLS 21379895 repeats upstairs game 16×20, bonus 12×17 and the three bedroom dimension pairs. Syndicated from same MLS, not a second measurement."
+    },
+    {
+      "title": "Syndicated room-feature cross-check",
+      "url": "https://realtorkonda.com/property/dallas-tx/northaven-park-add/5945-royal-crest-drive-75230",
+      "verified": "Two bedrooms list built-in features; their dimensions are 16×12 and 14×13. A different 14×13 omits this feature. May be incomplete."
+    },
+    {
+      "title": "Agent video",
+      "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+      "verified": "Tour property identity based on exact listing description, facade, interiors, pool and room/facility count. Public video storyboard sampled at 10-second intervals. Direct frame time links accompany every room. Host labels are independent of MLS record order. English automatic caption track advertised by player returned zero bytes, including on recheck; no numeric statements attributed to narration."
+    },
+    {
+      "title": "Actual first-floor scan SVG",
+      "url": "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg",
+      "verified": "Printed labels and first-floor dimensions transcribed directly. Stairs (Up) and Garage Not Shown. No second floor or ceiling schedule."
+    },
+    {
+      "title": "New-house listing gallery",
+      "url": "https://www.movoto.com/dallas-tx/5945-royal-crest-dr-dallas-tx-75230/pid_tjgrcat0nh/",
+      "verified": "Use retained new-construction 35-photo gallery from NTREIS 21183855 https://pi.movoto.com/p/402/ URLs, not the overwritten old-house portal data. Direct URLs are in work/new-house-photo-sources.json."
+    },
+    {
+      "title": "Zillow 3D Home measurement guidance",
+      "url": "https://www.zillow.com/3d-home/guidelines/",
+      "verified": "Scan amounts are approximate, not field dimensions for procurement."
+    },
+    {
+      "title": "Zillow viewer link",
+      "url": "https://www.zillow.com/view-3d-home/f1f51aab-2714-42d7-abf6-23bc22245c05/",
+      "verified": "Normal public viewer was inaccessible to this review. No second-floor geometry or timed panoramas verified from it."
+    },
+    {
+      "title": "NTREIS old and new virtual tour links",
+      "urls": [
+        "https://www.propertypanorama.com/instaview/ntreis/21183855",
+        "https://www.propertypanorama.com/instaview/ntreis/21379895"
+      ],
+      "verified": "Both previously returned address-specific Tour Unavailable pages; recheck furnished no live plan."
+    },
+    {
+      "title": "Dallas Open Data construction permit",
+      "url": "https://www.dallasopendata.com/resource/e7gq-4sah.json?permit_number=2403261003_188662537-001",
+      "dataset": "https://www.dallasopendata.com/Services/Building-Permits/e7gq-4sah",
+      "verified": "Permit 2403261003_188662537-001 lists Caldwell Residential LLC. Permit area is not a room measurement. City register entries have no upstairs room geometry; the 2023 demolition is separate."
+    },
+    {
+      "title": "Dallas city records access",
+      "url": "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/pages/online-records.aspx",
+      "verified": "City directs requests for historical site-plan/document copies through its open records process. No records request or message sent."
+    },
+    {
+      "title": "Caldwell Residential",
+      "url": "https://www.caldwellresidential.com/",
+      "verified": "Public site supplies a contact form; no identified address-specific interior plan."
+    },
+    {
+      "title": "District account record",
+      "url": "https://www.dallascad.org/AcctDetailRes.aspx?ID=00000413590000000",
+      "verified": "Parcel-level account and historic footprint content; no room-level blueprint verified."
+    },
+    {
+      "title": "Listing agent site",
+      "url": "https://www.sergioandsheila.com/listing-detail/1188810073/5945-Royal-Crest-Drive-Dallas-TX",
+      "verified": "New-house MLS listing located. No upper-floor blueprint recovered from the public listing representation or alternate broker listings."
+    },
+    {
+      "title": "Trackman DUO manufacturer",
+      "url": "https://www.trackman.com/golf/launch-monitors/trackman-io",
+      "verified": "DUO permits two handednesses in bays as narrow as 10 ft. General sensor tracking language is not clearance approval."
+    },
+    {
+      "title": "Trackman simulator tech specs",
+      "url": "https://www.trackman.com/golf/simulator/tech-specs",
+      "verified": "Recommended room 15+ ft wide, 18+ ft deep, 10+ ft high. Its separate minimum section expressly addresses a single dexterity, off-center bay."
+    },
+    {
+      "title": "Selected US dealer DUO Home Edition",
+      "url": "https://shopindoorgolf.com/products/trackman-io-duo?variant=41944657723481",
+      "verified": "DUO-specific dealer table names minimum 9′6″ width, 18′ depth and 9′4″ ceiling, two tee zones and at least 8′6″ ball to screen."
+    },
+    {
+      "title": "Selected HomeCourse screen requirements",
+      "url": "https://homecoursegolf.com/resources/",
+      "verified": "Maker recommends screen 18″ from wall, says at least 10′6″ width with Pro-Arms fully extended and housing no more than 8′ above floor. Screen-mount height is independent of required tracker height."
+    },
+    {
+      "title": "Fixed SIGPRO model / protection guidance",
+      "url": "https://support.shopindoorgolf.com/en-US/sigpro-simulator-enclosure-dimensions-and-space-requirements-1135673",
+      "verified": "Exact fixed commercial 10 ft 5 in wide model and 11 ft 6 in × 17 ft × 9 ft room guidance."
+    },
+    {
+      "title": "Fixed SIGPRO model / protection guidance",
+      "url": "https://support.shopindoorgolf.com/en-US/how-to-clean-and-prevent-dirty-golf-simulator-screens-1125438",
+      "verified": "SIGPRO golfer-to-screen 10–12 ft bounce-back guidance."
+    },
+    {
+      "title": "Fixed SIGPRO model / protection guidance",
+      "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-wrinkles-in-your-impact-screen-1125434",
+      "verified": "12–16 in wall-to-screen airspace for impact absorption."
+    },
+    {
+      "title": "Fixed SIGPRO model / protection guidance",
+      "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-excess-ball-bounce-back-in-my-golf-simulator-1126520",
+      "verified": "Additional archery netting/backing layers may attenuate rebound. Does not certify window protection."
+    }
+  ],
+  "rooms": [
+    {
+      "id": "foyer",
+      "room": "Entry, foyer and main stairs",
+      "level": "first",
+      "mlsFeet": null,
+      "scanFeetInches": "19′4″ × 16′5″",
+      "identityConfidence": "high",
+      "visualEvidence": "Front door, curved white stair, wood cap rail and office door match the plan and listing. Downstairs-to-upstairs route continues at 12:00.",
+      "limits": "Foyer dimension includes an irregular circulation footprint. Entry and stair have no independent usable furnishing width in the plan.",
+      "video": [
+        {
+          "seconds": 140,
+          "time": "2:20",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=140s",
+          "frame": "dimensions/0140s.jpg"
+        },
+        {
+          "seconds": 150,
+          "time": "2:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=150s",
+          "frame": "dimensions/0150s.jpg"
+        },
+        {
+          "seconds": 160,
+          "time": "2:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=160s",
+          "frame": "dimensions/0160s.jpg"
+        },
+        {
+          "seconds": 210,
+          "time": "3:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=210s",
+          "frame": "dimensions/0210s.jpg"
+        },
+        {
+          "seconds": 990,
+          "time": "16:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=990s",
+          "frame": "dimensions/0990s.jpg"
+        },
+        {
+          "seconds": 1000,
+          "time": "16:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=1000s",
+          "frame": "dimensions/1000s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-04.webp",
+        "assets/listing-19.webp"
+      ],
+      "dimensionSources": [
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "sam",
+      "room": "Sam’s front office / study",
+      "level": "first",
+      "mlsFeet": "19 × 14",
+      "scanFeetInches": "13′0″ × 21′3″",
+      "identityConfidence": "high",
+      "visualEvidence": "Coffered ceiling, tall openings and flanking open shelves. Unique front office on scan beside foyer.",
+      "limits": "MLS and scan differ even after the axes are aligned.",
+      "video": [
+        {
+          "seconds": 170,
+          "time": "2:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=170s",
+          "frame": "dimensions/0170s.jpg"
+        },
+        {
+          "seconds": 180,
+          "time": "3:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=180s",
+          "frame": "dimensions/0180s.jpg"
+        },
+        {
+          "seconds": 190,
+          "time": "3:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=190s",
+          "frame": "dimensions/0190s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-20.webp",
+        "assets/listing-21.webp",
+        "assets/listing-22.webp"
+      ],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/",
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "guest",
+      "room": "Downstairs guest suite / first bedroom toured",
+      "level": "first",
+      "mlsFeet": "15 × 13",
+      "scanFeetInches": "18′1″ × 13′1″",
+      "identityConfidence": "high",
+      "visualEvidence": "Front-windowed staged bedroom after office. Tour matches chandelier and twin framed art in gallery. Only secondary first-floor bedroom.",
+      "limits": "Long-side discrepancy 3′1″. Scan outline includes a recessed area near entry. No upstairs scan can be inferred from it.",
+      "video": [
+        {
+          "seconds": 230,
+          "time": "3:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=230s",
+          "frame": "dimensions/0230s.jpg"
+        },
+        {
+          "seconds": 240,
+          "time": "4:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=240s",
+          "frame": "dimensions/0240s.jpg"
+        },
+        {
+          "seconds": 280,
+          "time": "4:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=280s",
+          "frame": "dimensions/0280s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-35.webp"
+      ],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/",
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "guestbath",
+      "room": "Guest en-suite bathroom",
+      "level": "first",
+      "mlsFeet": null,
+      "scanFeetInches": "9′10″ × 8′2″",
+      "identityConfidence": "high",
+      "visualEvidence": "Sage-tiled wall, blush-wood vanity and glass shower immediately after guest room. Scan places this bathroom adjacent to guest bedroom near stairs.",
+      "limits": "Bathroom label in scan is generic. Matching to guest is by position and tour.",
+      "video": [
+        {
+          "seconds": 250,
+          "time": "4:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=250s",
+          "frame": "dimensions/0250s.jpg"
+        },
+        {
+          "seconds": 260,
+          "time": "4:20",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=260s",
+          "frame": "dimensions/0260s.jpg"
+        },
+        {
+          "seconds": 270,
+          "time": "4:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=270s",
+          "frame": "dimensions/0270s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-30.webp"
+      ],
+      "dimensionSources": [
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "living",
+      "room": "Main living room",
+      "level": "first",
+      "mlsFeet": "24 × 21",
+      "scanFeetInches": "25′7″ × 22′8″",
+      "identityConfidence": "high",
+      "visualEvidence": "Fireplace, rear pool glazing and adjacent solid art wall make match specific.",
+      "limits": "Open kitchen/dining/living boundary definitions may differ. Clear furniture spacing unmeasured.",
+      "video": [
+        {
+          "seconds": 300,
+          "time": "5:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=300s",
+          "frame": "dimensions/0300s.jpg"
+        },
+        {
+          "seconds": 310,
+          "time": "5:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=310s",
+          "frame": "dimensions/0310s.jpg"
+        },
+        {
+          "seconds": 330,
+          "time": "5:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=330s",
+          "frame": "dimensions/0330s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-09.webp",
+        "assets/listing-10.webp",
+        "assets/listing-11.webp"
+      ],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/",
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "room": "Kitchen and island",
+      "level": "first",
+      "mlsFeet": "21 × 12",
+      "scanFeetInches": "22′4″ × 12′1″",
+      "identityConfidence": "high",
+      "visualEvidence": "Tour Kitchen label, pendants and waterfall island match plan and gallery.",
+      "limits": "These are overall zones, not island length or aisle width.",
+      "video": [
+        {
+          "seconds": 340,
+          "time": "5:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=340s",
+          "frame": "dimensions/0340s.jpg"
+        },
+        {
+          "seconds": 350,
+          "time": "5:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=350s",
+          "frame": "dimensions/0350s.jpg"
+        },
+        {
+          "seconds": 370,
+          "time": "6:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=370s",
+          "frame": "dimensions/0370s.jpg"
+        },
+        {
+          "seconds": 390,
+          "time": "6:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=390s",
+          "frame": "dimensions/0390s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-12.webp",
+        "assets/listing-13.webp",
+        "assets/listing-14.webp",
+        "assets/listing-15.webp",
+        "assets/listing-16.webp"
+      ],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/",
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "pantry",
+      "room": "Walk-in working pantry",
+      "level": "first",
+      "mlsFeet": null,
+      "scanFeetInches": "9′3″ × 10′9″",
+      "identityConfidence": "high",
+      "visualEvidence": "Pantry title, secondary sink, light cabinetry, shelving. Scan names pantry next to kitchen.",
+      "limits": "Includes cabinetry; aisle unmeasured.",
+      "video": [
+        {
+          "seconds": 410,
+          "time": "6:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=410s",
+          "frame": "dimensions/0410s.jpg"
+        },
+        {
+          "seconds": 420,
+          "time": "7:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=420s",
+          "frame": "dimensions/0420s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-17.webp"
+      ],
+      "dimensionSources": [
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "dining",
+      "room": "Dining area",
+      "level": "first",
+      "mlsFeet": "21 × 15",
+      "scanFeetInches": "21′0″ × 14′0″",
+      "identityConfidence": "high",
+      "visualEvidence": "Dining Area title, chandelier, rear pool wall and connection to kitchen.",
+      "limits": "One-foot discrepancy on short side.",
+      "video": [
+        {
+          "seconds": 450,
+          "time": "7:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=450s",
+          "frame": "dimensions/0450s.jpg"
+        },
+        {
+          "seconds": 460,
+          "time": "7:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=460s",
+          "frame": "dimensions/0460s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-18.webp"
+      ],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/",
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "mud",
+      "room": "Mudroom / built-in drop zone",
+      "level": "first",
+      "mlsFeet": null,
+      "scanFeetInches": "9′11″ × 5′9″",
+      "identityConfidence": "moderate-high",
+      "visualEvidence": "Green storage and bench between dining tour and garage. Scan labels centrally placed mudroom near pantry, garage and hall.",
+      "limits": "Frame is a detail view. Depth of built-ins and clear aisle unknown.",
+      "video": [
+        {
+          "seconds": 470,
+          "time": "7:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=470s",
+          "frame": "dimensions/0470s.jpg"
+        }
+      ],
+      "mlsGallery": [],
+      "dimensionSources": [
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "garage",
+      "room": "Three-car garage",
+      "level": "first",
+      "mlsFeet": null,
+      "scanFeetInches": null,
+      "identityConfidence": "high",
+      "visualEvidence": "Overhead doors and exterior side garage court. Listing describes three-car garage.",
+      "limits": "Scan explicitly omits garage. No bay dimensions.",
+      "video": [
+        {
+          "seconds": 490,
+          "time": "8:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=490s",
+          "frame": "dimensions/0490s.jpg"
+        },
+        {
+          "seconds": 570,
+          "time": "9:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=570s",
+          "frame": "dimensions/0570s.jpg"
+        }
+      ],
+      "mlsGallery": [],
+      "dimensionSources": []
+    },
+    {
+      "id": "dpowder",
+      "room": "Downstairs powder bathroom",
+      "level": "first",
+      "mlsFeet": null,
+      "scanFeetInches": "10′7″ × 5′5″",
+      "identityConfidence": "high identity; moderate scan assignment",
+      "visualEvidence": "Tour label, floral wall and scalloped vanity match photo 26. The other non-primary bath on scan is by the laundry/patio, apart from the guest en-suite.",
+      "limits": "Floor scan uses a generic bathroom label. Confirm footprint before buying.",
+      "video": [
+        {
+          "seconds": 510,
+          "time": "8:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=510s",
+          "frame": "dimensions/0510s.jpg"
+        },
+        {
+          "seconds": 520,
+          "time": "8:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=520s",
+          "frame": "dimensions/0520s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-26.webp"
+      ],
+      "dimensionSources": [
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "laundry",
+      "room": "Laundry",
+      "level": "first",
+      "mlsFeet": "13 × 10",
+      "scanFeetInches": "13′7″ × 9′9″",
+      "identityConfidence": "high",
+      "visualEvidence": "Laundry title and sage built-in upper/lower cabinetry near primary suite on relationship map.",
+      "limits": "Clear utility and door dimensions unknown.",
+      "video": [
+        {
+          "seconds": 540,
+          "time": "9:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=540s",
+          "frame": "dimensions/0540s.jpg"
+        },
+        {
+          "seconds": 550,
+          "time": "9:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=550s",
+          "frame": "dimensions/0550s.jpg"
+        },
+        {
+          "seconds": 580,
+          "time": "9:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=580s",
+          "frame": "dimensions/0580s.jpg"
+        }
+      ],
+      "mlsGallery": [],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/",
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "primary",
+      "room": "Primary bedroom",
+      "level": "first",
+      "mlsFeet": "19 × 15",
+      "scanFeetInches": "18′6″ × 16′9″",
+      "identityConfidence": "high",
+      "visualEvidence": "Primary Bedroom title, two slender windows around bed and deep glazed door to patio.",
+      "limits": "Overall room size depends on how the entry recess is treated.",
+      "video": [
+        {
+          "seconds": 590,
+          "time": "9:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=590s",
+          "frame": "dimensions/0590s.jpg"
+        },
+        {
+          "seconds": 600,
+          "time": "10:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=600s",
+          "frame": "dimensions/0600s.jpg"
+        },
+        {
+          "seconds": 710,
+          "time": "11:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=710s",
+          "frame": "dimensions/0710s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-34.webp"
+      ],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/",
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "primarybath",
+      "room": "Primary bathroom",
+      "level": "first",
+      "mlsFeet": null,
+      "scanFeetInches": "19′6″ × 17′8″",
+      "identityConfidence": "high",
+      "visualEvidence": "Marble-arched tub recess, glass shower and long window vanity.",
+      "limits": "Bathroom footprint covers fixtures and passages.",
+      "video": [
+        {
+          "seconds": 610,
+          "time": "10:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=610s",
+          "frame": "dimensions/0610s.jpg"
+        },
+        {
+          "seconds": 620,
+          "time": "10:20",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=620s",
+          "frame": "dimensions/0620s.jpg"
+        },
+        {
+          "seconds": 630,
+          "time": "10:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=630s",
+          "frame": "dimensions/0630s.jpg"
+        },
+        {
+          "seconds": 640,
+          "time": "10:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=640s",
+          "frame": "dimensions/0640s.jpg"
+        },
+        {
+          "seconds": 650,
+          "time": "10:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=650s",
+          "frame": "dimensions/0650s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-27.webp",
+        "assets/listing-28.webp",
+        "assets/listing-29.webp"
+      ],
+      "dimensionSources": [
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "primaryclosets",
+      "room": "Primary closets 1 and 2",
+      "level": "first",
+      "mlsFeet": null,
+      "scanFeetInches": "One closet 11′10″ × 14′10″; second closet has no printed dimensions",
+      "identityConfidence": "high for pair; individual numbered-to-sized correspondence open",
+      "visualEvidence": "Two separately labeled primary closets in video and two similarly placed closet labels on plan.",
+      "limits": "No reliable evidence that tour Closet 1 or 2 maps to the single printed dimension. Do not apply it to both.",
+      "video": [
+        {
+          "seconds": 660,
+          "time": "11:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=660s",
+          "frame": "dimensions/0660s.jpg"
+        },
+        {
+          "seconds": 690,
+          "time": "11:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=690s",
+          "frame": "dimensions/0690s.jpg"
+        },
+        {
+          "seconds": 700,
+          "time": "11:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=700s",
+          "frame": "dimensions/0700s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-23.webp",
+        "assets/listing-24.webp"
+      ],
+      "dimensionSources": [
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "gameroom",
+      "room": "Elliott’s game room / mandatory passage to bedrooms",
+      "level": "second",
+      "mlsFeet": "16 × 20",
+      "scanFeetInches": null,
+      "identityConfidence": "high",
+      "visualEvidence": "Unique Game Room title, green slatted wall, pendant, window-end roof transitions and opening reached by steps. User directly confirms first area after stairs, open to circulation through it to all bedrooms.",
+      "limits": "No measured ceiling span or unobstructed 16×20 rectangle. Preserve walk-through route; store toys and LEGO, Hot Wheels and games here. Game room is excluded from golf choices.",
+      "video": [
+        {
+          "seconds": 720,
+          "time": "12:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=720s",
+          "frame": "dimensions/0720s.jpg"
+        },
+        {
+          "seconds": 730,
+          "time": "12:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=730s",
+          "frame": "dimensions/0730s.jpg"
+        },
+        {
+          "seconds": 740,
+          "time": "12:20",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=740s",
+          "frame": "dimensions/0740s.jpg"
+        },
+        {
+          "seconds": 770,
+          "time": "12:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=770s",
+          "frame": "dimensions/0770s.jpg"
+        },
+        {
+          "seconds": 980,
+          "time": "16:20",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=980s",
+          "frame": "dimensions/0980s.jpg"
+        }
+      ],
+      "mlsGallery": [],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
+      ]
+    },
+    {
+      "id": "upowder",
+      "room": "Upstairs powder bathroom off game-room sequence",
+      "level": "second",
+      "mlsFeet": null,
+      "scanFeetInches": null,
+      "identityConfidence": "high",
+      "visualEvidence": "Powder Bathroom 2 title, round mirror, teal vanity and tile match gallery.",
+      "limits": "No published individual room size. No door-direction inference.",
+      "video": [
+        {
+          "seconds": 750,
+          "time": "12:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=750s",
+          "frame": "dimensions/0750s.jpg"
+        },
+        {
+          "seconds": 760,
+          "time": "12:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=760s",
+          "frame": "dimensions/0760s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-31.webp"
+      ],
+      "dimensionSources": []
+    },
+    {
+      "id": "elliott",
+      "room": "Video Bedroom 2 / Elliott’s bathtub suite",
+      "level": "second",
+      "mlsFeet": "14 × 13 or 16 × 12",
+      "scanFeetInches": null,
+      "identityConfidence": "high room/bath identification; exact dimension unresolved",
+      "visualEvidence": "Pale paneled bench below inset dormer window, sloping flanks, bath doorway. Bathroom 2 label, pale grid vanity and blue-gray sconces in gallery 32. Tub and spout at 13:40.",
+      "limits": "Two bedroom MLS records list built-in cabinetry; only one is 16×12. Both this room and Bedroom 3 have benches. No listing row gives tub/shower identity. Occupied/excluded for golf.",
+      "video": [
+        {
+          "seconds": 790,
+          "time": "13:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=790s",
+          "frame": "dimensions/0790s.jpg"
+        },
+        {
+          "seconds": 800,
+          "time": "13:20",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=800s",
+          "frame": "dimensions/0800s.jpg"
+        },
+        {
+          "seconds": 810,
+          "time": "13:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=810s",
+          "frame": "dimensions/0810s.jpg"
+        },
+        {
+          "seconds": 820,
+          "time": "13:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=820s",
+          "frame": "dimensions/0820s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-32.webp"
+      ],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
+      ],
+      "likelyRecord": "One of the two built-in/ensuite/walk-in records; no justified preference within pair."
+    },
+    {
+      "id": "bath2",
+      "room": "Bathroom 2 / Elliott’s tub",
+      "level": "second",
+      "mlsFeet": null,
+      "scanFeetInches": null,
+      "identityConfidence": "high",
+      "visualEvidence": "Bath follows direct doorway from Bedroom 2; blue-gray sconces, pale grid vanity and white tiled alcove tub.",
+      "limits": "Tub verified visually. En-suite size and its dimensions absent from MLS.",
+      "video": [
+        {
+          "seconds": 810,
+          "time": "13:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=810s",
+          "frame": "dimensions/0810s.jpg"
+        },
+        {
+          "seconds": 820,
+          "time": "13:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=820s",
+          "frame": "dimensions/0820s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-32.webp"
+      ],
+      "dimensionSources": []
+    },
+    {
+      "id": "flexbed",
+      "room": "Video Bedroom 3 / spare upper bedroom",
+      "level": "second",
+      "mlsFeet": "14 × 13 or 16 × 12",
+      "scanFeetInches": null,
+      "identityConfidence": "high bedroom/bath sequence; exact dimension unresolved",
+      "visualEvidence": "Dark built-in window bench and two small sconces, sloped dormer cheeks, black fan, solid door beside recess. Bathroom 3 title and glass shower follow; 14:30 shows same dark bench and fan.",
+      "limits": "Partial perspectives do not show both length endpoints or provide a calibrated scale. Closet/door use and all swing-height spans are unmeasured.",
+      "video": [
+        {
+          "seconds": 840,
+          "time": "14:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=840s",
+          "frame": "dimensions/0840s.jpg"
+        },
+        {
+          "seconds": 850,
+          "time": "14:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=850s",
+          "frame": "dimensions/0850s.jpg"
+        },
+        {
+          "seconds": 870,
+          "time": "14:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=870s",
+          "frame": "dimensions/0870s.jpg"
+        }
+      ],
+      "mlsGallery": [],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
+      ],
+      "likelyRecord": "One of the two built-in/ensuite/walk-in records. Both remaining assignments to Bedrooms 2/3 satisfy the physical evidence.",
+      "golf": {
+        "nominalBounds": "16′ long × 12′ wide or 14′ long × 13′ wide",
+        "boxAreaSqFt": [
+          182,
+          192
+        ],
+        "ceiling": "Center and slopes visible; unobstructed full-height width, fan clearance and flat span unknown.",
+        "surveyPriority": 3,
+        "officeImplication": "Desk use compatible in principle with a window recess. Substituting this room for golf loses listed depth and the dormer reduces usable overhead width.",
+        "historicalDealerDepthDeficitFt": [
+          2,
+          4
+        ]
+      },
+      "bestView": {
+        "seconds": 836,
+        "time": "13:56",
+        "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=836s",
+        "frame": "tour-hd/0836s.jpg"
+      }
+    },
+    {
+      "id": "bath3",
+      "room": "Bathroom 3 / spare bedroom en-suite",
+      "level": "second",
+      "mlsFeet": null,
+      "scanFeetInches": null,
+      "identityConfidence": "high bath number; high association by tour sequence",
+      "visualEvidence": "Bathroom 3 title and niche in glass-walled tiled shower between two shots of the dark-window-bench bedroom.",
+      "limits": "No published bathroom dimensions.",
+      "video": [
+        {
+          "seconds": 850,
+          "time": "14:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=850s",
+          "frame": "dimensions/0850s.jpg"
+        },
+        {
+          "seconds": 860,
+          "time": "14:20",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=860s",
+          "frame": "dimensions/0860s.jpg"
+        }
+      ],
+      "mlsGallery": [],
+      "dimensionSources": []
+    },
+    {
+      "id": "jessica",
+      "room": "Video Bedroom 4 / Jessica’s proposed office",
+      "level": "second",
+      "mlsFeet": "14 × 13 or 16 × 12",
+      "scanFeetInches": null,
+      "identityConfidence": "high room identity; moderate leading dimensional match",
+      "visualEvidence": "HD footage shows the labeled bedroom, its own large gridded window, white fan on brass-colored stem, broad wall, shallow upper angled plane and the connected distinctive curved wood-front vanity bathroom. The separate approach window is not part of the bedroom.",
+      "limits": "No fitted window bench appears on the visible wall, supporting the 14 × 13 no-built-in MLS match. Unseen cabinetry or incomplete MLS features remain possible. No clear height or numeric room dimensions are available from these views.",
+      "video": [
+        {
+          "seconds": 880,
+          "time": "14:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=880s",
+          "frame": "dimensions/0880s.jpg"
+        },
+        {
+          "seconds": 890,
+          "time": "14:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=890s",
+          "frame": "dimensions/0890s.jpg"
+        },
+        {
+          "seconds": 900,
+          "time": "15:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=900s",
+          "frame": "dimensions/0900s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-33.webp"
+      ],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
+      ],
+      "likelyRecord": "14 × 13 without a listed built-in is the best provisional match by comparison with two window-bench bedrooms and two built-in records. Fallback 16 × 12.",
+      "golf": {
+        "nominalBounds": "Leading 14′ long × 13′ wide; fallback 16′ long × 12′ wide",
+        "boxAreaSqFt": [
+          182,
+          192
+        ],
+        "ceiling": "White suspended fan and shallow upper angled plane visible in HD. Measure full swing-height width across both offset tee positions; the flat-looking center is insufficient.",
+        "surveyPriority": 2,
+        "officeImplication": "Could offer a cleaner ceiling or a wider swing cross-section than the dormer room, but longest published bedroom has only 16′. No reason to move the office now.",
+        "historicalDealerDepthDeficitFt": [
+          2,
+          4
+        ]
+      },
+      "bestView": {
+        "seconds": 888,
+        "time": "14:48",
+        "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=888s",
+        "frame": "tour-hd/0888s.jpg"
+      }
+    },
+    {
+      "id": "bath4",
+      "room": "Bathroom 4 / proposed Jessica office en-suite",
+      "level": "second",
+      "mlsFeet": null,
+      "scanFeetInches": null,
+      "identityConfidence": "high",
+      "visualEvidence": "Bathroom 4 title; rounded inset wood fronts, woven pendants and brass hardware match gallery 33, followed by glass shower.",
+      "limits": "Pool view at 15:30 follows in sequence; exact window-to-bedroom association is not established.",
+      "video": [
+        {
+          "seconds": 900,
+          "time": "15:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=900s",
+          "frame": "dimensions/0900s.jpg"
+        },
+        {
+          "seconds": 910,
+          "time": "15:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=910s",
+          "frame": "dimensions/0910s.jpg"
+        },
+        {
+          "seconds": 920,
+          "time": "15:20",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=920s",
+          "frame": "dimensions/0920s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-33.webp"
+      ],
+      "dimensionSources": []
+    },
+    {
+      "id": "auxupper",
+      "room": "Upstairs green cabinetry / utility niche",
+      "level": "second",
+      "mlsFeet": null,
+      "scanFeetInches": null,
+      "identityConfidence": "moderate visual identity; function open",
+      "visualEvidence": "Green cabinetry and open service recess shown after Bathroom 4 and before Flex Room.",
+      "limits": "No room identification or dimensions tied to this niche. Do not include its area in a candidate bay.",
+      "video": [
+        {
+          "seconds": 940,
+          "time": "15:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=940s",
+          "frame": "dimensions/0940s.jpg"
+        },
+        {
+          "seconds": 950,
+          "time": "15:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=950s",
+          "frame": "dimensions/0950s.jpg"
+        }
+      ],
+      "mlsGallery": [],
+      "dimensionSources": []
+    },
+    {
+      "id": "bonus",
+      "room": "Video Flex Room / probably MLS bonus room",
+      "level": "second",
+      "mlsFeet": "12 × 17",
+      "scanFeetInches": null,
+      "identityConfidence": "high room identity; strong provisional MLS match",
+      "visualEvidence": "Flex Room title, straight flanking walls, central hanging fan, recessed lights, ceiling grille, end window and closed door on left. Only one otherwise unassigned upper extra-room record; MLS bonus specifies ceiling fan.",
+      "limits": "A plan proving the exact MLS-to-video match is missing. Camera cannot measure taper, width, depth, flat ceiling span, fan drop or side-door swing.",
+      "video": [
+        {
+          "seconds": 960,
+          "time": "16:00",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=960s",
+          "frame": "dimensions/0960s.jpg"
+        },
+        {
+          "seconds": 970,
+          "time": "16:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=970s",
+          "frame": "dimensions/0970s.jpg"
+        }
+      ],
+      "mlsGallery": [],
+      "dimensionSources": [
+        "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+        "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
+      ],
+      "likelyRecord": "Unique upper bonus 12 × 17, fan listed. 17′ is the longer axis irrespective of MLS length/width field names.",
+      "golf": {
+        "nominalBounds": "17′ long × 12′ wide, provisional",
+        "boxAreaSqFt": [
+          204
+        ],
+        "ceiling": "Central region looks flat in this view. End glass and hanging fan matter. Grille, joists, all soffits and overhead clear height remain to measure. HD also shows an offset entry return: do not add hallway length to the clear bay.",
+        "surveyPriority": 1,
+        "officeImplication": "Longest listed candidate. This fixed enclosure’s room guide names 17 ft; the unverified listing merely matches that recommendation, with no margin. Both-handed 3-wood swings, custom window protection and compatible overhead tracking remain unresolved.",
+        "historicalDealerDepthDeficitFt": [
+          1
+        ]
+      },
+      "bestView": {
+        "seconds": 961,
+        "time": "16:01",
+        "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=961s",
+        "frame": "tour-hd/0961s.jpg"
+      }
+    },
+    {
+      "id": "patio",
+      "room": "Covered rear patio / outdoor kitchen",
+      "level": "outdoor",
+      "mlsFeet": null,
+      "scanFeetInches": "17′2″ × 27′3″",
+      "identityConfidence": "high",
+      "visualEvidence": "Roofed space with two fans, brick grill wall and glazed primary-bedroom doors.",
+      "limits": "Scan is an overall roofed area; grill path, doors, posts and clearance must be deducted.",
+      "video": [
+        {
+          "seconds": 1030,
+          "time": "17:10",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=1030s",
+          "frame": "dimensions/1030s.jpg"
+        },
+        {
+          "seconds": 1040,
+          "time": "17:20",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=1040s",
+          "frame": "dimensions/1040s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-25.webp"
+      ],
+      "dimensionSources": [
+        "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg"
+      ]
+    },
+    {
+      "id": "pool",
+      "room": "Pool, deck and lawn",
+      "level": "outdoor",
+      "mlsFeet": null,
+      "scanFeetInches": null,
+      "identityConfidence": "high",
+      "visualEvidence": "Pool label, fencing, pavers, rear glazing and sheltered patio match exterior views.",
+      "limits": "No pool or hardscape dimensions recovered; no scale transfer from house plan.",
+      "video": [
+        {
+          "seconds": 1050,
+          "time": "17:30",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=1050s",
+          "frame": "dimensions/1050s.jpg"
+        },
+        {
+          "seconds": 1060,
+          "time": "17:40",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=1060s",
+          "frame": "dimensions/1060s.jpg"
+        },
+        {
+          "seconds": 1070,
+          "time": "17:50",
+          "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=1070s",
+          "frame": "dimensions/1070s.jpg"
+        }
+      ],
+      "mlsGallery": [
+        "assets/listing-05.webp",
+        "assets/listing-06.webp",
+        "assets/listing-07.webp",
+        "assets/listing-08.webp"
+      ],
+      "dimensionSources": []
+    }
+  ],
+  "fieldChecks": [
+    "Record both tape/laser dimensions at the main walls of Bedroom 2 and Bedroom 3 first; a measured 16-ft main span versus about 14 ft will distinguish the two leading assignments. Also record the dormer recess separately. Check Bedroom 4 to confirm it is the no-bench room and its actual wall spans.",
+    "For all three golf candidates, sketch door locations/swings, bath/closet access, windows, dormer cheeks, fan sweep/drop, low ducts, returns and recessed lights. Measure clear width at the screen, each tee and back of the swing.",
+    "Measure actual straight depth from a candidate screen wall to rear obstruction; the screen face will sit forward of that wall. Record the largest continuous rectangle that fits below the lowest obstruction and beyond required egress, with furniture removed.",
+    "Take finished-floor height and subtract mat build-up. Check free overhead height at the center and both offset tee lines, including visible slopes. Ask installer for dimensioned two-handed swing, mounting and protection drawing before ordering."
+  ],
+  "hdAddendum": {
+    "subject": "5945 Royal Crest, 6,083-square-foot new house, upstairs",
+    "scope": "Full-HD visual addendum to dimensions-audit.json; stronger architectural and room-identity evidence, with no measured upstairs plan or survey.",
+    "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+    "method": {
+      "description": "Native video frames from ordinary YouTube browser playback. The player reported a 1920 × 1080 picture. Captured the displayed decoded frame at the recorded player position and verified output size. No AI enlargement, image reconstruction or image-derived room dimensions.",
+      "captured": 60,
+      "maxTimestampDifferenceSeconds": 0.256,
+      "manifests": [
+        "Source capture times retained in the local working record."
+      ]
+    },
+    "mls": "https://www.compass.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/19RYHO_pid/",
+    "publishedBedroomRecords": [
+      "14 × 13 ft, no built-in feature listed",
+      "16 × 12 ft, built-in cabinets listed",
+      "14 × 13 ft, built-in cabinets listed"
+    ],
+    "rooms": [
+      {
+        "room": "Bedroom 2, Elliott",
+        "identityConfidence": "High, video label plus directly associated tub",
+        "publishedDimensionMatch": "14 × 13 or 16 × 12, unresolved",
+        "observations": [
+          "Twin-pane gridded window in dormer, pale blue-gray built-in drawer bench and sloped ceiling planes descending to low walls on both sides. Woven pendant above central part of room. The bench is integral to the window recess.",
+          "0790s/0799s connect the bedroom and its pale-vanity bath. The white bathtub with tiled surround is directly visible at 0818s–0822s. 0826s reverse angle confirms the roof slopes also affect the wall by the gray door."
+        ],
+        "bestRoomPhoto": 790,
+        "bestBathPhoto": 820,
+        "refs": [
+          {
+            "seconds": 785,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=785s",
+            "file": "tour-hd/0785s.jpg"
+          },
+          {
+            "seconds": 788,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=788s",
+            "file": "tour-hd/0788s.jpg"
+          },
+          {
+            "seconds": 790,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=790s",
+            "file": "tour-hd/0790s.jpg"
+          },
+          {
+            "seconds": 796,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=796s",
+            "file": "tour-hd/0796s.jpg"
+          },
+          {
+            "seconds": 799,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=799s",
+            "file": "tour-hd/0799s.jpg"
+          },
+          {
+            "seconds": 805,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=805s",
+            "file": "tour-hd/0805s.jpg"
+          },
+          {
+            "seconds": 818,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=818s",
+            "file": "tour-hd/0818s.jpg"
+          },
+          {
+            "seconds": 820,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=820s",
+            "file": "tour-hd/0820s.jpg"
+          },
+          {
+            "seconds": 826,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=826s",
+            "file": "tour-hd/0826s.jpg"
+          }
+        ]
+      },
+      {
+        "room": "Bedroom 3, unassigned spare upstairs bedroom",
+        "identityConfidence": "High, label plus continuous views",
+        "publishedDimensionMatch": "14 × 13 or 16 × 12, unresolved",
+        "observations": [
+          "Dark built-in drawer bench and paired reading lights under a recessed gridded window. Deep roof slopes descend on both sides of the dormer. A black ceiling fan projects into the central flat ceiling area. The slope across the wall at the closed gray door is explicit at 0841s/0842s.",
+          "0842s–0848s link the visible bath opening, entry door and gray interior door with the same bedroom. Glass shower and blue-gray vanity in this attached bathroom distinguish it from Elliott’s tub suite.",
+          "The full central ceiling height, width before slope starts, and distance across the swing positions cannot be recovered from the camera views."
+        ],
+        "bestRoomPhoto": 836,
+        "bestObstructionPhoto": 842,
+        "refs": [
+          {
+            "seconds": 833,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=833s",
+            "file": "tour-hd/0833s.jpg"
+          },
+          {
+            "seconds": 836,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=836s",
+            "file": "tour-hd/0836s.jpg"
+          },
+          {
+            "seconds": 839,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=839s",
+            "file": "tour-hd/0839s.jpg"
+          },
+          {
+            "seconds": 841,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=841s",
+            "file": "tour-hd/0841s.jpg"
+          },
+          {
+            "seconds": 842,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=842s",
+            "file": "tour-hd/0842s.jpg"
+          },
+          {
+            "seconds": 844,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=844s",
+            "file": "tour-hd/0844s.jpg"
+          },
+          {
+            "seconds": 848,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=848s",
+            "file": "tour-hd/0848s.jpg"
+          },
+          {
+            "seconds": 872,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=872s",
+            "file": "tour-hd/0872s.jpg"
+          }
+        ]
+      },
+      {
+        "room": "Bedroom 4, proposed Jessica office",
+        "identityConfidence": "High, video label and gallery-33 vanity match",
+        "publishedDimensionMatch": "14 × 13 with no built-in feature listed is the strongest working match, not proven",
+        "observations": [
+          "The camera clears the entry to show a large gridded window set in an ordinary wall, a white fan on a brass-colored downrod, a broad blank wall and an open doorway to the curved wood-front vanity bathroom. It also shows an upper change of plane/shallow angled perimeter over the blank wall.",
+          "0880s–0884s show a separate approach with its own window. That passage must not be combined with the apparent dimensions of the bedroom. 0887s–0893s show the actual bedroom and its own window.",
+          "The visible portion of the window wall has no obvious fitted bench. This supports, but cannot confirm, assignment to the MLS row with no built-in tag. The camera does not document every wall edge or the full fan/ceiling envelope."
+        ],
+        "bestRoomPhoto": 888,
+        "bestBathConnectionPhoto": 890,
+        "refs": [
+          {
+            "seconds": 880,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=880s",
+            "file": "tour-hd/0880s.jpg"
+          },
+          {
+            "seconds": 884,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=884s",
+            "file": "tour-hd/0884s.jpg"
+          },
+          {
+            "seconds": 887,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=887s",
+            "file": "tour-hd/0887s.jpg"
+          },
+          {
+            "seconds": 888,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=888s",
+            "file": "tour-hd/0888s.jpg"
+          },
+          {
+            "seconds": 889,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=889s",
+            "file": "tour-hd/0889s.jpg"
+          },
+          {
+            "seconds": 890,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=890s",
+            "file": "tour-hd/0890s.jpg"
+          },
+          {
+            "seconds": 892,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=892s",
+            "file": "tour-hd/0892s.jpg"
+          },
+          {
+            "seconds": 896,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=896s",
+            "file": "tour-hd/0896s.jpg"
+          }
+        ]
+      },
+      {
+        "room": "Video flex, proposed golf candidate",
+        "identityConfidence": "High video label, likely unique MLS bonus room",
+        "publishedDimensionMatch": "12 × 17 provisional, as the MLS bonus room",
+        "observations": [
+          "0959s–0965s show two long plain walls, a gridded paired window in the short end, ceiling vent, recessed lights and suspended pale fan. The center of the ceiling near the fan looks flat; no measured ceiling height.",
+          "0957s/0959s and 0967s/0969s show an offset approach/return and open doorway rather than a single contiguous clear rectangular floor strip extending into the adjoining passage. A second gray door appears on the left at 0959s. Do not add hallway depth to a possible swing bay."
+        ],
+        "bestRoomPhoto": 961,
+        "bestReturnPhoto": 967,
+        "refs": [
+          {
+            "seconds": 957,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=957s",
+            "file": "tour-hd/0957s.jpg"
+          },
+          {
+            "seconds": 959,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=959s",
+            "file": "tour-hd/0959s.jpg"
+          },
+          {
+            "seconds": 961,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=961s",
+            "file": "tour-hd/0961s.jpg"
+          },
+          {
+            "seconds": 963,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=963s",
+            "file": "tour-hd/0963s.jpg"
+          },
+          {
+            "seconds": 965,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=965s",
+            "file": "tour-hd/0965s.jpg"
+          },
+          {
+            "seconds": 967,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=967s",
+            "file": "tour-hd/0967s.jpg"
+          },
+          {
+            "seconds": 969,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=969s",
+            "file": "tour-hd/0969s.jpg"
+          },
+          {
+            "seconds": 971,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=971s",
+            "file": "tour-hd/0971s.jpg"
+          }
+        ]
+      },
+      {
+        "room": "Open upstairs game room and mandatory route to bedrooms",
+        "identityConfidence": "High, user-confirmed plus two complementary camera angles",
+        "publishedDimensionMatch": "16 × 20 as unique game room. No measured clear access width.",
+        "observations": [
+          "0732s looks along the green wall at left toward a central-right open passage with two risers and a separate right-hand opening. 0976s–0982s approach from the hall toward two tall recessed windows with green slats on the right. 0985s–0988s turn toward the landing/stair railing.",
+          "The images are distinct camera angles. Use one angle per room visualization, with unobstructed access paths."
+        ],
+        "bestPrimaryPhoto": 732,
+        "bestReversePhoto": 982,
+        "bestHallApproachPhoto": 979,
+        "refs": [
+          {
+            "seconds": 732,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=732s",
+            "file": "tour-hd/0732s.jpg"
+          },
+          {
+            "seconds": 976,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=976s",
+            "file": "tour-hd/0976s.jpg"
+          },
+          {
+            "seconds": 979,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=979s",
+            "file": "tour-hd/0979s.jpg"
+          },
+          {
+            "seconds": 982,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=982s",
+            "file": "tour-hd/0982s.jpg"
+          },
+          {
+            "seconds": 985,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=985s",
+            "file": "tour-hd/0985s.jpg"
+          },
+          {
+            "seconds": 988,
+            "video": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=988s",
+            "file": "tour-hd/0988s.jpg"
+          }
+        ]
+      }
+    ],
+    "dimensionInference": {
+      "conclusion": "The paired built-in window benches and differentiated bathroom fixtures strengthen identification of Bedrooms 2 and 3. Neither bedroom carries an MLS size label in the video. No unique evidence assigns the 16 × 12 record to one of them.",
+      "whyWindowComparisonDoesNotSettleIt": "Visible window and bench widths, dormer cheek proportions, door leaves and apparent floor expanse are uncalibrated. Bench width need not be standard. The MLS does not specify which side carries the 16-foot axis, or whether dormer recesses were included.",
+      "officeSwap": "A swap may move the office into the more sloped bedroom and free Bedroom 4 for testing. Its central ceiling is more promising than Bedroom 3’s under-eave portions. The office swap provides no documented extra depth or full-width swing height. Every candidate’s provisional longer listed side is at most 17 ft against the premium DUO dealer’s 18-ft minimum depth. Keep assignments pending actual clear floor-and-ceiling measurements and installer review."
+    },
+    "correctedGameImageQC": {
+      "sourceFrame": "tour-hd/0732s.jpg",
+      "imageReference": "exec-93d872a2-f0ac-4a90-a106-63c599a341a4.png",
+      "result": "Passes as a furnishing concept from this angle. The green-wall junction, pendant, vent, two-riser opening, deep hall/door and separate far-right opening retain their source positions. TV/storage occupy the green wall. Visible access routes stay clear. Real furniture and walking clearances still require field measurement."
+    }
+  }
+}

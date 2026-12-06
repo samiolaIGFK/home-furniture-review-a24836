@@ -6,7 +6,7 @@
     "budget": "May exceed $200,000 if the result warrants it; no spending target.",
     "entertaining": "Three daily; family gatherings of 10–20 a few times per year.",
     "tv": "Reuse owned TVs throughout the house. Dedicated bonus-room cinema adds an optional98-inch new TV or120-inch projector; only checked purchases count.",
-    "flex": "Separate bonus room: preserve fixed golf as one option and compare dedicated cinema. Upstairs spare Bedroom3 becomes a Queen guest suite; Jessica stays in Bedroom4."
+    "flex": "Dedicated upstairs movie room; compare98-inch TV with120-inch projection. Upstairs spare Bedroom3 is a Queen guest suite; Jessica stays in Bedroom4."
   },
   "source": {
     "listing": "https://www.zillow.com/homedetails/5945-Royal-Crest-Dr-Dallas-TX-75230/26756842_zpid/",
@@ -15,12 +15,10 @@
     "tour": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
     "plan": "https://www.zillowstatic.com/floor_map/9df7b013-a749-4ca8-ac15-aab4b40ffcab/floor_shape/d89624b4e6/compressed.svg",
     "tax": "https://dallascityhall.com/departments/budget/financialtransparency/Pages/Taxes.aspx",
-    "golf": "https://www.trackman.com/golf/solutions/home-golf-simulator",
     "seno": "https://www.article.com/product/27597/seno-71-110-extendable-dining-table-walnut",
     "nosh": "https://www.article.com/product/24359/nosh-dining-chair-walnut-and-hemlock-green",
     "sanna": "https://www.roomandboard.com/catalog/living/chairs/sanna-chair",
     "leighton": "https://www.arhaus.com/products/leighton-dining-table",
-    "trackmanIO": "https://www.trackman.com/golf/launch-monitors/trackman-io",
     "zillowGuidelines": "https://www.zillow.com/3d-home/guidelines/",
     "avengers": "https://www.homedepot.com/p/RoomMates-Avengers-Assemble-Personalization-Headboard-Peel-and-Stick-108-Piece-Wall-Decals-RMK2240GM/204265036"
   },
@@ -262,56 +260,41 @@
       "id": "elliott",
       "name": "Elliott’s bedroom",
       "level": "Upstairs",
-      "tour": 790,
+      "tour": 826,
       "inventory": "IMG_0841.jpg",
       "dims": "Video Bedroom 2 · tub suite · MLS 14 × 13 or 16 × 12 ft unresolved",
-      "keep": "Wood bed, small wood nightstand; activity table, chairs and easel can move to the game room.",
-      "intent": "A calm twin-bed room for almost-six-year-old Elliott, with dedicated stuffie storage, a small reading/schoolwork desk, navy bedding and an Avengers wall-graphic option. General toys, LEGO, cars, action figures and gaming stay in the game room.",
-      "open": "Measure full-height walls and slopes before confirming two upright KALLAX units; the image may crop one unit. Clothing dresser starts unchecked. Confirm desk-chair height. Avengers kit is shown in its actual retailer photo below; the room rendering leaves its wall placement blank.",
-      "concept": "elliott-selected-products.jpg",
-      "frame": "tour-hd/0790s.jpg",
+      "keep": "Keep the owned twin bed and wood nightstand, existing dormer window bench and original bathroom. Desk/reading choices stay priced. General toys and LEGO remain in the game room.",
+      "intent": "A calm twin-bed room with self-accessible stuffie storage: two low horizontal cubby units, soft bins with animal picture labels, open favorite-plush shelves and two floor baskets for the oversized friends. Keep cars, action figures and LEGO in the game room.",
+      "open": "New reverse storage view faces the entry. Measure115¼in for two low units side by side, or split them between verified free wall runs. Maintain the desk, open door, bath and window-seat routes; do not stack the storage. Floor-bin dimensions still require confirmation. Stuffie capacity is not established from the photos.",
+      "concept": "elliott-low-plush-storage-v2.jpg",
+      "frame": "tour-hd/0826s.jpg",
       "tags": [
         [
-          "E01",
-          50,
-          90
+          "E08",
+          24,
+          61,
+          "two low units"
         ],
         [
-          "E02",
-          40,
-          68
+          "E08B",
+          13,
+          79
+        ],
+        [
+          "E09",
+          52,
+          65,
+          "each"
         ],
         [
           "E03",
-          87,
+          86,
           66
         ],
         [
           "E04",
-          84,
-          84
-        ],
-        [
-          "E06",
-          40,
-          48
-        ],
-        [
-          "E08",
-          12,
-          60,
-          "stuffie storage"
-        ],
-        [
-          "KEEP",
-          29,
-          69
-        ],
-        [
-          "E07",
-          85,
-          27,
-          "decal placement reference"
+          87,
+          79
         ]
       ],
       "wallTreatment": {
@@ -334,7 +317,8 @@
           "title": "13:46 · actual room / ceiling reference",
           "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=826s"
         }
-      ]
+      ],
+      "conceptCaption": "Storage-focused reverse view edited from actual13:46 footage, facing the entry. Two KALLAX units are horizontal, about30in high;8 white DRÖNA bins have DIY paper animal labels. Two soft green floor bins hold oversized plush. Retained twin bed and window bench are behind camera, not removed. Storage, desk and door clearances are unmeasured; drawer details/scale are approximate, retailer photos govern."
     },
     {
       "id": "jessica",
@@ -344,7 +328,7 @@
       "dims": "Video Bedroom 4 · likely MLS 14 × 13 ft; exact match unconfirmed",
       "keep": "No office furniture has yet been identified for reuse.",
       "intent": "Dedicated work desk, excellent ergonomic chair, closed storage and a calm video-call background. Keep the bath doorway and circulation clear.",
-      "open": "Bedroom 4 is the strongest provisional 14 × 13-ft match; this is inferred from the two other dormer rooms with built-ins, not proven. Keep Jessica here unless measured golf clearances justify a change.",
+      "open": "Bedroom4 is the strongest provisional14×13-ft match, inferred from other dormer rooms with built-ins. Keep Jessica’s office here; measure furniture, sloped ceiling and door clearances.",
       "concept": "jessica-selected-products.jpg",
       "frame": "tour-hd/0890s.jpg",
       "tags": [
@@ -400,26 +384,42 @@
       "tour": 732,
       "inventory": "IMG_0844.jpg",
       "dims": "MLS 16 × 20 ft · open landing / mandatory bedroom access; clear play area smaller",
-      "keep": "Existing cream sofa, round table, electronic drum kit and child activity furniture. Reuse an owned TV. General toys and LEGO belong here; stuffed animals go in Elliott’s bedroom.",
-      "intent": "Elliott’s open upstairs play lounge: toys, LEGO, Hot Wheels, action figures and gaming live here. Stuffies stay in his bedroom. Store around the perimeter; keep the through route from the stairs to every bedroom continuously clear.",
-      "open": "Corrected from the actual 12:12 video frame, with the green wall on the left and stepped hall passage visible. This partial angle shows TV/toy storage; the retained sofa, round table and music corner are on the opposite side. Preserve all access routes. Furniture spacing remains subject to measurements.",
-      "concept": "game-selected-products.jpg",
+      "keep": "Keep cream sofa, electronic drums and an owned TV. The new LEGO table replaces the round activity/coffee table in this room; do not add the old table to the same floor area. Owned child chairs are an option if their measured seat height fits.",
+      "intent": "A large child-height LEGO build station anchors the play area, with a rolling four-compartment bin below and low picture-labeled storage for cars, tracks, figures and games. Elliott can build, park a project and return loose toys himself. Keep the through route continuously clear.",
+      "open": "Actual green-paneled open landing. New table tape footprint roughly51 ×35in, then test chairs occupied and bin pulled out, keeping every passage and the two-step hall clear. Table/plates are listed in stock; the rolling bin and24-inch leg kit are backordered. No complete delivery date promised.",
+      "concept": "game-lego-storage.jpg",
       "frame": "tour-hd/0732s.jpg",
       "tags": [
         [
+          "LG01",
+          48,
+          70
+        ],
+        [
+          "LG02",
+          45,
+          78
+        ],
+        [
+          "LG03",
+          39,
+          90
+        ],
+        [
+          "LG05",
+          52,
+          65,
+          "pair"
+        ],
+        [
           "R02",
-          27,
-          76
+          20,
+          78
         ],
         [
           "R05",
-          8,
-          85
-        ],
-        [
-          "R01",
-          37,
-          94
+          7,
+          91
         ],
         [
           "TV KEEP",
@@ -448,14 +448,37 @@
         }
       ],
       "secondaryView": {
-        "image": "game-reverse-selected-products.jpg",
-        "title": "Opposite view · retained lounge and music corner",
-        "caption": "Edited from the actual 16:22 frame. The owned sofa and round table sit nearer the camera, with the side passage exposed; the owned drums use R06 at the window/green-wall corner. The activity set is outside this partial view. Measure the walking lane and all furniture before fixing placement.",
+        "title": "Opposite view · LEGO build zone, lounge and music",
+        "image": "game-lego-storage-reverse.jpg",
         "items": [
+          "LG01",
+          "LG02",
+          "LG03",
+          "LG04",
+          "LG05",
           "R01",
           "R06"
-        ]
-      }
+        ],
+        "tags": [
+          [
+            "LG01",
+            54,
+            70
+          ],
+          [
+            "LG03",
+            45,
+            81
+          ],
+          [
+            "LG05",
+            56,
+            61
+          ]
+        ],
+        "caption": "Actual16:22 architecture and original sofa/drums retained. The Nilo table replaces the round table. Both perspectives illustrate the same product selection; exact positions, chair/bin travel, rug boundaries and walkway widths need measured planning. No extra LEGO sets are budgeted."
+      },
+      "conceptCaption": "Actual12:12 geometry retained from the corrected game-room view. Nilo48×32 build surface, proposed24-inch legs, four green plates, one rolling bin and two chairs added in the play area. Right-hand passage and stepped hall stay open. Toy models represent existing toys; fit, occupied circulation and scale remain provisional."
     },
     {
       "id": "flexbed",
@@ -525,52 +548,41 @@
     },
     {
       "id": "bonus",
-      "name": "Bonus room · golf or dedicated cinema",
+      "name": "Movie room",
       "level": "Upstairs",
       "tour": 961,
       "dims": "MLS bonus 12 × 17 ft · strong provisional tour match; exact clear size/height unmeasured",
-      "keep": "Owned TVs remain available at $0. Dedicated cinema is a separately selectable new 98-inch TV or 120-inch projection alternative. No simulator computer is required in cinema mode.",
-      "intent": "Compare the fixed golf layout with a dedicated movie room: deep chaise sectional, movable storage ottoman, small drinks table and rear snack cabinet/fridge. The TV and projector options replace golf in this same physical room; they are not extra rooms.",
-      "open": "Measure the true bay, ceiling and both 3-wood swing paths first. Eighteen feet is not a universal requirement: this fixed enclosure has 17-ft room guidance, exactly the unverified listed depth. Custom window protection and a compatible DUO installation can consume more space. Neither golf fit nor bar clearance is approved. Driver is optional; no equipment orders until an installer approves the integrated design.",
+      "keep": "Owned TVs remain available at $0. Working cinema budget uses the98-inch TV;120-inch projection remains an alternative. No dedicated computer is required.",
+      "intent": "Dedicated family movie room with deep chaise sectional, storage ottoman, small drinks table and compact rear snack cabinet/fridge. Compare98-inch TV with120-inch projection.",
+      "open": "Nominal room 12×17 ft remains provisional. Tape the 125-inch sofa,64-inch chaise and 43×27-inch ottoman, plus the clear display wall beyond gray side-door trim. A120-inch screen is about 104.6 in wide. Allow approximately 30 in for the deployed UST cabinet plus actual wall/service clearance. Across 144 in,64 in chaise and 30 in cabinet leave 50 in before gaps and circulation; this arithmetic does not establish an aisle. Place the ottoman at the 46 in-deep normal sofa seats. Check seated viewing preference and upstairs delivery paths.",
       "frame": "tour-hd/0961s.jpg",
-      "concept": "bonus-fixed-golf-concept.jpg",
+      "concept": "bonus-movie-tv.jpg",
       "diagram": false,
       "tags": [
         [
-          "SG02",
+          "MVTV01",
+          20,
+          39
+        ],
+        [
+          "MV01",
+          76,
+          66
+        ],
+        [
+          "MV02",
           48,
-          24,
-          "overhead DUO"
+          80
         ],
         [
-          "FG01",
-          51,
-          37,
-          "fixed enclosure"
-        ],
-        [
-          "FG04",
-          22,
-          57,
-          "catch nets"
-        ],
-        [
-          "SG05",
-          52,
-          10,
-          "projector"
-        ],
-        [
-          "SG04",
-          53,
-          85,
-          "2 mats"
-        ],
-        [
-          "SG07",
+          "B08",
           80,
-          44,
-          "install/protection reserve"
+          85
+        ],
+        [
+          "MVAV01",
+          27,
+          65
         ]
       ],
       "geometryReferences": [
@@ -585,75 +597,27 @@
           "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=967s"
         }
       ],
-      "conceptCaption": "Proposed fixed golf view edited from the actual 16:01 walkthrough frame. Fan removal is proposed work. The window stays behind the screen and a required independent custom protection assembly, which is concealed and unverified. Sensor, projector, tee positions and scale are illustrative; no swing or glass-safety approval is implied.",
+      "conceptCaption": "Product-based edit of actual 16:01 view. TV on long left wall, sectional opposite, chaise at window end. Original fan and end window retained. Side door is outside this camera view; measure its clear span before ordering.",
       "secondaryView": {
-        "title": "Reverse view · compact bar + simulator controls",
-        "image": "bonus-bar-controls-concept.jpg",
+        "title": "Rear view · snack and drink station",
+        "image": "bonus-movie-snacks.jpg",
         "items": [
           "B04",
-          "B05",
-          "SG06T",
-          "SG06"
+          "B05"
         ],
-        "caption": "Actual 16:07 return-wall view with proposed West Elm 32-inch Acorn cabinet ($899), separate solid-door Summit fridge ($1,399) and the already budgeted $500 touchscreen with included wall mount. Combined body width 46¾ inches before gaps and doors. No spanning counter, sink, stool or desk is included. PC tower is not pictured: its dry, ventilated, protected service position remains to be designed. The open route and both swings take priority; relocate the bar if measured clearance is inadequate.",
         "tags": [
           [
             "B04",
-            24,
-            65
+            27,
+            66
           ],
           [
             "B05",
-            40,
-            65
-          ],
-          [
-            "SG06T",
-            23,
-            35
+            45,
+            67
           ]
-        ]
-      },
-      "golfPlanning": {
-        "diagram": "golf-window-protection.svg",
-        "window": "Screen fabric alone is not a window-protection solution. Require an independent full-opening, golf-impact protection design anchored to suitable structure, including edges, corners and overhead misses, and a clear deflection space between the screen and the nearest backing/guard. Do not attach protective loads to the glass or cosmetic trim. Regular shades, blackout cloth and film are not the proposed impact guard. The window remains in place; any required operation or access must be preserved.",
-        "depth": "The selected SIGPRO model has published room guidance of 11′6″ W × 17′ D × 9′ H. Its maker advises standing 10–12 ft from the screen and allowing 12–16 inches behind the screen. In a truly clear 17-ft bay, those figures leave approximately 3′8″–6 ft behind the golfer reference plane before any extra guard depth, furniture or trim. This arithmetic does not establish ball position, either 3-wood swing, or a complete approved installation.",
-        "computer": "SG06 PC ($2,995) and SG06T 22-inch touchscreen ($500, wall mount included) were already budgeted. Use the wall screen for normal play and keyboard/mouse for setup and service. No full desk is specified. Keep the PC separate from the refrigerator and liquids, with ventilation and protected power, network, video and USB paths.",
-        "cost": "Fixed enclosure + frame + five-foot landing pad + side-net pair + one provisional baffle: $4,331.96 before tax and installation. Bar/fridge: $2,298. Independent window protection, extra floor turf, fan/ceiling work and final wiring need itemized quotes; the retained $6,000 SG07 reserve is not proof of their final cost.",
-        "sources": [
-          {
-            "url": "https://support.shopindoorgolf.com/en-US/sigpro-simulator-enclosure-dimensions-and-space-requirements-1135673",
-            "supports": "Exact fixed commercial 10 ft 5 in wide model and 11 ft 6 in × 17 ft × 9 ft room guidance."
-          },
-          {
-            "url": "https://support.shopindoorgolf.com/en-US/how-to-clean-and-prevent-dirty-golf-simulator-screens-1125438",
-            "supports": "SIGPRO golfer-to-screen 10–12 ft bounce-back guidance."
-          },
-          {
-            "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-wrinkles-in-your-impact-screen-1125434",
-            "supports": "12–16 in wall-to-screen airspace for impact absorption."
-          },
-          {
-            "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-excess-ball-bounce-back-in-my-golf-simulator-1126520",
-            "supports": "Additional archery netting/backing layers may attenuate rebound. Does not certify window protection."
-          },
-          {
-            "url": "https://www.trackman.com/golf/launch-monitors/trackman-io",
-            "supports": "DUO accommodates right- and left-handed players in narrow bays down to 10 feet. Tracking distance alone does not establish a safe bay."
-          },
-          {
-            "url": "https://www.trackman.com/golf/simulator/tech-specs",
-            "supports": "General eighteen-foot recommendation; single-dexterity off-center minimum is not the dual-handed screen limit."
-          },
-          {
-            "url": "https://www.trackman.com/shop/golf/touchscreen-budget",
-            "supports": "Exact control-screen package and included wall mount."
-          },
-          {
-            "url": "https://www.summitappliance.com/catalog/model/ASDS1523",
-            "supports": "Solid-door shallow fridge dimensions, front ventilation and door opening."
-          }
-        ]
+        ],
+        "caption": "Actual 16:07 return-wall view with Acorn 32-inch cabinet ($899) and separate solid-door Summit fridge ($1,399). Combined 46¾-inch body width before gaps, fridge 4 inches shorter. No spanning counter, desk, PC or touchscreen. Use existing household barware; food and drinks are consumables outside furniture budget. Verify door swings, outlets and clear passage."
       }
     },
     {
@@ -915,7 +879,7 @@
       "basis": "Retailer price",
       "rendered": true,
       "url": "https://www.article.com/product/24359/nosh-dining-chair-walnut-and-hemlock-green",
-      "note": "Ten chairs (five pairs) remain budgeted once: eight at the dining table and two can serve the golf-room chair study between larger family dinners. Two shown in the golf room are part of this ten, not an additional pair. Checking this line includes all ten.",
+      "note": "Ten chairs (five pairs) budgeted once for the extending dining table and larger family gatherings; eight shown in the current render. Store the extra pair where measured space permits. This quantity line selects all ten chairs.",
       "product": "products/D02.jpg",
       "configuration": "Walnut / Hemlock Green · SKU22219 · sold in pairs; price per chair.",
       "retailer": "Article",
@@ -1675,58 +1639,11 @@
       "dimensions": "36⅝ W × 17⅜ D × 20½ H in per unit",
       "retailer": "IKEA",
       "priceEvidence": "Exact US configured six-bin unit PDP $149.99.",
-      "note": "Two low units provide twelve bins for Lego pieces, Hot Wheels and action figures. Dedicated stuffed-animal storage is listed separately; avoid assuming these small bins hold the entire plush collection.",
+      "note": "Keep two complete low units with12 included bins total. Use broad picture labels: cars, track, figures, accessories, games/controllers and other toys. LEGO bulk now lives under LG01. Tops can park small stable single-plate builds; measure height below owned TV and support fragile models when moving.",
       "priceCheckedOn": "2026-12-05",
       "availability": "Listed for sale; Dallas delivery/stock and final checkout price require confirmation.",
       "productUrl": "https://www.ikea.com/us/en/images/products/trofast-storage-combination-with-boxes-light-white-stained-pine-white__1354528_pe952681_s5.jpg",
       "product": "products/R02.jpg"
-    },
-    {
-      "id": "R03",
-      "room": "game",
-      "name": "Seno 47″ round oak game or craft table",
-      "qty": 1,
-      "unit": 599,
-      "low": 600,
-      "high": 3000,
-      "category": "Furnishings",
-      "basis": "Retailer price",
-      "rendered": false,
-      "optional": "craft",
-      "note": "Optional upgrade to owned child table; adult-height top. Place only if side seating and mandatory bedroom access both stay clear.",
-      "url": "https://www.article.com/product/27603/seno-47-round-dining-table-oak",
-      "productUrl": "https://cdn-images.article.com/products/SKU379/2890x1500/image175001.jpg?fit=max&w=1100",
-      "configuration": "Oak veneer and solid rubberwood in oak stain. Seats up to four.",
-      "dimensions": "47″ diameter × 29″H",
-      "retailer": "Article",
-      "priceEvidence": "Exact Article US product listing shows USD 599.00 for the selected item.",
-      "availability": "Exact US product page lists this configuration. Confirm Dallas inventory, lead time and delivery.",
-      "sku": "SKU379",
-      "priceCheckedOn": "2026-12-05",
-      "product": "products/R03.jpg"
-    },
-    {
-      "id": "R04",
-      "room": "game",
-      "name": "Article Nosh dining chair, Walnut / Hemlock Green",
-      "qty": 2,
-      "unit": 149,
-      "low": 150,
-      "high": 650,
-      "category": "Furnishings",
-      "basis": "Retailer price",
-      "rendered": false,
-      "note": "Two supplemental adult game/craft chairs, optional. Existing child activity chairs are retained.",
-      "optional": "craft",
-      "url": "https://www.article.com/product/24359/nosh-dining-chair-walnut-and-hemlock-green",
-      "product": "products/R04.jpg",
-      "configuration": "Walnut / Hemlock Green · SKU22219 · sold in pairs; price per chair.",
-      "retailer": "Article",
-      "priceEvidence": "Selected Walnut / Hemlock Green page: $149 per chair.",
-      "priceCheckedOn": "2026-12-05",
-      "availability": "Listed for sale; delivery date and Dallas inventory require retailer confirmation.",
-      "sku": "SKU22219",
-      "dimensions": "20″ W × 21″ D × 31″ H each; 19″ seat height."
     },
     {
       "id": "R05",
@@ -1785,7 +1702,7 @@
       "category": "Furnishings",
       "basis": "Retailer price",
       "rendered": false,
-      "note": "Movie-mode rug only, to be kept outside a golf swing/hitting area. Buy only after measuring the room.",
+      "note": "Natural rug anchors movie-room seating. Measure the sectional, deployed projector cabinet if chosen and clear passage before ordering.",
       "optional": "cinema",
       "visualReference": false,
       "url": "https://www.quince.com/home/merritt-rug?color=natural&size=8%27-x-10%27",
@@ -2218,15 +2135,13 @@
     {
       "id": "W01",
       "room": "shared",
-      "name": "Window treatments / shades and installation",
+      "name": "Whole-house window coverings and installation — optional placeholder",
       "qty": 1,
       "unit": 40000,
-      "low": 22000,
-      "high": 65000,
       "category": "Finishing",
       "basis": "Service estimate",
       "rendered": false,
-      "note": "Whole-house allowance, including bedroom privacy/blackout. Subject to measured openings, controls and quotes; do not duplicate in room budgets.",
+      "note": "Unselected $40,000 planning placeholder, not a measured estimate, chosen product package or vendor quote. Intended purposes: bedroom/bathroom privacy, darker bedrooms for sleep, TV/projector glare control and optional decorative curtains. Inspect what is included with the house, then quote priority windows individually. No motorization or particular fabric is specified; do not duplicate a future room-specific shade in this whole-house line.",
       "optional": "windows",
       "retailer": "Quote required"
     },
@@ -2295,175 +2210,6 @@
       "note": "Optional reserve for hired design/procurement support, not a fee charged by this project and not a vendor quote.",
       "optional": "design",
       "retailer": "Quote required"
-    },
-    {
-      "id": "SG01",
-      "room": "bonus",
-      "name": "Site survey, dual-handed swing test and layout",
-      "qty": 1,
-      "unit": 1500,
-      "low": 750,
-      "high": 2500,
-      "category": "Specialty",
-      "basis": "Service estimate",
-      "rendered": false,
-      "optional": "golf",
-      "requiredForGolf": false,
-      "note": "Site survey estimate, not a quote. Measure finished clear width, depth and ceiling from mat height across both offset tees and the tallest right- and left-handed players’ actual 3-wood swing envelopes. Driver is optional. Identify structural mounting, window protection and clear entry before equipment orders.",
-      "visualReference": true,
-      "retailer": "Quote required"
-    },
-    {
-      "id": "SG02",
-      "room": "bonus",
-      "name": "Trackman iO DUO Home Edition",
-      "qty": 1,
-      "unit": 18995.0,
-      "low": 10000,
-      "high": 25000,
-      "category": "Specialty",
-      "basis": "Retailer price",
-      "rendered": false,
-      "optional": "golf",
-      "requiredForGolf": true,
-      "note": "Conditional overhead dual-handed tracking. Trackman supports narrow dual-handed bays; 18 ft is not a universal tracking minimum. The selling dealer lists 18 ft depth and 9 ft 4 in height for its implementation. No primary source approves this exact DUO / SIGPRO / window combination in this room: require a custom integrated design, both 3-wood swings, sensor layout, ceiling structure and protection approval. Home renewal $700/year after included year one, outside the one-time total. Network hardware, Cat6, calibration and independently supported ceiling mounting belong in SG07.",
-      "visualReference": true,
-      "url": "https://shopindoorgolf.com/products/trackman-io-duo?variant=41944657723481",
-      "productUrl": "https://shopindoorgolf.com/cdn/shop/files/trackman-io-duo.jpg?v=1729611222&width=1600",
-      "configuration": "Two ceiling-mounted iO units on the DUO bracket. Two offset strike zones for alternating left- and right-handed play. Home software year one included.",
-      "dimensions": "Manufacturer: DUO can support dual-handed bays as narrow as 10 ft; actual dual-tee geometry and sensor height require design. Dealer implementation: 9′6″ W × 18′ D × 9′4″ H. That dealer’s 8′6″ tee-to-screen figure is not permission to stand that close to the selected SIGPRO screen.",
-      "retailer": "The Indoor Golf Shop",
-      "priceEvidence": "The Indoor Golf Shop lists Trackman iO DUO Home Edition at USD 18,995.00 for one selected unit or set.",
-      "availability": "Retailer offer marked backorder. Confirm Dallas delivery, lead time and installer sign-off.",
-      "sku": "trackman-io-duo-home",
-      "fitStatus": "Hold for measured room / installer design",
-      "priceCheckedOn": "2026-12-05",
-      "product": "products/SG02.jpg"
-    },
-    {
-      "id": "SG04",
-      "room": "bonus",
-      "name": "SIG Fairway Series 5′ × 5′ full-turf hitting mat",
-      "qty": 2,
-      "unit": 466.99,
-      "low": 1500,
-      "high": 4000,
-      "category": "Specialty",
-      "basis": "Retailer price",
-      "rendered": false,
-      "optional": "golf",
-      "requiredForGolf": true,
-      "note": "Two 5 × 5 ft mats, not two golfers swinging together. Installer must confirm matched level surfaces, seams, tee spacing, stance and club paths for each handedness. FG03 covers only the five-foot enclosure floor; SG07 must specify the additional protected floor/landing turf to the tees.",
-      "visualReference": true,
-      "url": "https://shopindoorgolf.com/products/fairway-series-golf-mat?variant=31462149324889",
-      "productUrl": "https://shopindoorgolf.com/cdn/shop/files/FairwaySeriesSolo.jpg?v=1728334301&width=1600",
-      "configuration": "Two identical green full-face tee-line mats without fixed hitting strips. Price is per mat.",
-      "dimensions": "5′W × 5′D per mat. Proposed two-mat area about 10′W × 5′D if adjacent.",
-      "retailer": "The Indoor Golf Shop",
-      "priceEvidence": "The Indoor Golf Shop lists SIG Fairway Series 5′ × 5′ full-turf hitting mat at USD 466.99 for one selected unit or set.",
-      "availability": "Retailer offer marked backorder. Confirm Dallas delivery, lead time and installer sign-off.",
-      "sku": "FW-Series",
-      "fitStatus": "Hold for measured room / installer design",
-      "priceCheckedOn": "2026-12-05",
-      "product": "products/SG04.jpg"
-    },
-    {
-      "id": "SG05",
-      "room": "bonus",
-      "name": "BenQ LU935ST short-throw laser projector",
-      "qty": 1,
-      "unit": 3999.0,
-      "low": 2000,
-      "high": 7500,
-      "category": "Specialty",
-      "basis": "Retailer price",
-      "rendered": false,
-      "optional": "golf",
-      "requiredForGolf": true,
-      "note": "Survey lens-to-screen throw, image size, aspect, shadows and clearance of both club paths, ceiling vents and nets. Picture uses the selected black retail reference with rear housing toward entry and lens toward screen; 4:3 screen is not fully filled by native widescreen projection. Built-in speakers are included.",
-      "visualReference": true,
-      "url": "https://indoorgolfsource.com/products/benq-lu935st-5500-lumens-short-throw-laser-golf-simulator-projector?variant=49009161928981",
-      "productUrl": "https://indoorgolfsource.com/cdn/shop/files/BenQ-LU935ST-front_2048x_b721bfc1-fa5c-4002-99b3-ee183e3ff0df.webp?v=1750097060&width=1920",
-      "configuration": "5,500 ANSI lumens, 1920 × 1200 WUXGA, native 16:10, 0.81–0.89:1 throw. 16:9 film presentation uses part of the 8′ square screen.",
-      "dimensions": "16.4″W × 13.8″D × 6.5″H, 15.5 lb.",
-      "retailer": "Indoor Golf Source",
-      "priceEvidence": "Indoor Golf Source lists BenQ LU935ST short-throw laser projector at USD 3,999.00 for one selected unit or set.",
-      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-      "sku": "LU935ST-001",
-      "fitStatus": "Hold for measured room / installer design",
-      "priceCheckedOn": "2026-12-05",
-      "product": "products/SG05.jpg"
-    },
-    {
-      "id": "SG06",
-      "room": "bonus",
-      "name": "Trackman-optimized Dell T2 Max simulator PC",
-      "qty": 1,
-      "unit": 2995.0,
-      "low": 2000,
-      "high": 5500,
-      "category": "Specialty",
-      "basis": "Retailer price",
-      "rendered": false,
-      "optional": "golf",
-      "requiredForGolf": true,
-      "note": "Trackman recommends this computer for simulator installations. First-year Home license is already included with SG02. Installer to verify DUO switch, network cables, projector and control-display connections. No desk is necessary for this concept. Locate the tower separately in a dry, impact-protected, ventilated service position; do not put it in the closed bar cabinet. That position, outlet and protected signal/power runs must be resolved in SG07 before installation.",
-      "visualReference": true,
-      "url": "https://www.trackman.com/shop/golf/pc-standard",
-      "productUrl": "https://cdn.shopify.com/s/files/1/0989/3527/5862/files/pc_standard_set_thumbn.webp?v=1787742884",
-      "configuration": "Standard model, Intel Core Ultra 7, GeForce RTX 5070 Ti, 32GB RAM, 1TB storage. Keyboard and mouse included. Trackman software is preinstalled.",
-      "dimensions": "Locate tower and controls outside swing and ball-return area with service access and ventilation.",
-      "retailer": "Trackman",
-      "priceEvidence": "Trackman lists Trackman-optimized Dell T2 Max simulator PC at USD 2,995.00 for one selected unit or set.",
-      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-      "sku": "",
-      "fitStatus": "Hold for measured room / installer design",
-      "priceCheckedOn": "2026-12-05",
-      "product": "products/SG06.jpg"
-    },
-    {
-      "id": "SG07",
-      "room": "bonus",
-      "name": "Golf installation, independent window protection, floor and wiring reserve",
-      "qty": 1,
-      "unit": 6000,
-      "low": 4250,
-      "high": 12000,
-      "category": "Specialty",
-      "basis": "Installation / protection estimate",
-      "rendered": false,
-      "optional": "golf",
-      "requiredForGolf": true,
-      "note": "Unquoted $6,000 planning reserve, not a bid or a spending cap. Obtain a separate itemized design/price for independent full-window impact protection, structural anchoring, clear deflection space, side/top containment, connecting landing turf, fan removal/ceiling/electrical work, sensor supports, PC location, cable runs, network hardware and commissioning. No off-the-shelf close-range glass protection assembly has been verified for this room. Final cost can exceed this reserve; major structural renovation is unpriced. The optional $40,000 decorative window-treatment allowance does not cover golf protection.",
-      "visualReference": true,
-      "retailer": "Quote required"
-    },
-    {
-      "id": "SG08",
-      "room": "bonus",
-      "name": "Edifier R1280DBs powered stereo speakers in Brown",
-      "qty": 1,
-      "unit": 199.99,
-      "low": 500,
-      "high": 3500,
-      "category": "Specialty",
-      "basis": "Retailer price",
-      "rendered": false,
-      "optional": "golf",
-      "requiredForGolf": false,
-      "note": "Optional external audio. Use a protected position and a wired audio connection where feasible. The LU935ST includes its own speakers.",
-      "visualReference": true,
-      "url": "https://us.edifier.com/products/r1280dbs?variant=49918317429040",
-      "productUrl": "https://us.edifier.com/cdn/shop/files/R1280DBs-Brown-1.jpg?v=1761712444&width=1920",
-      "configuration": "One brown woodgrain powered stereo pair with remote, 42W RMS total, Bluetooth, optical, coaxial and dual RCA inputs.",
-      "dimensions": "Each speaker 146W × 234H × 196D mm.",
-      "retailer": "Edifier US",
-      "priceEvidence": "Edifier US lists Edifier R1280DBs powered stereo speakers in Brown at USD 199.99 for one selected unit or set.",
-      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-      "sku": "CACD-R1280DBS-BROWN",
-      "fitStatus": "Hold for measured room / installer design",
-      "priceCheckedOn": "2026-12-05",
-      "product": "products/SG08.jpg"
     },
     {
       "id": "L06",
@@ -2851,54 +2597,6 @@
       "product": "products/D03P.jpg"
     },
     {
-      "id": "SG05M",
-      "qty": 1,
-      "unit": 79.0,
-      "basis": "Retailer price",
-      "rendered": false,
-      "room": "bonus",
-      "optional": "golf",
-      "category": "Specialty equipment",
-      "name": "BenQ CM00G3 universal projector ceiling mount",
-      "url": "https://indoorgolfkit.com/products/benq-cm00g3-universal-projector-ceiling-mount",
-      "productUrl": "https://indoorgolfkit.com/cdn/shop/files/benq-cm00g3-universal-projector-ceiling-mount-front-view.jpg?v=1793450457",
-      "configuration": "BenQ 5J.JAM10.001. Manufacturer lists CM00G3 specifically for the selected LU935ST.",
-      "dimensions": "Adjustable overhead mount, rated 55.1 lb. Final drop depends on bay design.",
-      "retailer": "Indoor Golf Kit",
-      "priceEvidence": "Indoor Golf Kit lists BenQ CM00G3 universal projector ceiling mount at USD 79.00 for one selected unit or set.",
-      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-      "sku": "5J.JAM10.001",
-      "fitStatus": "Hold for measured room / installer design",
-      "note": "Installer must verify ceiling structure, final throw and protected swing clearance before hardware release.",
-      "priceCheckedOn": "2026-12-05",
-      "product": "products/SG05M.jpg",
-      "requiredForGolf": true
-    },
-    {
-      "id": "SG06T",
-      "qty": 1,
-      "unit": 500.0,
-      "basis": "Retailer price",
-      "rendered": true,
-      "room": "bonus",
-      "optional": "golf",
-      "category": "Specialty equipment",
-      "name": "Trackman 22″ Full HD simulator touchscreen",
-      "url": "https://www.trackman.com/shop/golf/touchscreen-budget",
-      "productUrl": "https://cdn.shopify.com/s/files/1/0989/3527/5862/files/touchscreen_budget_thumbn.webp?v=1787660623",
-      "configuration": "Planar Helium PCT2235 22-inch Full HD touchscreen; 100 mm VESA wall mount, USB extension and cable sleeve included in Trackman kit. 1920 × 1080, HDMI/DisplayPort video and USB touch.",
-      "dimensions": "19.3″W × 11.8″H × 1.9″D, 22″ diagonal.",
-      "retailer": "Trackman",
-      "priceEvidence": "Trackman lists Trackman 22″ Full HD simulator touchscreen at USD 500.00 for one selected unit or set.",
-      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-      "sku": "",
-      "fitStatus": "Hold for measured room / installer design",
-      "note": "Wall control display shown above the dry end of the bar cabinet. Mount is included; no extra monitor bracket or desk counted. Installer to protect display and route power/video/USB to the separately ventilated PC; no drinks beside electronics during play.",
-      "priceCheckedOn": "2026-12-05",
-      "product": "products/SG06T.jpg",
-      "visualReference": true
-    },
-    {
       "id": "E08",
       "qty": 2,
       "unit": 119.99,
@@ -2906,18 +2604,19 @@
       "rendered": true,
       "room": "elliott",
       "category": "Furnishings",
-      "name": "KALLAX eight-cubby shelf with two doors",
+      "name": "IKEA KALLAX eight-cubby shelf with two doors, used horizontally",
       "url": "https://www.ikea.com/us/en/p/kallax-shelving-unit-with-2-doors-white-stained-oak-effect-s09619224/",
       "productUrl": "https://www.ikea.com/us/en/images/products/kallax-shelving-unit-with-2-doors-white-stained-oak-effect__0754614_pe747984_s5.jpg",
-      "configuration": "White-stained oak effect. Each unit has eight cubbies and includes two door inserts.",
-      "dimensions": "30⅛″W × 15⅜″D × 57⅝″H as pictured upright",
+      "configuration": "White-stained oak effect; two8-cubby units, each horizontal4×2 with two door inserts. Install inserts upright after choosing shelf orientation.",
+      "dimensions": "Each57⅝ W ×15⅜ D ×30⅛ H in when horizontal. Two end-to-end need115¼ in of wall before gaps.",
       "retailer": "IKEA",
       "priceEvidence": "Exact US selected item 096.192.24 shows USD 119.99.",
       "availability": "Retailer USD offer: InStock. Verify delivery and quantity for Dallas.",
       "sku": "096.192.24",
-      "note": "Two eight-cubby units for Elliott’s stuffed animals in his bedroom. Each has two doors; eight DRÖNA bins across both units leave four open cubbies for favorite plush or bedtime books. Anchor per IKEA. Measure full-height wall spans, slopes, bed and bath access before confirming both units fit.",
+      "note": "Manufacturer permits horizontal use. Low orientation brings everyday cubbies within reach. Across both units:8 DRÖNA bins,4 door cubbies and4 open cubbies for favorite plush/books. Attach to appropriate structure per IKEA instructions. Measure the knee wall; split into separate low runs if needed, never stack them to force a fit.",
       "priceCheckedOn": "2026-12-05",
-      "product": "products/R07.jpg"
+      "product": "products/R07.jpg",
+      "fitStatus": "Measure115¼-inch run,30⅛-inch height under roof slope, desk and doorway clearances."
     },
     {
       "room": "elliott",
@@ -2937,7 +2636,7 @@
       "availability": "Retailer USD offer: InStock. Verify delivery and quantity for Dallas.",
       "sku": "305.740.06",
       "parentId": "E08",
-      "note": "Eight white bins for plush animals in Elliott’s bedroom, four per KALLAX. General toys and LEGO remain in the game room. Large stuffies may need an open cubby or window-seat basket; capacity depends on the actual collection.",
+      "note": "Eight plain white pull-out soft bins, four per horizontal KALLAX. Add DIY animal picture labels. Small plush go here; oversized plush go in E09. Printed animal graphics in the concept are paper labels, not a different bin product.",
       "priceCheckedOn": "2026-12-05",
       "product": "products/R07B.jpg"
     },
@@ -3012,145 +2711,10 @@
       "product": "products/O03S.jpg"
     },
     {
-      "id": "FG01",
-      "name": "SIGPRO Commercial fixed enclosure, 10′5″ wide",
-      "room": "bonus",
-      "qty": 1,
-      "unit": 2361.99,
-      "retailer": "The Indoor Golf Shop / SIGPRO",
-      "basis": "Retailer price",
-      "configuration": "Premium white impact screen, black five-foot roof and side surround, fittings and internal/external pipe padding. No front floor pipe.",
-      "dimensions": "10′5″ W × 8′ H × 5′ D. Manufacturer’s model-specific recommended room minimum is 11′6″ W × 17′ D × 9′ H.",
-      "url": "https://shopindoorgolf.com/products/sigpro-commercial-enclosure?variant=40978595381337",
-      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/SIGPRO-Commercial-enclosure.jpg?v=1763148643&width=1400",
-      "sku": "COMMERCIAL-ENCLOSURE-8X10.5X5",
-      "priceEvidence": "Selected US merchant variant 40978595381337, 8' x 10'5\" / 5, price USD 2,361.99. Verified in public merchant variant data (sigpro-commercial-enclosure.js).",
-      "selectedPdpDisplayedPrice": 2361.99,
-      "metadataNote": "",
-      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
-      "fitStatus": "Hold for measured room, window-protection scope and installer design",
-      "optional": "golf",
-      "category": "Specialty equipment",
-      "requiredForGolf": true,
-      "priceCheckedOn": "2026-12-05",
-      "note": "Require matching pipe kit FG02. Fixed screen provisionally across the window end, subject to the independently approved glass protection design, room survey, door clearances and both 3-wood trajectories.",
-      "rendered": true,
-      "visualReference": true,
-      "product": "products/FG01.jpg"
-    },
-    {
-      "id": "FG02",
-      "name": "SIGPRO 2-inch commercial enclosure pipe frame",
-      "room": "bonus",
-      "qty": 1,
-      "unit": 1150.0,
-      "retailer": "The Indoor Golf Shop / SIGPRO",
-      "basis": "Retailer price",
-      "configuration": "Precut 2-inch frame pipe kit for the selected commercial enclosure. Fittings supplied with FG01.",
-      "dimensions": "For 10′5″ W × 8′ H × 5′ D enclosure.",
-      "url": "https://shopindoorgolf.com/products/sigpro-commercial-enclosure-2-pipe-frame-kit?variant=42430087135321",
-      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/diy-frame_a05765fc-6e30-41aa-99c1-aa4fd5d47deb.jpg?v=1763149711&width=1400",
-      "sku": "COMMERCIAL-ENCLOSURE-8X10.5X5-PIPE-FRAME",
-      "priceEvidence": "Selected US merchant variant 42430087135321, 8' x 10'5\" / 5, price USD 1,150.00. Verified in public merchant variant data (sigpro-commercial-enclosure-2-pipe-frame-kit.js).",
-      "selectedPdpDisplayedPrice": 1150.0,
-      "metadataNote": "",
-      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
-      "fitStatus": "Hold for measured room, window-protection scope and installer design",
-      "optional": "golf",
-      "category": "Specialty equipment",
-      "requiredForGolf": true,
-      "priceCheckedOn": "2026-12-05",
-      "note": "Required to complete the fixed enclosure as priced. Freight is assessed at checkout. Mount the Trackman DUO independently on a suitable ceiling structure.",
-      "rendered": false,
-      "visualReference": true,
-      "product": "products/FG02.jpg"
-    },
-    {
-      "id": "FG03",
-      "name": "SIGPRO matching commercial landing pad",
-      "room": "bonus",
-      "qty": 1,
-      "unit": 289.99,
-      "retailer": "The Indoor Golf Shop / SIGPRO",
-      "basis": "Retailer price",
-      "configuration": "Size matched to the chosen five-foot-deep enclosure. Separate from the hitting/stance mats.",
-      "dimensions": "10′1″ W × 5′ D.",
-      "url": "https://shopindoorgolf.com/products/landing-pad-turf-for-commercial-golf-simulator-enclosure?variant=41853834985561",
-      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/landing-pad_675fe455-84b7-455e-8376-a227d63c75c8.jpg?v=1712256222&width=1400",
-      "sku": "commercial-landing-pad-10.1x5",
-      "priceEvidence": "Selected US merchant variant 41853834985561, 10'1\" / 5', price USD 289.99. Verified in public merchant variant data (landing-pad-turf-for-commercial-golf-simulator-enclosure.js).",
-      "selectedPdpDisplayedPrice": 289.99,
-      "metadataNote": "",
-      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
-      "fitStatus": "Hold for measured room, window-protection scope and installer design",
-      "optional": "golf",
-      "category": "Specialty equipment",
-      "requiredForGolf": true,
-      "priceCheckedOn": "2026-12-05",
-      "note": "Covers the enclosure floor. The SG07 quote must extend impact-safe floor/landing turf between this pad and the two SG04 tee mats once the tee locations are established.",
-      "rendered": true,
-      "visualReference": true,
-      "product": "products/FG03.jpg"
-    },
-    {
-      "id": "FG04",
-      "name": "SIGPRO supplementary side barrier netting, pair",
-      "room": "bonus",
-      "qty": 1,
-      "unit": 399.99,
-      "retailer": "The Indoor Golf Shop / SIGPRO",
-      "basis": "Retailer price",
-      "configuration": "Two nets with hook-and-loop attachments, two sandbags and two carabiners. The main enclosure already includes five-foot-deep side and roof panels.",
-      "dimensions": "Each net 10′ long × 8′ high.",
-      "url": "https://shopindoorgolf.com/products/sigpro-side-barrier-netting?variant=40361668149337",
-      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/products/Side-Barrier-Netting.jpg?v=1701293650&width=1400",
-      "sku": "SIG-SIDE-BARRIER-NET",
-      "priceEvidence": "Selected US merchant variant 40361668149337, Default Title, price USD 399.99. Verified in public merchant variant data (sigpro-side-barrier-netting.js).",
-      "selectedPdpDisplayedPrice": 399.99,
-      "metadataNote": "",
-      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
-      "fitStatus": "Hold for measured room, window-protection scope and installer design",
-      "optional": "golf",
-      "category": "Specialty equipment",
-      "requiredForGolf": true,
-      "priceCheckedOn": "2026-12-05",
-      "note": "Supplementary catch coverage for the area toward the tees. Deployed shape must protect both off-center lines and keep the gray door and open approach usable. Conditional on installer choosing approved anchoring/coverage and verifying ballast.",
-      "rendered": true,
-      "visualReference": true,
-      "product": "products/FG04.jpg"
-    },
-    {
-      "id": "FG05",
-      "name": "SIGPRO overhead baffle, commercial 10′5″ model",
-      "room": "bonus",
-      "qty": 1,
-      "unit": 129.99,
-      "retailer": "The Indoor Golf Shop / SIGPRO",
-      "basis": "Retailer price",
-      "configuration": "One vinyl ceiling baffle matched to enclosure width. Verify final number and installation positions with the installer.",
-      "dimensions": "9′6″ wide model for the 10′5″ commercial enclosure.",
-      "url": "https://shopindoorgolf.com/products/golf-simulator-baffle-accessory?variant=42185664036953",
-      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/baffle.jpg?v=1763148566&width=1400",
-      "sku": "BAFFLE-9.6",
-      "priceEvidence": "Selected US merchant variant 42185664036953, Commercial Enclosures / 9'6\" (Commercial 10'5\"), price USD 129.99. Verified in public merchant variant data (golf-simulator-baffle-accessory.js).",
-      "selectedPdpDisplayedPrice": 129.99,
-      "metadataNote": "The baffle selected PDP visible price and variant confirm $129.99. Generic social-preview metadata shows $129.98.",
-      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
-      "fitStatus": "Hold for measured room, window-protection scope and installer design",
-      "optional": "golf",
-      "category": "Specialty equipment",
-      "requiredForGolf": true,
-      "priceCheckedOn": "2026-12-05",
-      "note": "One provisional baffle; the manufacturer suggests multiple depending on the application. A five-foot enclosure roof or a single baffle cannot demonstrate containment from either off-center tee. Additional high-loft/overhead coverage belongs in the installer design.",
-      "rendered": false,
-      "visualReference": true,
-      "product": "products/FG05.jpg"
-    },
-    {
       "room": "bonus",
       "qty": 1,
       "basis": "Retailer price",
-      "fitStatus": "Hold for measured protected rear-wall location, safe circulation and installation design",
+      "fitStatus": "Measure rear return wall, door swings and electrical access.",
       "id": "B04",
       "name": "West Elm Mid-Century 32″ dry bar cabinet, Acorn",
       "unit": 899,
@@ -3166,11 +2730,11 @@
         "https://www.westelm.com/products/mid-century-bar-cabinet-small-h2253/?catalogId=71&cm_cat=Google&cm_ite=1852321&cm_pla=Furniture+%3E+Bar+Carts+%2B+Storage&cm_ven=PLA&region_id=669090&sku=1852321",
         "https://www.westelm.com/products/mid-century-bar-cabinet-small-h2253/pip-print.html"
       ],
-      "optional": "golfbar",
+      "optional": "moviebar",
       "category": "Furnishings",
       "requiredForGolf": false,
       "priceCheckedOn": "2026-12-05",
-      "note": "Keep cabinet doors closed during play and store breakables inside. Staged barware in retailer photograph is not included. Verify usable rear-wall length, door swings and anchoring per manufacturer. No plumbing or spanning counter included. Shared physical snack/drink station in all bonus-room alternatives, counted once. Cinema recipes have no PC or touchscreen.",
+      "note": "Snack and drink storage on rear return wall. One cabinet in either display option, with separate fridge; no spanning countertop or plumbing. Decorative barware in retailer photo is not included.",
       "rendered": true,
       "visualReference": true,
       "product": "products/B04.jpg"
@@ -3179,7 +2743,7 @@
       "room": "bonus",
       "qty": 1,
       "basis": "Retailer price",
-      "fitStatus": "Hold for measured protected rear-wall location, safe circulation and installation design",
+      "fitStatus": "Measure return-wall location, open door and ventilation clearance.",
       "id": "B05",
       "name": "Summit ASDS1523 shallow solid-door drinks refrigerator",
       "unit": 1399,
@@ -3196,38 +2760,14 @@
         "https://www.summitappliance.com/catalog/model/ASDS1523",
         "https://www.summitappliance.com/document/871?m=ASDS1523#page=10"
       ],
-      "optional": "golfbar",
+      "optional": "moviebar",
       "category": "Furnishings",
       "requiredForGolf": false,
       "priceCheckedOn": "2026-12-05",
-      "note": "Keep separate from cabinet; front ventilation grille must remain clear. Door position/hinge direction and plug location must preserve adequate access while open. Solid door limits glass exposure; appliance still requires a protected location outside both swing paths, with breakable contents secured. Shared physical snack/drink station in all bonus-room alternatives, counted once. Cinema recipes have no PC or touchscreen.",
+      "note": "Solid-door drinks fridge beside snack cabinet; counted once. Keep front ventilation clear, confirm hinge direction and provide an accessible outlet. Refrigerator and cabinet doors must leave the open route usable.",
       "rendered": true,
       "visualReference": true,
       "product": "products/B05.jpg"
-    },
-    {
-      "name": "Article Alta swivel counter stool, walnut and Camellia Gray",
-      "id": "B07",
-      "qty": 2,
-      "unit": 329,
-      "sku": "SKU24859",
-      "retailer": "Article",
-      "configuration": "Solid walnut legs, upholstered padded seat and back, 360-degree swivel, counter height.",
-      "dimensions": "20½″W × 19½″D × 36″H each; seat 26″H and 16″D, weight 22½ lb.",
-      "url": "https://www.article.com/product/24859/alta-swivel-counter-stool-walnut-and-camellia-gray",
-      "productUrl": "https://cdn-images.article.com/products/SKU24859/2890x1500/image157113.jpg?fit=max&w=1000",
-      "priceEvidence": "US PDP shows $329 in USD for Camellia Gray and SKU24859. Two stools total $658.",
-      "availability": "Add to Cart displayed; local stock and delivery depend on Dallas address.",
-      "basis": "Retailer price",
-      "room": "bonus",
-      "category": "Furnishings",
-      "optional": "golfcounter",
-      "rendered": true,
-      "visualReference": true,
-      "priceCheckedOn": "2026-12-05",
-      "fitStatus": "Alternative only; occupied seating, entry access and both 3-wood swings remain unverified",
-      "note": "Same two Alta swivel seats retained in revised seating B with a small B08 drinks table between them. The rectangular B06 counter is retired. Use B to include both seats and drink surface and omit B04 cabinet. Verify seated bodies, rotation, feet, entry and both actual 3-wood paths; furniture does not protect spectators.",
-      "product": "products/B07.jpg"
     },
     {
       "id": "B08",
@@ -3245,13 +2785,13 @@
       "priceEvidence": "Manufacturer US product variant 43692196495427, SKU 230486, White/Gold / 14x14x30: USD $179.99. Lowe’s independently lists the same model and price.",
       "availability": "Manufacturer variant shows available to order. Confirm delivery to Dallas before purchasing.",
       "category": "Furnishings",
-      "optional": "golfcounter",
+      "optional": "moviebar",
       "rendered": true,
       "visualReference": true,
       "priceCheckedOn": "2026-12-05",
-      "fitStatus": "Small drinks-table alternative; occupied swivel, entry and both 3-wood paths remain unverified",
+      "fitStatus": "Check low table position and passage beside occupied sectional.",
       "product": "products/B08.jpg",
-      "note": "Set at full height between the same two Alta stools; only drinks go on the tabletop. Both seats face the screen. Verify table clearance through occupied stool rotation and keep drinks off the fridge/touchscreen/electronics. The long counter is omitted. This is a drink surface, not a dining counter or impact guard. In the movie options, this same single table is used at its lower 22-inch setting beside the sectional; do not purchase a second copy."
+      "note": "One small round drinks table at its22-inch low setting beside the movie-room sectional. No second copy required for projection."
     },
     {
       "id": "MV01",
@@ -3316,7 +2856,7 @@
       "priceEvidence": "TCL live exact 98-inch variant 43949519011905 shows $2,199.99 USD, compare-at $2,499.99.",
       "priceCheckedOn": "2026-12-06",
       "availability": "Manufacturer lists exact variant available. Verify upstairs delivery path, installation and Dallas availability.",
-      "note": "Wall mount on long left wall; no new streamer or golf PC. Photograph is from exact Best Buy SKU 6617499. Fit 85.83 inches clear of door trim plus required service clearances; avoid cutting off the side door.",
+      "note": "Wall mount on long left wall; no separate streamer or dedicated computer. Photograph is from exact Best Buy SKU 6617499. Fit 85.83 inches clear of door trim plus required service clearances; avoid cutting off the side door.",
       "sources": [
         "https://us.tcl.com/products/qm6k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv.js",
         "https://www.tcl.com/usca/content/dam/tcl/product/home-theater/user-guides/qmxk/98QM6K%20US_EN.pdf",
@@ -3744,40 +3284,212 @@
       "priceCheckedOn": "2026-12-05",
       "product": "products/UG15.jpg",
       "optional": "upguest"
+    },
+    {
+      "id": "LG01",
+      "room": "game",
+      "name": "Nilo Large Multi-Activity Play Table, natural hardwood, no holes",
+      "sku": "N51N",
+      "qty": 1,
+      "unit": 329,
+      "url": "https://www.nilotoys.com/product/nilo-multi-activity-childrens-play-table/",
+      "productUrl": "https://www.nilotoys.com/wp-content/uploads/2016/08/large-play-table-no-hole.jpg",
+      "retailer": "Nilo Toys",
+      "basis": "Retailer price",
+      "priceCheckedOn": "2026-12-06",
+      "priceEvidence": "Exact manufacturer US listing for N51N shows $329.00 for the purchase unit specified here.",
+      "configuration": "Clear-finished hardwood frame, removable/reversible white melamine top. Standard short legs included. No graphic play mat.",
+      "dimensions": "48 L × 32 W in actual surface (10.67 sq ft); tabletop recessed 1¼ in. Stock working surface 19 in above floor. Budget approximately 51 × 35 in for a tape mock-up; N51-family assembly drawing gives 50.5 × 34.5 overall, while N51N PDP lists the 48 × 32 surface. Confirm outside dimensions on the ordered revision.",
+      "availability": "Exact SKU listed in stock.",
+      "note": "The separate N24 leg set is included in the proposed age-six configuration. Wipe spills promptly and use a non-scratching cleaner; maker discourages ammonia.",
+      "defaultSelected": true,
+      "category": "Furnishings",
+      "optional": "lego",
+      "rendered": true,
+      "visualReference": true,
+      "fitStatus": "Tape roughly51 ×35-inch outside footprint, then open the rolling bin and pull out occupied chairs. Preserve all open bedroom access routes.",
+      "product": "products/LG01.jpg"
+    },
+    {
+      "id": "LG02",
+      "room": "game",
+      "name": "Nilo four rigid green reversible LEGO-compatible building plates",
+      "sku": "G4",
+      "qty": 1,
+      "unit": 119.95,
+      "url": "https://www.nilotoys.com/product/g4-nilo-baseplates-legoduplo-compatible/",
+      "productUrl": "https://www.nilotoys.com/wp-content/uploads/2015/04/four-green-baseplates-for-lego-and-duplo.jpg",
+      "retailer": "Nilo Toys",
+      "basis": "Retailer price",
+      "priceCheckedOn": "2026-12-06",
+      "priceEvidence": "Exact manufacturer US listing for G4 shows $119.95 for the purchase unit specified here.",
+      "configuration": "One set of four green plates. Ordinary LEGO on one face, larger DUPLO studs on the reverse.",
+      "dimensions": "Each 12 × 32 in; four laid side by side cover the whole 32 × 48 in play surface.",
+      "availability": "Exact four-pack in stock.",
+      "note": "One 12 × 32 plate can sit lengthwise on a clear 36⅝ × 17⅜ TROFAST top provided the model itself fits, stays low/stable and does not overhang into the route. Support with both hands; leave fragile, heavy, tall or multi-plate projects on the build table. Easy-clean rigid plastic.",
+      "defaultSelected": true,
+      "category": "Furnishings",
+      "optional": "lego",
+      "rendered": true,
+      "visualReference": true,
+      "fitStatus": "Tape roughly51 ×35-inch outside footprint, then open the rolling bin and pull out occupied chairs. Preserve all open bedroom access routes.",
+      "product": "products/LG02.jpg"
+    },
+    {
+      "id": "LG03",
+      "room": "game",
+      "name": "Nilo four-compartment roll-out storage bin on fixed casters",
+      "sku": "N26",
+      "qty": 1,
+      "unit": 139.95,
+      "url": "https://www.nilotoys.com/product/roll-out-toy-storage-bin/",
+      "productUrl": "https://www.nilotoys.com/wp-content/uploads/2015/04/storage-bin-for-toys.jpg",
+      "retailer": "Nilo Toys",
+      "basis": "Retailer price",
+      "priceCheckedOn": "2026-12-06",
+      "priceEvidence": "Exact manufacturer US listing for N26 shows $139.95 for the purchase unit specified here.",
+      "configuration": "One large divided bin, natural hardwood frame and white melamine panels. No lift-out caddy included.",
+      "dimensions": "26 L × 20.5 W × 15 H in. Maker says two fit beneath the large table.",
+      "availability": "BACKORDER. The maker accepts backorders. Verify the actual ship date before purchasing the coordinated set; published estimates are inconsistent or undated.",
+      "note": "One under-table bin leaves the other half available for legs/chairs. Roll into the activity zone; include its full extension and the child kneeling at it in the tape mock-up. A second bin would consume more under-table knee/parking space and duplicates the room’s perimeter storage.",
+      "defaultSelected": true,
+      "category": "Furnishings",
+      "optional": "lego",
+      "rendered": true,
+      "visualReference": true,
+      "fitStatus": "Tape roughly51 ×35-inch outside footprint, then open the rolling bin and pull out occupied chairs. Preserve all open bedroom access routes.",
+      "product": "products/LG03.jpg"
+    },
+    {
+      "id": "LG04",
+      "room": "game",
+      "name": "Nilo mid-height 24-inch replacement leg set",
+      "sku": "N24",
+      "qty": 1,
+      "unit": 70,
+      "url": "https://www.nilotoys.com/product/n24-nilo-24-leg-set/",
+      "productUrl": "https://www.nilotoys.com/wp-content/uploads/2015/04/24inch-leg-set.jpg",
+      "retailer": "Nilo Toys",
+      "basis": "Retailer price",
+      "priceCheckedOn": "2026-12-06",
+      "priceEvidence": "Exact manufacturer US listing for N24 shows $70.00 for the purchase unit specified here.",
+      "configuration": "One compatible bolt-on set for Nilo large and small activity tables. Uses existing leg hardware; store the factory short legs.",
+      "dimensions": "Maker calls this a 24-inch table configuration. Separate kit replaces nominal 18.5-inch stock legs; confirm exact final work-surface elevation before setting chair height.",
+      "availability": "BACKORDER. The maker accepts backorders. Verify the actual ship date before purchasing the coordinated set; published estimates are inconsistent or undated.",
+      "note": "Choose the taller setup for the long-lived age-six concept. Before ordering, mock the height with Elliott, keeping feet supported, thighs clear of the apron and forearms comfortable.",
+      "defaultSelected": true,
+      "category": "Furnishings",
+      "optional": "lego",
+      "rendered": true,
+      "visualReference": true,
+      "fitStatus": "Tape roughly51 ×35-inch outside footprint, then open the rolling bin and pull out occupied chairs. Preserve all open bedroom access routes.",
+      "product": "products/LG04.jpg"
+    },
+    {
+      "id": "LG05",
+      "room": "game",
+      "name": "Back2School Express natural wooden ladderback chairs, pair with 14-inch seats",
+      "sku": "B2S-15845-NT / 49359983444206",
+      "qty": 1,
+      "unit": 139.98,
+      "url": "https://www.ecr4kids.com/products/wooden-ladderback-chairs-2-pack?variant=49359983444206",
+      "productUrl": "https://cdn.shopify.com/s/files/1/0410/4205/1239/files/tsododv6wvq4aergc1dm_3d52dd48-5405-4b84-95e5-56ba32133120.jpg?v=1794604729",
+      "retailer": "ECR4Kids",
+      "basis": "Retailer price",
+      "priceCheckedOn": "2026-12-06",
+      "priceEvidence": "Exact manufacturer US listing for B2S-15845-NT / 49359983444206 shows $139.98 for the purchase unit specified here.",
+      "configuration": "Natural rubberwood, three-rung backs and floor glides. ONE 2-pack supplies two chairs.",
+      "dimensions": "Manufacturer dimensional diagram: 14 W × 13.5 D × 27 H in each; 14-in seat height.",
+      "availability": "Exact 14-inch 2-pack in stock at $139.98 when checked.",
+      "note": "Manufacturer lists ages 6–8 for this variant. Pair with proposed 24-inch height subject to Elliott’s feet and thigh/arm clearance. Reuse existing child chairs and remove this purchase if their height and fit are confirmed.",
+      "defaultSelected": true,
+      "category": "Furnishings",
+      "optional": "lego",
+      "rendered": true,
+      "visualReference": true,
+      "fitStatus": "Tape roughly51 ×35-inch outside footprint, then open the rolling bin and pull out occupied chairs. Preserve all open bedroom access routes.",
+      "product": "products/LG05.jpg"
+    },
+    {
+      "id": "LG06",
+      "room": "game",
+      "name": "Optional Nilo eight-compartment lift-out insert for the roll-out bin",
+      "sku": "N14",
+      "qty": 1,
+      "unit": 39.95,
+      "url": "https://www.nilotoys.com/product/nilo-toy-storage-caddy/",
+      "productUrl": "https://www.nilotoys.com/wp-content/uploads/2017/03/caddy-for-toy-storage.jpg",
+      "retailer": "Nilo Toys",
+      "basis": "Retailer price",
+      "priceCheckedOn": "2026-12-06",
+      "priceEvidence": "Exact manufacturer US listing for N14 shows $39.95 for the purchase unit specified here.",
+      "configuration": "Drop-in hardwood tray with seven removable dividers; up to eight compartments.",
+      "dimensions": "Approx. 24.5 L × 19 W × 3.5 H in (maker description).",
+      "availability": "BACKORDER. The maker accepts backorders. Verify the actual ship date before purchasing the coordinated set; published estimates are inconsistent or undated.",
+      "note": "Leave unchecked initially. Good for minifigures or specialty pieces when desired; the child would otherwise need to lift a loaded upper tray to reach bulk bricks. Requires the N26 if used as pictured. Optional, initially excluded. Elliott starts with four broad bin compartments; skip the lift-out layer until he needs finer sorting.",
+      "defaultSelected": false,
+      "category": "Furnishings",
+      "optional": "legosorter",
+      "rendered": false,
+      "visualReference": true,
+      "fitStatus": "Tape roughly51 ×35-inch outside footprint, then open the rolling bin and pull out occupied chairs. Preserve all open bedroom access routes.",
+      "defaultIncluded": false,
+      "product": "products/LG06.jpg"
+    },
+    {
+      "id": "E09",
+      "room": "elliott",
+      "name": "Crate & Kids quilted Iceberg Green reversible floor storage bin",
+      "qty": 2,
+      "unit": 29.97,
+      "regularPrice": 69,
+      "category": "Furnishings",
+      "basis": "Retailer price",
+      "retailer": "Crate & Kids",
+      "sku": "411008",
+      "url": "https://www.crateandbarrel.com/quilted-iceberg-green-reversible-floor-storage-bin/s411008",
+      "productUrl": "https://cb.scene7.com/is/image/Crate/QuiltedFlrStrgBnIGrnPRSHS26?wid=1200",
+      "product": "products/E09.jpg",
+      "configuration": "Iceberg Green; Floor Bin; non-personalized; quilted cotton shell with soft fold-over cuff. Two separate open floor bins.",
+      "dimensions": "Exact diameter/height not recovered from public product text; confirm before ordering. Rendering scale is approximate.",
+      "priceEvidence": "Exact US SKU411008 Floor Bin / Iceberg Green shows clearance$29.97, regular$69. Selected non-personalized configuration.",
+      "priceCheckedOn": "2026-12-06",
+      "availability": "Add to Cart shown; clearance/final sale. Confirm dimensions, Dallas stock and delivery before ordering.",
+      "note": "Large plush animals stay in open floor bins Elliott can reach without a high shelf or lid. Non-personalized version; manufacturer photo illustrates optional embroidery, which is excluded. DIY animal picture labels may be added on paper. Capacity depends on actual stuffie sizes. Spot-clean per maker.",
+      "fitStatus": "Keep bins off the entry/bath/bench routes; fold cuff for easier reach. Confirm actual bin size.",
+      "rendered": true
     }
   ],
   "taxRate": 0.0825,
   "contingencyRate": 0.1,
   "defaultOptions": {
-    "golf": true,
     "stools": false,
     "design": true,
-    "craft": false,
-    "cinema": false,
+    "cinema": true,
     "windows": false,
     "foyerconsole": false,
-    "golfbar": true,
-    "golfcounter": false,
     "upguest": true,
-    "movietv": false,
+    "movietv": true,
     "movieprojection": false,
-    "movieaudio": false
+    "movieaudio": true,
+    "moviebar": true,
+    "lego": true,
+    "legosorter": false
   },
   "notes": [
     "Furniture and equipment lines identify actual products, selected configurations, quantities, checked retailer prices and links. No purchases or vendor commitments have been made.",
     "Primary mattress California king, downstairs guest Queen and Elliott twin are retained. The new upstairs Queen guest suite explicitly includes its own new mattress, two sleeping pillows, protector, sheets and quilt.",
     "Stuffed animals and plush storage belong in Elliott’s bedroom. Other toys, LEGO, action figures, Hot Wheels and video games belong in the open upstairs game room. Clear mandatory passage to every bedroom takes priority over extra furniture.",
     "Prices are a checked retail snapshot, not guaranteed checkout offers. Exact variants govern; disclosed sale prices may change. No assumed trade discounts. Stock, shipping, regional availability and return terms need confirmation before ordering.",
-    "Remaining service lines are estimates, not vendor quotes: TV installation, delivery/receiving/assembly, optional hired design support, golf site survey and golf installation/protection. Window treatments remain a separate optional $40,000 estimate, unchecked.",
+    "Remaining service lines are unquoted estimates: AV installation, delivery/receiving/assembly and optional hired design support. Whole-house window coverings remain an optional $40,000 placeholder, unchecked, with no measured schedule or vendor quote.",
     "Tax uses an 8.25% planning rate on selected merchandise and taxable services, excluding paid design fees from this provisional tax base. Actual invoices govern. Contingency is 10% of selected pretax costs.",
-    "Existing-furniture moving/storage, renovations, appliances other than the specified drinks fridge, landscaping, pool work and house-purchase costs are excluded. The first year of Trackman Home software is included in the selected equipment; its $700 annual renewal is outside the one-time purchase total. New dedicated cinema display hardware is an explicit exception to reusing owned TVs; cinema recipes remove all golf components and their subscription.",
     "Retailer photos are the visual authority for models and finishes. AI room renderings approximate placement, scale and appearance. Room and furniture dimensions, delivery paths and clearances remain to be measured.",
     "The first-floor scan conflicts with MLS room dimensions, so both are preserved. Upstairs rooms are matched to the walkthrough by features; no measured upstairs floor plan was recovered. Bedroom 2 versus 3 dimensions remain unresolved.",
-    "Fixed golf equipment is a conditional purchase scenario with 3-wood as the desired longest club, driver optional. Eighteen feet is not a universal minimum. The selected fixed enclosure has 17-ft room guidance; actual dual-handed swings, ceiling tracking, independent glass protection and circulation remain unverified. The $6,000 installation reserve is unquoted and can be exceeded. Jessica’s office stays proposed in Bedroom 4.",
     "Every purchase can be selected separately. Fixed room renderings do not redraw when boxes change. Copy link to my choices shares the exact selected IDs; it uses current catalog prices, not an immutable historical quote.",
     "Additional furniture that is not visible in a room rendering appears on the actual-product board. Pads, inserts, sheets and other components are separately priced; unchecking a parent initially removes its linked components unless individually overridden.",
-    "Golf seating studies are alternatives. Two Nosh chairs in A come from the ten-chair D02 line and are counted once. Revised B keeps the Alta swivel seats and adds a small round B08 drinks table; B06 long counter is retired. B07/B08 start unchecked and replace B04 if applied. A mixed cabinet/seating selection counts all purchases and is flagged. No occupied spectator position is approved.",
-    "Dedicated TV and projection are alternative uses of the same bonus room. Previewing an option does not alter purchases. Applying it clears the room’s competing golf/seating lines and selects the shown cinema purchases once. Unquoted shared service estimates remain. The upstairs Queen guest suite is a new independent scope; old saved selections leave new purchase IDs unchecked until selected."
+    "Bonus room is now exclusively a movie room.98-inch TV is the working budget;120-inch projection is separately selectable. One display, one shared seating/snack group. No dedicated computer is required.",
+    "Existing-furniture moving/storage, renovations, appliances other than the specified drinks fridge, landscaping, pool and house-purchase costs are excluded. Owned TVs are retained elsewhere; the new movie-room display is separately priced.",
+    "Large LEGO station replaces the optional adult-height game/craft table and the owned round table in this layout. LG05 is one two-chair package; G4 is one four-plate package. One rolling bin is included; the lift-out organizer starts off. Stuffies stay in the bedroom. Labels and depicted toys are existing household/DIY items, not unpriced new toys."
   ],
   "alternates": [
     {
@@ -3807,11 +3519,11 @@
     }
   ],
   "nextDecisions": [
-    "Compare the98-inch TV and120-inch projection room views; choose one cinema recipe or retain golf. Tape display size and seat positions, then measure side-door clear wall and the upstairs delivery path.",
+    "Tape the LEGO table, chair pull-outs and open rolling bin in the game room. Confirm preferred height, complete Nilo backorder timing and what existing chairs/table should be repurposed.",
+    "Count oversized stuffies and measure the115¼-inch low storage run, or choose separate free walls. Keep the bed, desk, bathroom and window bench accessible.",
+    "Choose between the98-inch TV and120-inch projector. Measure the clear display wall after the gray door trim, seating aisle, screen elevation and upstairs delivery path.",
+    "Inspect included window coverings, identify bedroom/bathroom privacy gaps, and assess movie-room glare. Obtain separate measured quotes for priority windows before deciding on a whole-house package.",
     "Measure the upstairs guest suite’s right knee wall, slope at the45-inch headboard,103-inch bed/stand run and window-seat/bath/closet access before ordering.",
-    "Measure the bonus bay and ceiling from finished mat height, test each right-/left-handed player with their actual 3-wood, and obtain a complete installer design including independent window protection, tees, ceiling devices, landing turf and clear entry before ordering.",
-    "Compare seating A/B in the golf room. Tape each option with both spectators seated, test how they enter/exit, then verify both actual 3-wood swings and containment. The revised swivel/drinks-table group is shallower but needs more wall width; test its full occupied arrangement.",
-    "Measure the rear return for the 46¾-inch bar/fridge pair, fridge/cabinet door openings and swing clearance. Resolve a separate dry, ventilated PC service location and protected wiring.",
     "Confirm Bedroom 2 and Bedroom 3 main wall spans and dormer recesses; verify Bedroom 4 as the likely 14 × 13-ft office.",
     "Measure the game-room circulation path and usable toy-storage walls. Separately measure Elliott’s bedroom walls and count oversized stuffies before confirming both KALLAX units.",
     "Review exact retailer product cards, room by room. Check or uncheck pieces, then copy a choices link for Jessica/family.",
@@ -3822,7 +3534,7 @@
     "hosting": "GitHub Pages",
     "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/"
   },
-  "catalogVersion": "selected-products-7",
+  "catalogVersion": "selected-products-8",
   "selectionSchemaVersion": 2,
   "optionGroups": [
     {
@@ -3831,34 +3543,14 @@
       "note": "$40,000 allowance · excluded by default"
     },
     {
-      "id": "golf",
-      "name": "Golf / projector components",
-      "note": "Fixed enclosure, overhead DUO, PC/projector + unquoted installation/survey reserves · custom fit unresolved"
-    },
-    {
-      "id": "golfbar",
-      "name": "Bonus room snack cabinet + drinks fridge",
-      "note": "$2,298, used once by golf or either dedicated cinema option"
-    },
-    {
-      "id": "golfcounter",
-      "name": "Alternative B · swivel seats + small drinks table",
-      "note": "$837.99 before tax · unchecked · replaces B04 cabinet; the long counter is omitted"
-    },
-    {
       "id": "cinema",
       "name": "Dedicated cinema · sectional, ottoman and rug",
-      "note": "Alternate furniture; use a complete TV/projector recipe to replace golf without duplicate purchases"
+      "note": "Selected seating and rug for either movie display option; full recipes select shared pieces once."
     },
     {
       "id": "design",
       "name": "Paid design / procurement support",
       "note": "Optional professional support"
-    },
-    {
-      "id": "craft",
-      "name": "Larger craft table & chairs",
-      "note": "Optional adult-height table/chairs; retain owned child activity set first"
     },
     {
       "id": "stools",
@@ -3877,7 +3569,7 @@
     {
       "id": "movietv",
       "name": "Cinema ·98-inch TCL TV + SANUS mount",
-      "note": "Alternative to AWOL projection and golf hardware"
+      "note": "Alternative to AWOL projection."
     },
     {
       "id": "movieprojection",
@@ -3888,29 +3580,28 @@
       "id": "movieaudio",
       "name": "Cinema · JBL soundbar and subwoofer",
       "note": "One system for either dedicated cinema display; UST placement to be resolved"
+    },
+    {
+      "id": "moviebar",
+      "name": "Movie room snack cabinet, drinks fridge and small table",
+      "note": "Existing specified pieces, counted once with either display option"
+    },
+    {
+      "id": "lego",
+      "name": "Elliott’s large LEGO station",
+      "note": "$798.88 table, four plates, rolling bin, taller legs and two-chair pack; bin and taller legs backordered"
+    },
+    {
+      "id": "legosorter",
+      "name": "Optional lift-out LEGO sorting insert",
+      "note": "$39.95, initially excluded; start with the open four-compartment rolling bin"
     }
   ],
-  "golfFit": {
-    "verified": false,
-    "room": "bonus",
-    "handedness": "Right- and left-handed",
-    "tallestPlayer": "Assumed 6 ft",
-    "note": "All equipment orders remain on hold. Eighteen feet is not a universal minimum. SIGPRO’s selected fixed model recommends a 17-ft room, matching only the unverified listed depth; Trackman DUO and the complete window/ceiling/two-tee design still need installer approval. No 3-wood clearance or window protection is verified. The open game room is excluded because it is required circulation.",
-    "recurringCost": "Trackman Home renewal $700/year after included first year; not capitalized in the purchase budget.",
-    "longestDesiredClub": "3-wood",
-    "driverRequired": false,
-    "seating": "Fixed enclosure, minimal seating",
-    "windowProtectionVerified": false,
-    "windowProtection": "Independent, site-specific and unpriced until quoted. Require a full-aperture secondary impact barrier and/or an independently framed, padded guard engineered for repeated close-range golf-ball impacts from both tee positions. Secure to suitable structure, clear of glazing and cosmetic trim. Determine clear deflection distances, overlap and mounting, ball containment on sides and top, access for inspection and any required window function. A screen material impact rating, light-blocking backing, anti-shatter film, regular shade or the seller’s rebound advice does not establish glass protection for this installation. Further landing turf beyond the five-foot pad, any ceiling/fan work and window guard/anchorage must be separately identified in SG07 quote; no invented hardware price.",
-    "barPlacement": "46¾″ combined cabinet/appliance physical widths before clearance, plug, end gaps and cabinet-door swing. Cabinet has 36″ high top, refrigerator 32″ adjustable to 34″ per Summit. These are separate pieces. No continuous counter. If rear entry geometry or clear 3-wood swings do not accommodate both, choose one or relocate service outside the room.",
-    "computer": "The budget already includes the Trackman-compatible Windows PC and touchscreen with its wall mount. No full desk is needed. Keep the tower in a separate dry, ventilated, impact-protected service location. PC-tower support, extended cable runs or an outlet/ventilation change, if required, belong in the installer quote; do not charge another display bracket.",
-    "spectators": "User prefers Alta swivel seats with a small drinks perch, not the rejected rectangular counter. Revised B shows two retained B07 seats with B08 table between. No occupied spectator zone is verified: test seated bodies, feet, swivel/table reach, exit paths, both handed 3-wood swings and containment before live spectators use the room."
-  },
   "dimensionAudit": {
     "property": "5945 Royal Crest Drive, Dallas, TX · 6,083 sq ft replacement home",
     "checked": "2026-12-05",
     "scope": "Complete room/space crosswalk for retained tour and actual first-floor SVG. Room dimensions in feet; all field-clear dimensions and ceiling heights unverified.",
-    "primaryConclusion": "The provisional 12 × 17-ft flex room is still the longest listed available candidate. Eighteen feet is not a universal golf minimum. The selected fixed SIGPRO model recommends a 17-ft room, but this does not verify the full DUO / glass-protection / both-handed 3-wood installation. Keep current room assignments until measured; no bedroom swap creates more listed straight length.",
+    "primaryConclusion": "Movie room is the separate nominal12×17ft bonus space. Upstairs has Elliott’s bedroom, Jessica’s office and a second Queen guest suite, plus the open game room. Bedroom2 versus3 sizes remain unresolved; no measured upstairs plan was recovered.",
     "identityResolution": {
       "topic": "Which room is 16 × 12?",
       "strongestEvidence": "Feature triangulation supports Bedroom 4 as probably the 14×13 without a listed built-in. The 16×12 is more likely among the two bench rooms. Each of the other two rows has a built-in, walk-in closet and ensuite, without tub/shower labels.",
@@ -3923,22 +3614,14 @@
       "precision": "No room size derived from image pixels, number of floorboards, appliance/door size, room-list order or similar-house plan."
     },
     "userConfirmed": [
-      "Game room is the first upstairs space; users walk through it to every bedroom; no separating doors. Keep an unobstructed through path. Do not repurpose it for golf.",
-      "Latest clarification: stuffed animals belong in Elliott’s bedroom. Other toys, LEGO, Hot Wheels and video games belong in the game room.",
-      "Primary, guest, Sam’s office and Elliott’s tub suite are excluded from golf reassignment. Jessica’s assignment remains proposed."
+      "Game room is the open first upstairs space; everyone crosses it to reach bedrooms. Preserve an unobstructed route.",
+      "Downstairs: primary and guest bedrooms plus Sam’s front office. Upstairs: Elliott’s tub suite, Jessica’s office, second Queen guest suite, game room and dedicated movie room."
     ],
     "candidateOrder": [
       "bonus",
-      "jessica",
-      "flexbed"
+      "flexbed",
+      "jessica"
     ],
-    "roomComparison": {
-      "nominalArea": "12×17=204 ft², 16×12=192 ft², 14×13=182 ft². Neither floor area nor diagonal measures a playable bay.",
-      "nominalDepthShortfallVsDealer": "Available listed axes are 17 / 16 / 14 ft. Against this selected fixed model’s 17-ft room guidance, those are nominally equal / 1 ft short / 3 ft short, before any custom constraints. The dealer DUO build separately lists 18 ft; an approved custom implementation is required for a shorter room. No universal 18-ft cutoff is used.",
-      "behindTeeIllustration": "The selected SIGPRO model has published room guidance of 11′6″ W × 17′ D × 9′ H. Its maker advises standing 10–12 ft from the screen and allowing 12–16 inches behind the screen. In a truly clear 17-ft bay, those figures leave approximately 3′8″–6 ft behind the golfer reference plane before any extra guard depth, furniture or trim. This arithmetic does not establish ball position, either 3-wood swing, or a complete approved installation.",
-      "height": "Selected enclosure’s room guidance is 9 ft high; DUO dealer implementation lists 9 ft 4 in. Those do not establish sensor mounting or either golfer’s 3-wood clearance. Measure from finished mat height throughout both swing paths, under slopes, fan, lights and grilles.",
-      "priority": "Measure the separate flex room first, then Bedroom 4 if its ceiling is materially better, then the dormer bedroom. A 3-wood is only modestly shorter than many drivers: do not infer its clearance from omitting driver."
-    },
     "dimensionSources": [
       {
         "title": "New-house listing and media links",
@@ -4018,46 +3701,6 @@
         "title": "Listing agent site",
         "url": "https://www.sergioandsheila.com/listing-detail/1188810073/5945-Royal-Crest-Drive-Dallas-TX",
         "verified": "New-house MLS listing located. No upper-floor blueprint recovered from the public listing representation or alternate broker listings."
-      },
-      {
-        "title": "Trackman DUO manufacturer",
-        "url": "https://www.trackman.com/golf/launch-monitors/trackman-io",
-        "verified": "DUO permits two handednesses in bays as narrow as 10 ft. General sensor tracking language is not clearance approval."
-      },
-      {
-        "title": "Trackman simulator tech specs",
-        "url": "https://www.trackman.com/golf/simulator/tech-specs",
-        "verified": "Recommended room 15+ ft wide, 18+ ft deep, 10+ ft high. Its separate minimum section expressly addresses a single dexterity, off-center bay."
-      },
-      {
-        "title": "Selected US dealer DUO Home Edition",
-        "url": "https://shopindoorgolf.com/products/trackman-io-duo?variant=41944657723481",
-        "verified": "DUO-specific dealer table names minimum 9′6″ width, 18′ depth and 9′4″ ceiling, two tee zones and at least 8′6″ ball to screen."
-      },
-      {
-        "title": "Selected HomeCourse screen requirements",
-        "url": "https://homecoursegolf.com/resources/",
-        "verified": "Maker recommends screen 18″ from wall, says at least 10′6″ width with Pro-Arms fully extended and housing no more than 8′ above floor. Screen-mount height is independent of required tracker height."
-      },
-      {
-        "title": "Fixed SIGPRO model / protection guidance",
-        "url": "https://support.shopindoorgolf.com/en-US/sigpro-simulator-enclosure-dimensions-and-space-requirements-1135673",
-        "verified": "Exact fixed commercial 10 ft 5 in wide model and 11 ft 6 in × 17 ft × 9 ft room guidance."
-      },
-      {
-        "title": "Fixed SIGPRO model / protection guidance",
-        "url": "https://support.shopindoorgolf.com/en-US/how-to-clean-and-prevent-dirty-golf-simulator-screens-1125438",
-        "verified": "SIGPRO golfer-to-screen 10–12 ft bounce-back guidance."
-      },
-      {
-        "title": "Fixed SIGPRO model / protection guidance",
-        "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-wrinkles-in-your-impact-screen-1125434",
-        "verified": "12–16 in wall-to-screen airspace for impact absorption."
-      },
-      {
-        "title": "Fixed SIGPRO model / protection guidance",
-        "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-excess-ball-bounce-back-in-my-golf-simulator-1126520",
-        "verified": "Additional archery netting/backing layers may attenuate rebound. Does not certify window protection."
       }
     ],
     "rooms": [
@@ -4627,7 +4270,7 @@
         "scanFeetInches": null,
         "identityConfidence": "high",
         "visualEvidence": "Unique Game Room title, green slatted wall, pendant, window-end roof transitions and opening reached by steps. User directly confirms first area after stairs, open to circulation through it to all bedrooms.",
-        "limits": "No measured ceiling span or unobstructed 16×20 rectangle. Preserve walk-through route; store toys and LEGO, Hot Wheels and games here. Game room is excluded from golf choices.",
+        "limits": "No measured ceiling span or unobstructed 16×20 rectangle. Preserve walk-through route; store toys and LEGO, Hot Wheels and games here.",
         "video": [
           {
             "seconds": 720,
@@ -4702,7 +4345,7 @@
         "scanFeetInches": null,
         "identityConfidence": "high room/bath identification; exact dimension unresolved",
         "visualEvidence": "Pale paneled bench below inset dormer window, sloping flanks, bath doorway. Bathroom 2 label, pale grid vanity and blue-gray sconces in gallery 32. Tub and spout at 13:40.",
-        "limits": "Two bedroom MLS records list built-in cabinetry; only one is 16×12. Both this room and Bedroom 3 have benches. No listing row gives tub/shower identity. Occupied/excluded for golf.",
+        "limits": "Two bedroom MLS records list built-in cabinetry; only one is 16×12. Both this room and Bedroom 3 have benches. No listing row gives tub/shower identity.",
         "video": [
           {
             "seconds": 790,
@@ -4801,20 +4444,6 @@
           "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
         ],
         "likelyRecord": "One of the two built-in/ensuite/walk-in records. Both remaining assignments to Bedrooms 2/3 satisfy the physical evidence.",
-        "golf": {
-          "nominalBounds": "16′ long × 12′ wide or 14′ long × 13′ wide",
-          "boxAreaSqFt": [
-            182,
-            192
-          ],
-          "ceiling": "Center and slopes visible; unobstructed full-height width, fan clearance and flat span unknown.",
-          "surveyPriority": 3,
-          "officeImplication": "Desk use compatible in principle with a window recess. Substituting this room for golf loses listed depth and the dormer reduces usable overhead width.",
-          "historicalDealerDepthDeficitFt": [
-            2,
-            4
-          ]
-        },
         "bestView": {
           "seconds": 836,
           "time": "13:56",
@@ -4886,20 +4515,6 @@
           "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
         ],
         "likelyRecord": "14 × 13 without a listed built-in is the best provisional match by comparison with two window-bench bedrooms and two built-in records. Fallback 16 × 12.",
-        "golf": {
-          "nominalBounds": "Leading 14′ long × 13′ wide; fallback 16′ long × 12′ wide",
-          "boxAreaSqFt": [
-            182,
-            192
-          ],
-          "ceiling": "White suspended fan and shallow upper angled plane visible in HD. Measure full swing-height width across both offset tee positions; the flat-looking center is insufficient.",
-          "surveyPriority": 2,
-          "officeImplication": "Could offer a cleaner ceiling or a wider swing cross-section than the dormer room, but longest published bedroom has only 16′. No reason to move the office now.",
-          "historicalDealerDepthDeficitFt": [
-            2,
-            4
-          ]
-        },
         "bestView": {
           "seconds": 888,
           "time": "14:48",
@@ -4996,25 +4611,13 @@
           "https://www.txrealestate.com/property-search/detail/57/21379895/5945-royal-crest-drive-dallas-tx-75230/"
         ],
         "likelyRecord": "Unique upper bonus 12 × 17, fan listed. 17′ is the longer axis irrespective of MLS length/width field names.",
-        "golf": {
-          "nominalBounds": "17′ long × 12′ wide, provisional",
-          "boxAreaSqFt": [
-            204
-          ],
-          "ceiling": "Central region looks flat in this view. End glass and hanging fan matter. Grille, joists, all soffits and overhead clear height remain to measure. HD also shows an offset entry return: do not add hallway length to the clear bay.",
-          "surveyPriority": 1,
-          "officeImplication": "Longest listed candidate. This fixed enclosure’s room guide names 17 ft; the unverified listing merely matches that recommendation, with no margin. Both-handed 3-wood swings, custom window protection and compatible overhead tracking remain unresolved.",
-          "historicalDealerDepthDeficitFt": [
-            1
-          ]
-        },
         "bestView": {
           "seconds": 961,
           "time": "16:01",
           "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=961s",
           "frame": "tour-hd/0961s.jpg"
         },
-        "currentUse": "Alternative golf or dedicated TV/movie room"
+        "currentUse": "Dedicated movie room"
       },
       {
         "id": "patio",
@@ -5085,10 +4688,12 @@
       }
     ],
     "fieldChecks": [
-      "Record both tape/laser dimensions at the main walls of Bedroom 2 and Bedroom 3 first; a measured 16-ft main span versus about 14 ft will distinguish the two leading assignments. Also record the dormer recess separately. Check Bedroom 4 to confirm it is the no-bench room and its actual wall spans.",
-      "For all three golf candidates, sketch door locations/swings, bath/closet access, windows, dormer cheeks, fan sweep/drop, low ducts, returns and recessed lights. Measure clear width at the screen, each tee and back of the swing.",
-      "Measure actual straight depth from a candidate screen wall to rear obstruction; the screen face will sit forward of that wall. Record the largest continuous rectangle that fits below the lowest obstruction and beyond required egress, with furniture removed.",
-      "Take finished-floor height and subtract mat build-up. Check free overhead height at the center and both offset tee lines, including visible slopes. Ask installer for dimensioned two-handed swing, mounting and protection drawing before ordering."
+      "Movie room: clear long-wall span after gray door trim;125-inch sectional/64-inch chaise, ottoman, occupied passage and snack/fridge door openings.",
+      "Projection option: tape104.6-inch image width and roughly30-inch deployed cabinet depth plus actual service setback; verify screen elevation, power and beam path.",
+      "Guest suite:103-inch bed/nightstand run before gaps,45-inch headboard at slope, seated headroom and clear window-seat/bath/closet access.",
+      "Elliott’s room: measure low storage walls, twin bed and desk, preserve bath and dormer bench access.",
+      "Game room: measure mandatory route from stairs to every bedroom, including occupied chairs and open toy bins; tape new LEGO table and storage.",
+      "Measure the TV carton, sectional components and cabinet delivery route through stairs and turns."
     ],
     "hdAddendum": {
       "subject": "5945 Royal Crest, 6,083-square-foot new house, upstairs",
@@ -5173,8 +4778,7 @@
           "publishedDimensionMatch": "14 × 13 or 16 × 12, unresolved",
           "observations": [
             "Dark built-in drawer bench and paired reading lights under a recessed gridded window. Deep roof slopes descend on both sides of the dormer. A black ceiling fan projects into the central flat ceiling area. The slope across the wall at the closed gray door is explicit at 0841s/0842s.",
-            "0842s–0848s link the visible bath opening, entry door and gray interior door with the same bedroom. Glass shower and blue-gray vanity in this attached bathroom distinguish it from Elliott’s tub suite.",
-            "The full central ceiling height, width before slope starts, and distance across the swing positions cannot be recovered from the camera views."
+            "0842s–0848s link the visible bath opening, entry door and gray interior door with the same bedroom. Glass shower and blue-gray vanity in this attached bathroom distinguish it from Elliott’s tub suite."
           ],
           "bestRoomPhoto": 836,
           "bestObstructionPhoto": 842,
@@ -5276,12 +4880,11 @@
           ]
         },
         {
-          "room": "Video flex, proposed golf candidate",
+          "room": "Video flex / dedicated movie room",
           "identityConfidence": "High video label, likely unique MLS bonus room",
           "publishedDimensionMatch": "12 × 17 provisional, as the MLS bonus room",
           "observations": [
-            "0959s–0965s show two long plain walls, a gridded paired window in the short end, ceiling vent, recessed lights and suspended pale fan. The center of the ceiling near the fan looks flat; no measured ceiling height.",
-            "0957s/0959s and 0967s/0969s show an offset approach/return and open doorway rather than a single contiguous clear rectangular floor strip extending into the adjoining passage. A second gray door appears on the left at 0959s. Do not add hallway depth to a possible swing bay."
+            "0959s–0965s show two long plain walls, a gridded paired window in the short end, ceiling vent, recessed lights and suspended pale fan. The center of the ceiling near the fan looks flat; no measured ceiling height."
           ],
           "bestRoomPhoto": 961,
           "bestReturnPhoto": 967,
@@ -5695,30 +5298,473 @@
       "product": "products/F03S.jpg",
       "retirementReason": "Upstairs spare suite is now a Queen guest room.",
       "retiredIn": "selected-products-7"
+    },
+    {
+      "id": "SG01",
+      "room": "bonus",
+      "name": "Site survey, dual-handed swing test and layout",
+      "qty": 1,
+      "unit": 1500,
+      "low": 750,
+      "high": 2500,
+      "category": "Specialty",
+      "basis": "Service estimate",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": false,
+      "note": "Site survey estimate, not a quote. Measure finished clear width, depth and ceiling from mat height across both offset tees and the tallest right- and left-handed players’ actual 3-wood swing envelopes. Driver is optional. Identify structural mounting, window protection and clear entry before equipment orders.",
+      "visualReference": true,
+      "retailer": "Quote required",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "SG02",
+      "room": "bonus",
+      "name": "Trackman iO DUO Home Edition",
+      "qty": 1,
+      "unit": 18995.0,
+      "low": 10000,
+      "high": 25000,
+      "category": "Specialty",
+      "basis": "Retailer price",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Conditional overhead dual-handed tracking. Trackman supports narrow dual-handed bays; 18 ft is not a universal tracking minimum. The selling dealer lists 18 ft depth and 9 ft 4 in height for its implementation. No primary source approves this exact DUO / SIGPRO / window combination in this room: require a custom integrated design, both 3-wood swings, sensor layout, ceiling structure and protection approval. Home renewal $700/year after included year one, outside the one-time total. Network hardware, Cat6, calibration and independently supported ceiling mounting belong in SG07.",
+      "visualReference": true,
+      "url": "https://shopindoorgolf.com/products/trackman-io-duo?variant=41944657723481",
+      "productUrl": "https://shopindoorgolf.com/cdn/shop/files/trackman-io-duo.jpg?v=1729611222&width=1600",
+      "configuration": "Two ceiling-mounted iO units on the DUO bracket. Two offset strike zones for alternating left- and right-handed play. Home software year one included.",
+      "dimensions": "Manufacturer: DUO can support dual-handed bays as narrow as 10 ft; actual dual-tee geometry and sensor height require design. Dealer implementation: 9′6″ W × 18′ D × 9′4″ H. That dealer’s 8′6″ tee-to-screen figure is not permission to stand that close to the selected SIGPRO screen.",
+      "retailer": "The Indoor Golf Shop",
+      "priceEvidence": "The Indoor Golf Shop lists Trackman iO DUO Home Edition at USD 18,995.00 for one selected unit or set.",
+      "availability": "Retailer offer marked backorder. Confirm Dallas delivery, lead time and installer sign-off.",
+      "sku": "trackman-io-duo-home",
+      "fitStatus": "Hold for measured room / installer design",
+      "priceCheckedOn": "2026-12-05",
+      "product": "products/SG02.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "SG04",
+      "room": "bonus",
+      "name": "SIG Fairway Series 5′ × 5′ full-turf hitting mat",
+      "qty": 2,
+      "unit": 466.99,
+      "low": 1500,
+      "high": 4000,
+      "category": "Specialty",
+      "basis": "Retailer price",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Two 5 × 5 ft mats, not two golfers swinging together. Installer must confirm matched level surfaces, seams, tee spacing, stance and club paths for each handedness. FG03 covers only the five-foot enclosure floor; SG07 must specify the additional protected floor/landing turf to the tees.",
+      "visualReference": true,
+      "url": "https://shopindoorgolf.com/products/fairway-series-golf-mat?variant=31462149324889",
+      "productUrl": "https://shopindoorgolf.com/cdn/shop/files/FairwaySeriesSolo.jpg?v=1728334301&width=1600",
+      "configuration": "Two identical green full-face tee-line mats without fixed hitting strips. Price is per mat.",
+      "dimensions": "5′W × 5′D per mat. Proposed two-mat area about 10′W × 5′D if adjacent.",
+      "retailer": "The Indoor Golf Shop",
+      "priceEvidence": "The Indoor Golf Shop lists SIG Fairway Series 5′ × 5′ full-turf hitting mat at USD 466.99 for one selected unit or set.",
+      "availability": "Retailer offer marked backorder. Confirm Dallas delivery, lead time and installer sign-off.",
+      "sku": "FW-Series",
+      "fitStatus": "Hold for measured room / installer design",
+      "priceCheckedOn": "2026-12-05",
+      "product": "products/SG04.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "SG05",
+      "room": "bonus",
+      "name": "BenQ LU935ST short-throw laser projector",
+      "qty": 1,
+      "unit": 3999.0,
+      "low": 2000,
+      "high": 7500,
+      "category": "Specialty",
+      "basis": "Retailer price",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Survey lens-to-screen throw, image size, aspect, shadows and clearance of both club paths, ceiling vents and nets. Picture uses the selected black retail reference with rear housing toward entry and lens toward screen; 4:3 screen is not fully filled by native widescreen projection. Built-in speakers are included.",
+      "visualReference": true,
+      "url": "https://indoorgolfsource.com/products/benq-lu935st-5500-lumens-short-throw-laser-golf-simulator-projector?variant=49009161928981",
+      "productUrl": "https://indoorgolfsource.com/cdn/shop/files/BenQ-LU935ST-front_2048x_b721bfc1-fa5c-4002-99b3-ee183e3ff0df.webp?v=1750097060&width=1920",
+      "configuration": "5,500 ANSI lumens, 1920 × 1200 WUXGA, native 16:10, 0.81–0.89:1 throw. 16:9 film presentation uses part of the 8′ square screen.",
+      "dimensions": "16.4″W × 13.8″D × 6.5″H, 15.5 lb.",
+      "retailer": "Indoor Golf Source",
+      "priceEvidence": "Indoor Golf Source lists BenQ LU935ST short-throw laser projector at USD 3,999.00 for one selected unit or set.",
+      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
+      "sku": "LU935ST-001",
+      "fitStatus": "Hold for measured room / installer design",
+      "priceCheckedOn": "2026-12-05",
+      "product": "products/SG05.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "SG06",
+      "room": "bonus",
+      "name": "Trackman-optimized Dell T2 Max simulator PC",
+      "qty": 1,
+      "unit": 2995.0,
+      "low": 2000,
+      "high": 5500,
+      "category": "Specialty",
+      "basis": "Retailer price",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Trackman recommends this computer for simulator installations. First-year Home license is already included with SG02. Installer to verify DUO switch, network cables, projector and control-display connections. No desk is necessary for this concept. Locate the tower separately in a dry, impact-protected, ventilated service position; do not put it in the closed bar cabinet. That position, outlet and protected signal/power runs must be resolved in SG07 before installation.",
+      "visualReference": true,
+      "url": "https://www.trackman.com/shop/golf/pc-standard",
+      "productUrl": "https://cdn.shopify.com/s/files/1/0989/3527/5862/files/pc_standard_set_thumbn.webp?v=1787742884",
+      "configuration": "Standard model, Intel Core Ultra 7, GeForce RTX 5070 Ti, 32GB RAM, 1TB storage. Keyboard and mouse included. Trackman software is preinstalled.",
+      "dimensions": "Locate tower and controls outside swing and ball-return area with service access and ventilation.",
+      "retailer": "Trackman",
+      "priceEvidence": "Trackman lists Trackman-optimized Dell T2 Max simulator PC at USD 2,995.00 for one selected unit or set.",
+      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
+      "sku": "",
+      "fitStatus": "Hold for measured room / installer design",
+      "priceCheckedOn": "2026-12-05",
+      "product": "products/SG06.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "SG07",
+      "room": "bonus",
+      "name": "Golf installation, independent window protection, floor and wiring reserve",
+      "qty": 1,
+      "unit": 6000,
+      "low": 4250,
+      "high": 12000,
+      "category": "Specialty",
+      "basis": "Installation / protection estimate",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Unquoted $6,000 planning reserve, not a bid or a spending cap. Obtain a separate itemized design/price for independent full-window impact protection, structural anchoring, clear deflection space, side/top containment, connecting landing turf, fan removal/ceiling/electrical work, sensor supports, PC location, cable runs, network hardware and commissioning. No off-the-shelf close-range glass protection assembly has been verified for this room. Final cost can exceed this reserve; major structural renovation is unpriced. The optional $40,000 decorative window-treatment allowance does not cover golf protection.",
+      "visualReference": true,
+      "retailer": "Quote required",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "SG08",
+      "room": "bonus",
+      "name": "Edifier R1280DBs powered stereo speakers in Brown",
+      "qty": 1,
+      "unit": 199.99,
+      "low": 500,
+      "high": 3500,
+      "category": "Specialty",
+      "basis": "Retailer price",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": false,
+      "note": "Optional external audio. Use a protected position and a wired audio connection where feasible. The LU935ST includes its own speakers.",
+      "visualReference": true,
+      "url": "https://us.edifier.com/products/r1280dbs?variant=49918317429040",
+      "productUrl": "https://us.edifier.com/cdn/shop/files/R1280DBs-Brown-1.jpg?v=1761712444&width=1920",
+      "configuration": "One brown woodgrain powered stereo pair with remote, 42W RMS total, Bluetooth, optical, coaxial and dual RCA inputs.",
+      "dimensions": "Each speaker 146W × 234H × 196D mm.",
+      "retailer": "Edifier US",
+      "priceEvidence": "Edifier US lists Edifier R1280DBs powered stereo speakers in Brown at USD 199.99 for one selected unit or set.",
+      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
+      "sku": "CACD-R1280DBS-BROWN",
+      "fitStatus": "Hold for measured room / installer design",
+      "priceCheckedOn": "2026-12-05",
+      "product": "products/SG08.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "SG05M",
+      "qty": 1,
+      "unit": 79.0,
+      "basis": "Retailer price",
+      "rendered": false,
+      "room": "bonus",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "name": "BenQ CM00G3 universal projector ceiling mount",
+      "url": "https://indoorgolfkit.com/products/benq-cm00g3-universal-projector-ceiling-mount",
+      "productUrl": "https://indoorgolfkit.com/cdn/shop/files/benq-cm00g3-universal-projector-ceiling-mount-front-view.jpg?v=1793450457",
+      "configuration": "BenQ 5J.JAM10.001. Manufacturer lists CM00G3 specifically for the selected LU935ST.",
+      "dimensions": "Adjustable overhead mount, rated 55.1 lb. Final drop depends on bay design.",
+      "retailer": "Indoor Golf Kit",
+      "priceEvidence": "Indoor Golf Kit lists BenQ CM00G3 universal projector ceiling mount at USD 79.00 for one selected unit or set.",
+      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
+      "sku": "5J.JAM10.001",
+      "fitStatus": "Hold for measured room / installer design",
+      "note": "Installer must verify ceiling structure, final throw and protected swing clearance before hardware release.",
+      "priceCheckedOn": "2026-12-05",
+      "product": "products/SG05M.jpg",
+      "requiredForGolf": true,
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "SG06T",
+      "qty": 1,
+      "unit": 500.0,
+      "basis": "Retailer price",
+      "rendered": true,
+      "room": "bonus",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "name": "Trackman 22″ Full HD simulator touchscreen",
+      "url": "https://www.trackman.com/shop/golf/touchscreen-budget",
+      "productUrl": "https://cdn.shopify.com/s/files/1/0989/3527/5862/files/touchscreen_budget_thumbn.webp?v=1787660623",
+      "configuration": "Planar Helium PCT2235 22-inch Full HD touchscreen; 100 mm VESA wall mount, USB extension and cable sleeve included in Trackman kit. 1920 × 1080, HDMI/DisplayPort video and USB touch.",
+      "dimensions": "19.3″W × 11.8″H × 1.9″D, 22″ diagonal.",
+      "retailer": "Trackman",
+      "priceEvidence": "Trackman lists Trackman 22″ Full HD simulator touchscreen at USD 500.00 for one selected unit or set.",
+      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
+      "sku": "",
+      "fitStatus": "Hold for measured room / installer design",
+      "note": "Wall control display shown above the dry end of the bar cabinet. Mount is included; no extra monitor bracket or desk counted. Installer to protect display and route power/video/USB to the separately ventilated PC; no drinks beside electronics during play.",
+      "priceCheckedOn": "2026-12-05",
+      "product": "products/SG06T.jpg",
+      "visualReference": true,
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "FG01",
+      "name": "SIGPRO Commercial fixed enclosure, 10′5″ wide",
+      "room": "bonus",
+      "qty": 1,
+      "unit": 2361.99,
+      "retailer": "The Indoor Golf Shop / SIGPRO",
+      "basis": "Retailer price",
+      "configuration": "Premium white impact screen, black five-foot roof and side surround, fittings and internal/external pipe padding. No front floor pipe.",
+      "dimensions": "10′5″ W × 8′ H × 5′ D. Manufacturer’s model-specific recommended room minimum is 11′6″ W × 17′ D × 9′ H.",
+      "url": "https://shopindoorgolf.com/products/sigpro-commercial-enclosure?variant=40978595381337",
+      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/SIGPRO-Commercial-enclosure.jpg?v=1763148643&width=1400",
+      "sku": "COMMERCIAL-ENCLOSURE-8X10.5X5",
+      "priceEvidence": "Selected US merchant variant 40978595381337, 8' x 10'5\" / 5, price USD 2,361.99. Verified in public merchant variant data (sigpro-commercial-enclosure.js).",
+      "selectedPdpDisplayedPrice": 2361.99,
+      "metadataNote": "",
+      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+      "fitStatus": "Hold for measured room, window-protection scope and installer design",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "requiredForGolf": true,
+      "priceCheckedOn": "2026-12-05",
+      "note": "Require matching pipe kit FG02. Fixed screen provisionally across the window end, subject to the independently approved glass protection design, room survey, door clearances and both 3-wood trajectories.",
+      "rendered": true,
+      "visualReference": true,
+      "product": "products/FG01.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "FG02",
+      "name": "SIGPRO 2-inch commercial enclosure pipe frame",
+      "room": "bonus",
+      "qty": 1,
+      "unit": 1150.0,
+      "retailer": "The Indoor Golf Shop / SIGPRO",
+      "basis": "Retailer price",
+      "configuration": "Precut 2-inch frame pipe kit for the selected commercial enclosure. Fittings supplied with FG01.",
+      "dimensions": "For 10′5″ W × 8′ H × 5′ D enclosure.",
+      "url": "https://shopindoorgolf.com/products/sigpro-commercial-enclosure-2-pipe-frame-kit?variant=42430087135321",
+      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/diy-frame_a05765fc-6e30-41aa-99c1-aa4fd5d47deb.jpg?v=1763149711&width=1400",
+      "sku": "COMMERCIAL-ENCLOSURE-8X10.5X5-PIPE-FRAME",
+      "priceEvidence": "Selected US merchant variant 42430087135321, 8' x 10'5\" / 5, price USD 1,150.00. Verified in public merchant variant data (sigpro-commercial-enclosure-2-pipe-frame-kit.js).",
+      "selectedPdpDisplayedPrice": 1150.0,
+      "metadataNote": "",
+      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+      "fitStatus": "Hold for measured room, window-protection scope and installer design",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "requiredForGolf": true,
+      "priceCheckedOn": "2026-12-05",
+      "note": "Required to complete the fixed enclosure as priced. Freight is assessed at checkout. Mount the Trackman DUO independently on a suitable ceiling structure.",
+      "rendered": false,
+      "visualReference": true,
+      "product": "products/FG02.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "FG03",
+      "name": "SIGPRO matching commercial landing pad",
+      "room": "bonus",
+      "qty": 1,
+      "unit": 289.99,
+      "retailer": "The Indoor Golf Shop / SIGPRO",
+      "basis": "Retailer price",
+      "configuration": "Size matched to the chosen five-foot-deep enclosure. Separate from the hitting/stance mats.",
+      "dimensions": "10′1″ W × 5′ D.",
+      "url": "https://shopindoorgolf.com/products/landing-pad-turf-for-commercial-golf-simulator-enclosure?variant=41853834985561",
+      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/landing-pad_675fe455-84b7-455e-8376-a227d63c75c8.jpg?v=1712256222&width=1400",
+      "sku": "commercial-landing-pad-10.1x5",
+      "priceEvidence": "Selected US merchant variant 41853834985561, 10'1\" / 5', price USD 289.99. Verified in public merchant variant data (landing-pad-turf-for-commercial-golf-simulator-enclosure.js).",
+      "selectedPdpDisplayedPrice": 289.99,
+      "metadataNote": "",
+      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+      "fitStatus": "Hold for measured room, window-protection scope and installer design",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "requiredForGolf": true,
+      "priceCheckedOn": "2026-12-05",
+      "note": "Covers the enclosure floor. The SG07 quote must extend impact-safe floor/landing turf between this pad and the two SG04 tee mats once the tee locations are established.",
+      "rendered": true,
+      "visualReference": true,
+      "product": "products/FG03.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "FG04",
+      "name": "SIGPRO supplementary side barrier netting, pair",
+      "room": "bonus",
+      "qty": 1,
+      "unit": 399.99,
+      "retailer": "The Indoor Golf Shop / SIGPRO",
+      "basis": "Retailer price",
+      "configuration": "Two nets with hook-and-loop attachments, two sandbags and two carabiners. The main enclosure already includes five-foot-deep side and roof panels.",
+      "dimensions": "Each net 10′ long × 8′ high.",
+      "url": "https://shopindoorgolf.com/products/sigpro-side-barrier-netting?variant=40361668149337",
+      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/products/Side-Barrier-Netting.jpg?v=1701293650&width=1400",
+      "sku": "SIG-SIDE-BARRIER-NET",
+      "priceEvidence": "Selected US merchant variant 40361668149337, Default Title, price USD 399.99. Verified in public merchant variant data (sigpro-side-barrier-netting.js).",
+      "selectedPdpDisplayedPrice": 399.99,
+      "metadataNote": "",
+      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+      "fitStatus": "Hold for measured room, window-protection scope and installer design",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "requiredForGolf": true,
+      "priceCheckedOn": "2026-12-05",
+      "note": "Supplementary catch coverage for the area toward the tees. Deployed shape must protect both off-center lines and keep the gray door and open approach usable. Conditional on installer choosing approved anchoring/coverage and verifying ballast.",
+      "rendered": true,
+      "visualReference": true,
+      "product": "products/FG04.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "FG05",
+      "name": "SIGPRO overhead baffle, commercial 10′5″ model",
+      "room": "bonus",
+      "qty": 1,
+      "unit": 129.99,
+      "retailer": "The Indoor Golf Shop / SIGPRO",
+      "basis": "Retailer price",
+      "configuration": "One vinyl ceiling baffle matched to enclosure width. Verify final number and installation positions with the installer.",
+      "dimensions": "9′6″ wide model for the 10′5″ commercial enclosure.",
+      "url": "https://shopindoorgolf.com/products/golf-simulator-baffle-accessory?variant=42185664036953",
+      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/baffle.jpg?v=1763148566&width=1400",
+      "sku": "BAFFLE-9.6",
+      "priceEvidence": "Selected US merchant variant 42185664036953, Commercial Enclosures / 9'6\" (Commercial 10'5\"), price USD 129.99. Verified in public merchant variant data (golf-simulator-baffle-accessory.js).",
+      "selectedPdpDisplayedPrice": 129.99,
+      "metadataNote": "The baffle selected PDP visible price and variant confirm $129.99. Generic social-preview metadata shows $129.98.",
+      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+      "fitStatus": "Hold for measured room, window-protection scope and installer design",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "requiredForGolf": true,
+      "priceCheckedOn": "2026-12-05",
+      "note": "One provisional baffle; the manufacturer suggests multiple depending on the application. A five-foot enclosure roof or a single baffle cannot demonstrate containment from either off-center tee. Additional high-loft/overhead coverage belongs in the installer design.",
+      "rendered": false,
+      "visualReference": true,
+      "product": "products/FG05.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "name": "Article Alta swivel counter stool, walnut and Camellia Gray",
+      "id": "B07",
+      "qty": 2,
+      "unit": 329,
+      "sku": "SKU24859",
+      "retailer": "Article",
+      "configuration": "Solid walnut legs, upholstered padded seat and back, 360-degree swivel, counter height.",
+      "dimensions": "20½″W × 19½″D × 36″H each; seat 26″H and 16″D, weight 22½ lb.",
+      "url": "https://www.article.com/product/24859/alta-swivel-counter-stool-walnut-and-camellia-gray",
+      "productUrl": "https://cdn-images.article.com/products/SKU24859/2890x1500/image157113.jpg?fit=max&w=1000",
+      "priceEvidence": "US PDP shows $329 in USD for Camellia Gray and SKU24859. Two stools total $658.",
+      "availability": "Add to Cart displayed; local stock and delivery depend on Dallas address.",
+      "basis": "Retailer price",
+      "room": "bonus",
+      "category": "Furnishings",
+      "optional": "golfcounter",
+      "rendered": true,
+      "visualReference": true,
+      "priceCheckedOn": "2026-12-05",
+      "fitStatus": "Alternative only; occupied seating, entry access and both 3-wood swings remain unverified",
+      "note": "Same two Alta swivel seats retained in revised seating B with a small B08 drinks table between them. The rectangular B06 counter is retired. Use B to include both seats and drink surface and omit B04 cabinet. Verify seated bodies, rotation, feet, entry and both actual 3-wood paths; furniture does not protect spectators.",
+      "product": "products/B07.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "User removed golf completely; bonus room is a dedicated movie room."
+    },
+    {
+      "id": "R03",
+      "room": "game",
+      "name": "Seno 47″ round oak game or craft table",
+      "qty": 1,
+      "unit": 599,
+      "low": 600,
+      "high": 3000,
+      "category": "Furnishings",
+      "basis": "Retailer price",
+      "rendered": false,
+      "optional": "craft",
+      "note": "Optional upgrade to owned child table; adult-height top. Place only if side seating and mandatory bedroom access both stay clear.",
+      "url": "https://www.article.com/product/27603/seno-47-round-dining-table-oak",
+      "productUrl": "https://cdn-images.article.com/products/SKU379/2890x1500/image175001.jpg?fit=max&w=1100",
+      "configuration": "Oak veneer and solid rubberwood in oak stain. Seats up to four.",
+      "dimensions": "47″ diameter × 29″H",
+      "retailer": "Article",
+      "priceEvidence": "Exact Article US product listing shows USD 599.00 for the selected item.",
+      "availability": "Exact US product page lists this configuration. Confirm Dallas inventory, lead time and delivery.",
+      "sku": "SKU379",
+      "priceCheckedOn": "2026-12-05",
+      "product": "products/R03.jpg",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "Dedicated child-height LEGO station replaces the earlier optional adult-height craft table and chairs."
+    },
+    {
+      "id": "R04",
+      "room": "game",
+      "name": "Article Nosh dining chair, Walnut / Hemlock Green",
+      "qty": 2,
+      "unit": 149,
+      "low": 150,
+      "high": 650,
+      "category": "Furnishings",
+      "basis": "Retailer price",
+      "rendered": false,
+      "note": "Two supplemental adult game/craft chairs, optional. Existing child activity chairs are retained.",
+      "optional": "craft",
+      "url": "https://www.article.com/product/24359/nosh-dining-chair-walnut-and-hemlock-green",
+      "product": "products/R04.jpg",
+      "configuration": "Walnut / Hemlock Green · SKU22219 · sold in pairs; price per chair.",
+      "retailer": "Article",
+      "priceEvidence": "Selected Walnut / Hemlock Green page: $149 per chair.",
+      "priceCheckedOn": "2026-12-05",
+      "availability": "Listed for sale; delivery date and Dallas inventory require retailer confirmation.",
+      "sku": "SKU22219",
+      "dimensions": "20″ W × 21″ D × 31″ H each; 19″ seat height.",
+      "retiredIn": "selected-products-8",
+      "retirementReason": "Dedicated child-height LEGO station replaces the earlier optional adult-height craft table and chairs."
     }
   ],
   "catalogAddedIds": [
-    "MV01",
-    "MV02",
-    "MVTV01",
-    "MVTV02",
-    "MVPR01",
-    "MVAV01",
-    "UG01",
-    "UG02",
-    "UG03",
-    "UG04",
-    "UG05",
-    "UG06",
-    "UG07",
-    "UG08",
-    "UG09",
-    "UG10",
-    "UG11",
-    "UG12",
-    "UG13",
-    "UG14",
-    "UG15"
+    "LG01",
+    "LG02",
+    "LG03",
+    "LG04",
+    "LG05",
+    "LG06",
+    "E09"
   ],
   "catalogIntroductions": [
     {
@@ -5771,143 +5817,20 @@
         "UG14",
         "UG15"
       ]
+    },
+    {
+      "version": 8,
+      "ids": [
+        "LG01",
+        "LG02",
+        "LG03",
+        "LG04",
+        "LG05",
+        "LG06",
+        "E09"
+      ]
     }
   ],
-  "golfSeating": {
-    "title": "Compare seating for watching golf and movies",
-    "common": "Both studies use the actual 16:07 reverse view, looking toward the rear return; the golf screen is behind the camera. They remove the B04 cabinet and keep the B05 solid-door fridge and SG06T display. Neither proves a safe occupied position during live golf. Both seated people, swivel/pull-out, end access, the open route, door/fridge operation and both actual 3-wood swings need a measured integrated design. Until approved, keep spectators outside the room during swings.",
-    "defaultUnchanged": "Viewing these studies does not change purchases. The original cabinet/fridge budget remains the default until you apply A or B. Buttons change seating/drinks furniture only; equipment and other rooms stay as checked, except the disclosed D02 ten-chair dependency in A.",
-    "options": [
-      {
-        "id": "chairs",
-        "title": "A · Two compact upholstered chairs",
-        "image": "bonus-seating-chairs.jpg",
-        "products": [
-          "D02",
-          "B05",
-          "SG06T"
-        ],
-        "description": "Two Article Nosh chairs face the screen, with the drinks fridge at left. These are two of the ten already budgeted for dining: eight downstairs, two upstairs between large dinners. Upright dining comfort; not lounge chairs.",
-        "priceNote": "$149 per chair / $298 for the pair, already counted in D02. No extra chair purchase. Retain the $1,399 fridge; omit the $899 B04 cabinet. If D02 was excluded, applying A includes its complete ten-chair line.",
-        "width": "54¾ inches of chair/fridge body widths before gaps, elbows and clear entry. Each chair body is 20 × 21 inches.",
-        "occupied": "For the depth worksheet, test a 36-inch occupied envelope (21-inch chair plus an illustrative 15 inches for legs). This is an assumption to replace with an actual seated tape-out; it is not a clearance standard.",
-        "tradeoff": "Best first layout to measure: shallower furniture and easier to move. Upright seating offers less movie comfort than a sofa. Seated feet and bodies remain part of the clearance test.",
-        "tags": [
-          [
-            "B05",
-            14,
-            67,
-            "B05 · $1,399"
-          ],
-          [
-            "D02",
-            38,
-            70,
-            "D02 · $149 each · already counted"
-          ],
-          [
-            "SG06T",
-            14,
-            36,
-            "SG06T · $500 · already budgeted"
-          ]
-        ],
-        "set": {
-          "B04": false,
-          "B05": true,
-          "B07": false,
-          "D02": true,
-          "B01": false,
-          "B02": false,
-          "B03": false,
-          "B03P": false,
-          "B08": false
-        }
-      },
-      {
-        "id": "counter",
-        "title": "B · Two swivel seats + a small drinks table",
-        "image": "bonus-seating-swivel-drinks.jpg",
-        "products": [
-          "B07",
-          "B08",
-          "B05",
-          "SG06T"
-        ],
-        "description": "The same two Article Alta swivel seats face the screen, with one small round drinks table between them. The 48-inch rectangular counter is gone. The drinks surface is beside the seats rather than in front of their knees.",
-        "priceNote": "Two Alta swivel seats at $329 each + a $179.99 Engles drinks table = $837.99. Retain the $1,399 fridge and omit the $899 cabinet: $61.01 less furniture than the original bar proposal, and $209.01 less than the previous counter version.",
-        "width": "69¾ inches of body widths in a straight row: 2 × 20½-inch stools + 14-inch table + 14¾-inch fridge, before gaps and swivel/entry clearance. Removing the counter reduces front-to-back bulk, but this side-by-side arrangement needs more wall width.",
-        "occupied": "The worksheet tests a 36-inch occupied envelope: 19½-inch stool depth plus an illustrative 16½ inches for knees/feet. It is only a tape-out assumption, not a clearance standard. Test occupied rotation and table reach too.",
-        "tradeoff": "A small shared place for drinks, with both seats facing the screen. The 14-inch marble top adjusts to 29¾ inches, about 3¾ inches above the 26-inch seats. Keep a clear route, fridge operation and room for bodies to turn; the wider group and both 3-wood swings still need measurement.",
-        "tags": [
-          [
-            "B05",
-            12,
-            67,
-            "B05 · $1,399"
-          ],
-          [
-            "B07",
-            46,
-            72,
-            "B07 · $329 each × 2"
-          ],
-          [
-            "B08",
-            36,
-            57,
-            "B08 · $179.99"
-          ],
-          [
-            "SG06T",
-            12,
-            36,
-            "SG06T · $500 · already budgeted"
-          ]
-        ],
-        "set": {
-          "B04": false,
-          "B05": true,
-          "B07": true,
-          "B01": false,
-          "B02": false,
-          "B03": false,
-          "B03P": false,
-          "B08": true
-        }
-      }
-    ],
-    "worksheet": {
-      "roomDepthFt": 17,
-      "screenSetbackIn": 16,
-      "screenToGolferFt": 11,
-      "chairEnvelopeIn": 36,
-      "swivelEnvelopeIn": 36
-    },
-    "worksheetNote": "Depth-only arithmetic using the unverified 17-ft MLS length. Setback is from the window-end wall to the screen, including any additional guard assembly; 16 inches is only an illustrative starting input. Confirm the required gap from the nearest backing/guard and its own depth. The golfer line is a reference plane, not a ball position or swing envelope. Positive numbers do not establish safe occupied seating. Full room width, both swings, rebound containment and protected access are outside this worksheet.",
-    "sources": [
-      {
-        "url": "https://www.article.com/product/24359/nosh-dining-chair-walnut-and-hemlock-green",
-        "label": "Nosh chair dimensions, $149 each, pairs"
-      },
-      {
-        "url": "https://www.kateandlaurel.com/products/engles-adjustable-marble-table-and-plant-stand?variant=43692196495427",
-        "label": "Engles 14-inch adjustable drinks table, $179.99, exact white/gold variant"
-      },
-      {
-        "url": "https://www.article.com/product/24859/alta-swivel-counter-stool-walnut-and-camellia-gray",
-        "label": "Alta swivel stool dimensions and $329 price"
-      },
-      {
-        "url": "https://support.shopindoorgolf.com/en-US/how-to-clean-and-prevent-dirty-golf-simulator-screens-1125438",
-        "label": "SIGPRO golfer-distance guidance"
-      },
-      {
-        "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-wrinkles-in-your-impact-screen-1125434",
-        "label": "SIGPRO rear-screen spacing"
-      }
-    ]
-  },
   "cinema": {
     "title": "A dedicated room for movies, TV and watching together",
     "common": [
@@ -6037,7 +5960,7 @@
       "viewing": "Mark seated eye position, not the opposite wall. Illustrative 8–10 ft eyes to screen: ~39–48 degrees horizontal at 98 inches; ~47–57 degrees at 120 inches. Tape both widths. Verify preference from ends of sectional, especially active movement/sports. TV for routine bright use; projection for immersive movie use in controlled light.",
       "seating": "Nominal width 144 in. Across from 64-in chaise, 144 − 64 − 28.35 ≈ 51.65 in ahead of chaise before all real-world offsets. With 30-in planning allowance, approximately 50 in. This is an opposing-pieces arithmetic illustration, not an available aisle. Align 28-in-deep ottoman with regular 46-in sectional body where practical; check the occupied route and viewing axis. Do not put the ottoman in the required entry or refrigerator opening path.",
       "console": "Wall-mounted TV and JBL need no floor-standing console for technical use. If selected for looks/storage, separately buy a shallow ~90–96-inch console and re-check side door and passage. It is not shared with living room. Projector bundle already has a dedicated 86.61-inch cabinet. B04 snack cabinet/B05 fridge stay at rear as separate existing choices; no second charge.",
-      "prePurchase": "TV carton, cabinet and sectional each require separate entry/stair/landing path verification before delivery. Mounting labor, in-wall cable/outlet work, delivery/carry, Dallas tax, and mounting-site prep excluded from AV merchandise. No golf hardware in either cinema recipe."
+      "prePurchase": "TV carton, cabinet and sectional each require separate entry/stair/landing path verification before delivery. Mounting labor, in-wall cable/outlet work, delivery/carry, Dallas tax, and mounting-site prep excluded from AV merchandise. "
     },
     "avSources": {
       "walkthrough": [
@@ -6068,6 +5991,127 @@
       "UG15"
     ],
     "fitNote": "Nominal room 12×17 ft remains provisional. Tape the 125-inch sofa,64-inch chaise and 43×27-inch ottoman, plus the clear display wall beyond gray side-door trim. A120-inch screen is about 104.6 in wide. Allow approximately 30 in for the deployed UST cabinet plus actual wall/service clearance. Across 144 in,64 in chaise and 30 in cabinet leave 50 in before gaps and circulation; this arithmetic does not establish an aisle. Place the ottoman at the 46 in-deep normal sofa seats. Check seated viewing preference and upstairs delivery paths.",
-    "installationNote": "Whole-house T01 AV installation and DEL receiving/delivery estimates remain selected as before; they are not vendor quotes. New display freight, stair carry, outlet work and projection setup need itemized quotes. The rendered screen brightness is illustrative. No golf tracking subscription or gaming PC is needed for dedicated cinema."
+    "installationNote": "Whole-house T01 AV installation and DEL receiving/delivery estimates remain selected; they are not vendor quotes. Display freight, stair carry, outlet work and projection setup need itemized quotes. Screen brightness in the render is illustrative. TV streaming is built in; projector bundle advertises a Fire Stick. No dedicated computer is required."
+  },
+  "windowPlan": {
+    "summary": "The $40,000 whole-house line is an excluded placeholder I added during early budgeting. It is not a measured estimate, selected package or vendor quote. It covers potential blinds, shades, curtains, hardware and installation across the house.",
+    "purposes": [
+      {
+        "title": "Privacy",
+        "detail": "Bedroom and bathroom windows where people could see in."
+      },
+      {
+        "title": "Sleep",
+        "detail": "Room-darkening or blackout options where morning/street light interferes with sleep."
+      },
+      {
+        "title": "Movie and TV glare",
+        "detail": "Control daylight on screens. Projection benefits most from a darker room; assess the actual window and viewing hours."
+      },
+      {
+        "title": "Appearance",
+        "detail": "Optional curtains or shades can add softness and finish the rooms."
+      }
+    ],
+    "priorities": "First inspect what comes with the house. Quote privacy needs in bedrooms/bathrooms and light control at the movie-room window separately; assess decorative treatments elsewhere later. No new amount has been added.",
+    "sources": [
+      {
+        "label": "Light control and privacy — Hunter Douglas",
+        "url": "https://www.hunterdouglas.com/privacy-light-control"
+      },
+      {
+        "label": "Shade types and glare control — Hunter Douglas",
+        "url": "https://www.hunterdouglas.com/stories/buyers-guides/window-shades"
+      }
+    ]
+  },
+  "requestedLocalAdditions": {
+    "version": 8,
+    "ids": [
+      "LG01",
+      "LG02",
+      "LG03",
+      "LG04",
+      "LG05",
+      "E09"
+    ]
+  },
+  "childStorage": {
+    "game": {
+      "title": "Build, park, put away",
+      "defaultIds": [
+        "LG01",
+        "LG02",
+        "LG03",
+        "LG04",
+        "LG05"
+      ],
+      "price": 798.88,
+      "availability": "Table, plates and chair pair are listed in stock. N26 rolling bin and N24 taller legs are backordered; confirm a complete delivery schedule before committing.",
+      "zones": [
+        {
+          "title": "Build station",
+          "detail": "48×32-inch clear building area. Four removable green plates; one rolling bin below, other half open for knees."
+        },
+        {
+          "title": "Four LEGO groups",
+          "detail": "Bricks · flat pieces · people/special pieces · wheels/vehicle parts. Broad picture labels, no color-by-color sorting requirement."
+        },
+        {
+          "title": "Toy homes",
+          "detail": "The12 existing TROFAST bins handle cars, track, action figures, accessories, games/controllers and other toys. Open bins sit low enough for independent cleanup."
+        },
+        {
+          "title": "Project parking",
+          "detail": "TROFAST tops can hold a small, stable12×32 plate. Carry with both hands supporting it; leave complex/heavy or multi-plate builds on the table."
+        }
+      ],
+      "routine": "Before switching activities: park the current build, roll loose LEGO into its four compartments, return other toys to matching picture bins, and clear the walking lane. Use the included printable labels as a starting point.",
+      "fit": "Tape roughly51×35in, then pull the two chairs and rolling bin into use positions. Preserve the entire stair-to-bedroom route and stepped hall. Test24-inch top with14-inch seats against Elliott’s feet and forearms; reuse existing chairs only if they fit.",
+      "alternatives": [
+        {
+          "name": "KidKraft Building Bricks Play N Store Mega Table",
+          "unit": 129.99,
+          "url": "https://www.kidkraft.com/products/building-bricks-play-n-store-mega-table",
+          "dimensions": "35.31 × 26.97 × 16.73 in in closed position; maker describes approximately 4 feet across when opened, with two separate building areas and access to center bins.",
+          "note": "A practical lower-cost, ready-to-order configuration. The center expands to expose storage; the open four-foot width is not a continuous four-foot build surface. Fixed low working height yields less growing room. Predominantly MDF; damp-cloth care. Kneel or use size-compatible seats already owned after fit check."
+        },
+        {
+          "name": "Jonti-Craft Deluxe Building Table, Traditional Brick version",
+          "unit": 729.99,
+          "url": "https://www.jonti-craft.com/deluxe-building-table/",
+          "dimensions": "35 W × 24 D × 19.5 H in.",
+          "note": "Neat, visible sorting and supplied cover; 20 × 20 dedicated studded area and fixed lower table height make this less well matched to large ongoing builds. Keep work surface and tubs clean according to maker furniture care instructions."
+        }
+      ]
+    },
+    "elliott": {
+      "title": "A reachable home for every stuffie",
+      "defaultIds": [
+        "E08",
+        "E08B",
+        "E09"
+      ],
+      "zones": [
+        {
+          "title": "Small friends",
+          "detail": "Eight lightweight white pull-out bins with animal picture labels. Four bins per low horizontal cubby unit."
+        },
+        {
+          "title": "Bedtime favorites",
+          "detail": "Four open cubbies across the two units for favorite plush and books. Elliott can choose and return them without a high shelf."
+        },
+        {
+          "title": "Oversized hugs",
+          "detail": "Two soft, open green floor bins. Fold the cuffs lower if that makes reaching and cleanup easier."
+        },
+        {
+          "title": "Rotation storage",
+          "detail": "Four door cubbies hold overflow plush or blankets. Change the favorites on display instead of putting every animal on the bed."
+        }
+      ],
+      "routine": "Choose a small bedtime team; everyone else returns to a cubby or green floor basket. Keep LEGO and other toys in the game room. Labels work with pictures before reading is fluent.",
+      "fit": "Two57⅝-inch units need115¼in continuous wall before gaps. Split the low runs if needed; do not stack. Anchor per maker instructions. Measure exact floor-bin size and keep all doorway/bath/bench access clear."
+    }
   }
 }

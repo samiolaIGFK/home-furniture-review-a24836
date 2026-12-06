@@ -44,3 +44,5 @@ upstairs-pool-render-prompts.json
 Elliott correction: Change only outside window view to flat Dallas rooftops/trees/sky; remove mountains.
 
 CURRENT CINEMA / UPSTAIRS QUEEN GUEST: See movie-guest-render-prompts.txt and selected-product-visuals.json. Original golf remains an alternative.
+
+CURRENT CATALOG8: dedicated movie room; golf imagery is historical. LEGO/game and low stuffie storage use child-storage-render-prompts.txt, including the four-door KALLAX correction.

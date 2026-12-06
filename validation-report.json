@@ -1,36 +1,38 @@
 {
-  "status": "passed locally and on published site anonymously",
-  "catalog": "selected-products-7",
-  "purchaseLines": 131,
-  "retailerPhotosDecoded": 125,
+  "status": "passed locally; public verification pending",
+  "catalog": "selected-products-8",
+  "purchaseLines": 121,
+  "retailerPhotosDecoded": 117,
   "physicalRoomsDecoded": 15,
   "checks": [
-    "Exclusive TV/projection/golf recipes",
-    "Preview leaves selection unchanged",
-    "Room and whole-house totals reconcile",
-    "Shared cabinet/fridge/audio counted once",
-    "Individual exclusions and guest room toggle",
-    "Older catalog migration does not auto-buy new products",
-    "Anonymous family choices link",
-    "Original game room both views retained",
-    "No mobile horizontal overflow"
+    "No active golf equipment, purchase controls or visible scope",
+    "Movie default and exclusive display recipes",
+    "Exact Decimal cost reconciliation",
+    "One table/four-plate pack/bin/leg kit/two-chair pack",
+    "New local additions and old local plan migration",
+    "Existing projection and other-room exclusions preserved",
+    "Old shared links do not auto-buy new purchases",
+    "New family choices link",
+    "15 room photos and117 retailer photos",
+    "26 editable printable picture labels",
+    "Mobile widths passed"
   ],
   "scenarioCosts": {
-    "golf_with_upstairs_guest": {
-      "pre": 117678.2,
-      "tax": 8718.4515,
-      "cont": 11767.82,
-      "total": 138164.4715,
-      "furn": 51928.84,
-      "priced": 86678.2
+    "default": {
+      "pre": 86543.81,
+      "tax": 6149.864325,
+      "cont": 8654.381,
+      "total": 101348.055325,
+      "furn": 57428.45,
+      "priced": 63043.81
     },
-    "outside_bonus_room": {
-      "pre": 75846.27,
-      "tax": 5267.317275,
-      "cont": 7584.627,
-      "total": 88698.214275,
-      "furn": 49630.84,
-      "priced": 52346.27
+    "outside_movie_room": {
+      "pre": 76705.09,
+      "tax": 5338.169925,
+      "cont": 7670.509,
+      "total": 89713.768925,
+      "furn": 50489.66,
+      "priced": 53205.09
     },
     "upstairs_guest": {
       "pre": 3858.49,
@@ -40,13 +42,37 @@
       "furn": 3858.49,
       "priced": 3858.49
     },
+    "lego_station": {
+      "pre": 798.88,
+      "tax": 65.9076,
+      "cont": 79.888,
+      "total": 944.6756,
+      "furn": 798.88,
+      "priced": 798.88
+    },
+    "added_plush_bins": {
+      "pre": 59.94,
+      "tax": 4.94505,
+      "cont": 5.994,
+      "total": 70.87905,
+      "furn": 59.94,
+      "priced": 59.94
+    },
+    "elliott_storage": {
+      "pre": 339.84,
+      "tax": 28.0368,
+      "cont": 33.984,
+      "total": 401.8608,
+      "furn": 339.84,
+      "priced": 339.84
+    },
     "cinema_tv": {
-      "pre": 85684.99,
-      "tax": 6079.011675,
-      "cont": 8568.499,
-      "total": 100332.500675,
-      "furn": 56569.63,
-      "priced": 62184.99
+      "pre": 86543.81,
+      "tax": 6149.864325,
+      "cont": 8654.381,
+      "total": 101348.055325,
+      "furn": 57428.45,
+      "priced": 63043.81
     },
     "room_tv": {
       "pre": 9838.72,
@@ -57,12 +83,12 @@
       "priced": 9838.72
     },
     "cinema_projector": {
-      "pre": 87734.01,
-      "tax": 6248.055825,
-      "cont": 8773.401,
-      "total": 102755.466825,
-      "furn": 56569.63,
-      "priced": 64234.01
+      "pre": 88592.83,
+      "tax": 6318.908475,
+      "cont": 8859.283,
+      "total": 103771.021475,
+      "furn": 57428.45,
+      "priced": 65092.83
     },
     "room_projector": {
       "pre": 11887.74,
@@ -73,9 +99,5 @@
       "priced": 11887.74
     }
   },
-  "dataSHA256": "b29038d2c57b03e9dfab44cd6110ecc2dce1096f5043e896503ccd812fbfa7bc",
-  "public_url": "https://samiolaigfk.github.io/home-furniture-review-a24836/",
-  "verified_content_commit": "0c65a47b544c022dd9d5a3fb111f6db941352199",
-  "verified_on": "2026-12-06T08:07:38.255600-06:00",
-  "publicDataMatchesLocalBytes": true
+  "dataSHA256": "3239c00658be6979f5b85388f4cc68ee7207c007c4c59ba3b1f736fa95ceb587"
 }
