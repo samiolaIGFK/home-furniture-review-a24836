@@ -1,3 +1,13 @@
+CURRENT FIXED-GOLF ADDENDUM
+The active catalog is selected-products-4. Eighteen feet is not a universal
+minimum. The selected fixed SIGPRO model names a 17-ft room; that only matches
+the unverified flex listing, with no depth margin. Use its maker’s 10–12 ft
+golfer-to-screen guidance, not the earlier retractable/dealer 8 ft 6 in figure.
+No dual-handed 3-wood swing, overhead tracking or independent window protection
+is verified. The PC/bar return also needs measured clearance. See the current
+project-data.json golfFit and dimensions-audit.json for operative conclusions.
+Earlier dealer comparisons below are preserved as history, not current design.
+
 CURRENT HD ADDENDUM
 Sixty additional actual 1920 x 1080 playback frames are documented in
 dimensions-hd-addendum.json and the Room dimensions & walkthrough tab.

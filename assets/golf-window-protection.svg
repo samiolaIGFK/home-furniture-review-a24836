@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-labelledby="title desc">
+<title id="title">Golf window protection: conceptual layers, not a construction detail</title>
+<desc id="desc">Side section from window to independent guard, clear deflection space and impact screen. Shots travel toward the screen. All protection and installation details require custom professional design.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#8c592d" stroke-width="1.5"/></marker><pattern id="mesh" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 0L9 9M9 0L0 9" stroke="#50634a" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="730" fill="#f6f3ec"/>
+<g font-family="Arial,sans-serif" fill="#292d27">
+<text x="45" y="52" font-size="16" letter-spacing="2" fill="#62695e">WINDOW END · CONCEPTUAL SIDE SECTION · NOT TO SCALE</text>
+<text x="45" y="98" font-size="32">The window needs independent protection behind the screen.</text>
+<text x="45" y="130" font-size="17" fill="#62695e">The room image conceals these layers. It does not prove the glass is protected.</text>
+<path d="M105 190V470H1090" stroke="#b7b6a9" stroke-width="6" fill="none"/>
+<rect x="94" y="235" width="24" height="160" fill="#b5d3d8" stroke="#6a9298" stroke-width="3"/>
+<path d="M106 235V395" stroke="#eef9fb" stroke-width="3"/>
+<rect x="215" y="203" width="28" height="262" fill="url(#mesh)" stroke="#385440" stroke-width="5"/>
+<path d="M243 202H285M243 465H285" stroke="#385440" stroke-width="6"/>
+<path d="M475 200Q461 335 475 465" stroke="#776e5b" stroke-width="14" fill="none"/>
+<path d="M464 225Q394 335 464 440" stroke="#bcaa8d" stroke-width="2" stroke-dasharray="8 7" fill="none"/>
+<circle cx="1050" cy="365" r="10" fill="#fff" stroke="#8c592d" stroke-width="2"/>
+<path d="M1035 365H570" stroke="#8c592d" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="722" y="342" font-size="19" fill="#8c592d">Shot direction</text>
+<path d="M275 286H431" stroke="#62695e" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="292" y="310" font-size="16">Clear deflection</text><text x="312" y="332" font-size="16">space</text>
+<text x="62" y="510" font-size="20">Existing glass</text>
+<text x="196" y="540" font-size="20">Independent full-opening</text><text x="196" y="565" font-size="20">impact guard / backstop</text>
+<text x="470" y="510" font-size="20">Primary impact screen</text>
+<text x="675" y="408" font-size="17">Protect top, sides, edges and floor too.</text>
+<text x="675" y="435" font-size="17">No golfer or visitor in the shot area.</text>
+<rect x="45" y="590" width="1110" height="106" rx="7" fill="#e6eadd"/>
+<text x="65" y="619" font-size="17">Installer must specify materials, anchors, overlap and deflection distances for both tees and actual ball speeds.</text>
+<text x="65" y="647" font-size="17">SIGPRO advises 12–16 in behind its screen; nearest guard/backing must remain clear of screen deflection.</text>
+<text x="65" y="675" font-size="17">Keep loads off glass/trim, preserve required window access, and obtain an itemized quote. No design is approved.</text>
+</g></svg>

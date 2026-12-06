@@ -2,21 +2,21 @@
   "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/",
   "audience": "Anyone with link, view-only baseline; no sign-in",
   "repository": "https://github.com/samiolaIGFK/home-furniture-review-a24836",
-  "catalog_version": "selected-products-3",
-  "purchase_line_count": 112,
-  "retailer_priced_line_count": 106,
+  "catalog_version": "selected-products-4",
+  "purchase_line_count": 117,
+  "retailer_priced_line_count": 111,
   "room_count": 15,
-  "golf_component_count": 11,
+  "golf_component_count": 14,
   "window_treatments_default": false,
-  "previous_published_commit": "f19f1e640842253f708f79a226b00e58bdc31f0c",
-  "status": "Published and anonymously verified",
+  "previous_published_commit": "3cc8d54a78bfcc8f99d9a7a33cf3ea96e1219029",
+  "status": "Local verification passed; publication pending",
   "selected_costs": {
-    "pre": 109587.74,
-    "tax": 8050.98855,
-    "cont": 10958.774,
-    "total": 128597.50255,
-    "furn": 45772.35,
-    "priced": 78587.74
+    "pre": 113819.71,
+    "tax": 8400.126075,
+    "cont": 11381.971,
+    "total": 133601.807075,
+    "furn": 48070.35,
+    "priced": 82819.71
   },
   "before_golf": {
     "pre": 71987.78,
@@ -27,32 +27,34 @@
     "priced": 48487.78
   },
   "golf_only": {
-    "pre": 37599.96,
-    "tax": 3101.9967,
-    "cont": 3759.996,
-    "total": 44461.9527,
-    "furn": 0.0,
-    "priced": 30099.96
+    "pre": 39533.93,
+    "tax": 3261.549225,
+    "cont": 3953.393,
+    "total": 46748.872225
   },
   "checks": [
-    "106 physical products have direct retailer links, specified configurations, checked prices and actual product photos.",
-    "All 86 original purchase IDs were preserved; 26 accessory/equipment IDs were added.",
-    "Independent Decimal arithmetic agrees with the local and published browser totals.",
-    "Purchase-flow checks passed: room/item selection, full/partial/no golf, required projector mount, windows off, saved-choice migration, persistence, reset/undo, anonymous choices links and matching JSON exports.",
-    "All room, product and source images decode. Desktop/mobile checks passed without script errors or page overflow.",
-    "Both corrected game-room angles independently matched by Astra to actual full-HD video, preserving steps, openings and window recesses.",
-    "Published project-data.json is byte-identical to the operative local data. A fresh anonymous browser verified catalog selected-products-3, 112 lines, 106 retailer lines and the default $128,597.50 scenario."
+    "111 physical products have direct retailer links, specified configurations, checked prices and actual product photos.",
+    "Retired retractable IDs SG03/SG03N retain their original records; seven new purchase IDs use FG01–FG05 and B04/B05. Old saved/shared choices leave these new IDs unchecked.",
+    "Independent Decimal arithmetic matches browser total $133,601.81; before golf/bar $84,135.55.",
+    "Purchase flow: fixed enclosure completeness, independent bar toggles, window option off, personal and shared selection migration, anonymous choices links, 15-room references and mobile checks passed locally.",
+    "Both actual-room golf/bar views independently reviewed by Astra against HD sources and exact product references; projector direction corrected and bar return route preserved."
   ],
   "remaining": [
     "Furniture, room and circulation clearances remain unmeasured; no verified upstairs plan.",
     "Bedroom 2 versus Bedroom 3 assignment to the 14 x 13 / 16 x 12 MLS records remains unresolved.",
-    "Golf on hold: nominal 17-ft bonus depth is below selected dealer 18-ft minimum; installer must verify ceiling, both swings, mounting and protection.",
+    "Golf fit unverified: 17-ft fixed-model guidance only matches the nominal room; both 3-wood swing paths, approved custom DUO placement and independent close-range window protection require a measured installer design. Bar and PC location also require clearance/ventilation checks.",
     "Six service/window estimates need vendor quotes. Checkout prices, stock, shipping and exact finishes require order-time confirmation.",
-    "Existing patio TV mounting position remains unresolved and is not pictured."
+    "Existing patio TV mounting position remains unresolved and is not pictured.",
+    "SG07 $6,000 is an unquoted reserve and can be exceeded by custom window protection, connecting turf, fan/ceiling work and installation."
   ],
-  "data_sha256": "40b15ae0452b506ebc9f361f1ee5dbab4a0a2c67a1090ec935b6455a81230a7d",
+  "data_sha256": "f31c7c828cc329abba869a7358817de777cbae76a02836972bed37a0755e8561",
   "independent_consultant": "GPT-6.2 Astra",
-  "verified_content_commit": "463000118f8ab18dc9c7083bead902e48f66e816",
-  "pages_build_status": "built",
-  "receipt_note": "This records verified site content at the commit above. A subsequent metadata/preview-only commit may publish this receipt without changing app/data assets."
+  "pages_build_status": "pending",
+  "receipt_note": "This records verified site content at the commit above. A subsequent metadata/preview-only commit may publish this receipt without changing app/data assets.",
+  "bar_only": {
+    "pre": 2298.0,
+    "tax": 189.585,
+    "cont": 229.8,
+    "total": 2717.385
+  }
 }

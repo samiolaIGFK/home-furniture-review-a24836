@@ -1131,28 +1131,13 @@
     "unit": 18995.0,
     "url": "https://shopindoorgolf.com/products/trackman-io-duo?variant=41944657723481",
     "configuration": "Two ceiling-mounted iO units on the DUO bracket. Two offset strike zones for alternating left- and right-handed play. Home software year one included.",
-    "dimensions": "Dealer minimum bay 9′6″W × 18′D × 9′4″H. Each tee area 24″ × 16″ centered on at least 40″ × 40″ green. Tee to screen at least 8′6″.",
+    "dimensions": "Manufacturer: DUO can support dual-handed bays as narrow as 10 ft; actual dual-tee geometry and sensor height require design. Dealer implementation: 9′6″ W × 18′ D × 9′4″ H. That dealer’s 8′6″ tee-to-screen figure is not permission to stand that close to the selected SIGPRO screen.",
     "priceEvidence": "The Indoor Golf Shop lists Trackman iO DUO Home Edition at USD 18,995.00 for one selected unit or set.",
     "priceCheckedOn": "2026-12-05",
     "availability": "Retailer offer marked backorder. Confirm Dallas delivery, lead time and installer sign-off.",
-    "note": "If this is the MLS 12′×17′ room, its listed depth misses the dealer minimum. Measure finished clearances, screen setback, overhead mounting and right- and left-handed driver swings for the tallest golfer (assumed 6 ft). Home renewal is $700/yr after the included first year, outside purchase total. SG07 must include the required network hardware, Cat6 routing and calibration.",
-    "product": "products/SG02.jpg"
-  },
-  {
-    "id": "SG03",
-    "room": "bonus",
-    "name": "HomeCourse ProScreen 180 with landing pad turf",
-    "retailer": "The Indoor Golf Shop",
-    "qty": 1,
-    "unit": 2198.99,
-    "url": "https://shopindoorgolf.com/products/homecourse-pro-golf-simulator-screen?variant=6216005681184",
-    "configuration": "Motorized retractable ballistic screen with Pro-Arms, ceiling mount, remote, charger and reach pole. Selected dealer bundle includes landing-pad turf.",
-    "dimensions": "Manufacturer lists the central screen at 8′ × 8′. FAQ lists 10′6″ minimum width with arms extended, recommended 18″ wall setback and screen housing at or below 8′.",
-    "priceEvidence": "The Indoor Golf Shop lists HomeCourse ProScreen 180 with landing pad turf at USD 2,198.99 for one selected unit or set.",
-    "priceCheckedOn": "2026-12-05",
-    "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-    "note": "Installer must map the deployed wings and both off-center tee trajectories, screen width, extra netting, rebound, window coverage, ceiling drops and anchorage. Keep wings protective during golf. Recheck stock: selected dealer bundle is marked in stock, while manufacturer store flags its base screen out of stock.",
-    "product": "products/SG03.jpg"
+    "note": "Conditional overhead dual-handed tracking. Trackman supports narrow dual-handed bays; 18 ft is not a universal tracking minimum. The selling dealer lists 18 ft depth and 9 ft 4 in height for its implementation. No primary source approves this exact DUO / SIGPRO / window combination in this room: require a custom integrated design, both 3-wood swings, sensor layout, ceiling structure and protection approval. Home renewal $700/year after included year one, outside the one-time total. Network hardware, Cat6, calibration and independently supported ceiling mounting belong in SG07.",
+    "product": "products/SG02.jpg",
+    "fitStatus": "Hold for measured room / installer design"
   },
   {
     "id": "SG04",
@@ -1167,8 +1152,9 @@
     "priceEvidence": "The Indoor Golf Shop lists SIG Fairway Series 5′ × 5′ full-turf hitting mat at USD 466.99 for one selected unit or set.",
     "priceCheckedOn": "2026-12-05",
     "availability": "Retailer offer marked backorder. Confirm Dallas delivery, lead time and installer sign-off.",
-    "note": "Installer must confirm two uniform green zones, safe seams, tee spacing, sufficient stance area for both hands and finished mat height. Separate ball landing turf is included with SG03.",
-    "product": "products/SG04.jpg"
+    "note": "Two 5 × 5 ft mats, not two golfers swinging together. Installer must confirm matched level surfaces, seams, tee spacing, stance and club paths for each handedness. FG03 covers only the five-foot enclosure floor; SG07 must specify the additional protected floor/landing turf to the tees.",
+    "product": "products/SG04.jpg",
+    "fitStatus": "Hold for measured room / installer design"
   },
   {
     "id": "SG05",
@@ -1183,8 +1169,9 @@
     "priceEvidence": "Indoor Golf Source lists BenQ LU935ST short-throw laser projector at USD 3,999.00 for one selected unit or set.",
     "priceCheckedOn": "2026-12-05",
     "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-    "note": "Survey lens-to-screen distance, image height and width, shadows, fan and net clearance. Proposed illuminated picture will not fill the square screen at native aspect. Projector has two built-in 10W speakers.",
-    "product": "products/SG05.jpg"
+    "note": "Survey lens-to-screen throw, image size, aspect, shadows and clearance of both club paths, ceiling vents and nets. Picture uses the selected black retail reference with rear housing toward entry and lens toward screen; 4:3 screen is not fully filled by native widescreen projection. Built-in speakers are included.",
+    "product": "products/SG05.jpg",
+    "fitStatus": "Hold for measured room / installer design"
   },
   {
     "id": "SG06",
@@ -1199,8 +1186,9 @@
     "priceEvidence": "Trackman lists Trackman-optimized Dell T2 Max simulator PC at USD 2,995.00 for one selected unit or set.",
     "priceCheckedOn": "2026-12-05",
     "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-    "note": "Trackman recommends this computer for simulator installations. First-year Home license is already included with SG02. Installer to verify DUO switch, network cables, projector and control-display connections.",
-    "product": "products/SG06.jpg"
+    "note": "Trackman recommends this computer for simulator installations. First-year Home license is already included with SG02. Installer to verify DUO switch, network cables, projector and control-display connections. No desk is necessary for this concept. Locate the tower separately in a dry, impact-protected, ventilated service position; do not put it in the closed bar cabinet. That position, outlet and protected signal/power runs must be resolved in SG07 before installation.",
+    "product": "products/SG06.jpg",
+    "fitStatus": "Hold for measured room / installer design"
   },
   {
     "id": "SG08",
@@ -1216,7 +1204,8 @@
     "priceCheckedOn": "2026-12-05",
     "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
     "note": "Optional external audio. Use a protected position and a wired audio connection where feasible. The LU935ST includes its own speakers.",
-    "product": "products/SG08.jpg"
+    "product": "products/SG08.jpg",
+    "fitStatus": "Hold for measured room / installer design"
   },
   {
     "id": "GYM",
@@ -1515,22 +1504,6 @@
     "product": "products/D03P.jpg"
   },
   {
-    "id": "SG03N",
-    "room": "bonus",
-    "name": "HomeCourse supplementary side nets with four sandbags",
-    "retailer": "ALLBGT",
-    "qty": 1,
-    "unit": 199.0,
-    "url": "https://allbgt.com/products/golf-side-netting?variant=44031746310198",
-    "configuration": "One set contains left and right supplemental side nets and four ballast bags.",
-    "dimensions": "Deployed side coverage and ballast positions require installer measurements.",
-    "priceEvidence": "ALLBGT lists HomeCourse supplementary side nets with four sandbags at USD 199.00 for one selected unit or set.",
-    "priceCheckedOn": "2026-12-05",
-    "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-    "note": "Hold until the installer confirms coverage from both tees. Manufacturer store marks this accessory out of stock although the retailer offer shows stock. Confirm fulfillment and ballast fill. Site-specific wall, glass and overhead protection remain in SG07 scope.",
-    "product": "products/SG03N.jpg"
-  },
-  {
     "id": "SG05M",
     "room": "bonus",
     "name": "BenQ CM00G3 universal projector ceiling mount",
@@ -1544,7 +1517,8 @@
     "priceCheckedOn": "2026-12-05",
     "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
     "note": "Installer must verify ceiling structure, final throw and protected swing clearance before hardware release.",
-    "product": "products/SG05M.jpg"
+    "product": "products/SG05M.jpg",
+    "fitStatus": "Hold for measured room / installer design"
   },
   {
     "id": "SG06T",
@@ -1554,13 +1528,14 @@
     "qty": 1,
     "unit": 500.0,
     "url": "https://www.trackman.com/shop/golf/touchscreen-budget",
-    "configuration": "Auxiliary control display with USB touch and folding stand. HDMI or DisplayPort video, 1920 × 1080.",
+    "configuration": "Planar Helium PCT2235 22-inch Full HD touchscreen; 100 mm VESA wall mount, USB extension and cable sleeve included in Trackman kit. 1920 × 1080, HDMI/DisplayPort video and USB touch.",
     "dimensions": "19.3″W × 11.8″H × 1.9″D, 22″ diagonal.",
     "priceEvidence": "Trackman lists Trackman 22″ Full HD simulator touchscreen at USD 500.00 for one selected unit or set.",
     "priceCheckedOn": "2026-12-05",
     "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-    "note": "Optional protected bay control station. Keyboard and mouse accompany the PC. Installer to route signal, power and USB away from impact and traffic.",
-    "product": "products/SG06T.jpg"
+    "note": "Wall control display shown above the dry end of the bar cabinet. Mount is included; no extra monitor bracket or desk counted. Installer to protect display and route power/video/USB to the separately ventilated PC; no drinks beside electronics during play.",
+    "product": "products/SG06T.jpg",
+    "fitStatus": "Hold for measured room / installer design"
   },
   {
     "id": "E08",
@@ -1673,5 +1648,124 @@
     "availability": "Quoted US online price. Dallas-area store pricing, stock of six bags and delivery/pickup charges require local confirmation.",
     "note": "Select with O03. Distribute sand per IKEA instructions, weighing at least 66 lb per bag; the six bags provide 36 lb beyond the total minimum. Sand only; the umbrella already includes the four IGGÖN ballast bags.",
     "product": "products/O03S.jpg"
+  },
+  {
+    "id": "FG01",
+    "room": "bonus",
+    "name": "SIGPRO Commercial fixed enclosure, 10′5″ wide",
+    "retailer": "The Indoor Golf Shop / SIGPRO",
+    "qty": 1,
+    "unit": 2361.99,
+    "url": "https://shopindoorgolf.com/products/sigpro-commercial-enclosure?variant=40978595381337",
+    "configuration": "Premium white impact screen, black five-foot roof and side surround, fittings and internal/external pipe padding. No front floor pipe.",
+    "dimensions": "10′5″ W × 8′ H × 5′ D. Manufacturer’s model-specific recommended room minimum is 11′6″ W × 17′ D × 9′ H.",
+    "priceEvidence": "Selected US merchant variant 40978595381337, 8' x 10'5\" / 5, price USD 2,361.99. Verified in public merchant variant data (sigpro-commercial-enclosure.js).",
+    "priceCheckedOn": "2026-12-05",
+    "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+    "note": "Require matching pipe kit FG02. Fixed screen provisionally across the window end, subject to the independently approved glass protection design, room survey, door clearances and both 3-wood trajectories.",
+    "product": "products/FG01.jpg",
+    "fitStatus": "Hold for measured room, window-protection scope and installer design"
+  },
+  {
+    "id": "FG02",
+    "room": "bonus",
+    "name": "SIGPRO 2-inch commercial enclosure pipe frame",
+    "retailer": "The Indoor Golf Shop / SIGPRO",
+    "qty": 1,
+    "unit": 1150.0,
+    "url": "https://shopindoorgolf.com/products/sigpro-commercial-enclosure-2-pipe-frame-kit?variant=42430087135321",
+    "configuration": "Precut 2-inch frame pipe kit for the selected commercial enclosure. Fittings supplied with FG01.",
+    "dimensions": "For 10′5″ W × 8′ H × 5′ D enclosure.",
+    "priceEvidence": "Selected US merchant variant 42430087135321, 8' x 10'5\" / 5, price USD 1,150.00. Verified in public merchant variant data (sigpro-commercial-enclosure-2-pipe-frame-kit.js).",
+    "priceCheckedOn": "2026-12-05",
+    "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+    "note": "Required to complete the fixed enclosure as priced. Freight is assessed at checkout. Mount the Trackman DUO independently on a suitable ceiling structure.",
+    "product": "products/FG02.jpg",
+    "fitStatus": "Hold for measured room, window-protection scope and installer design"
+  },
+  {
+    "id": "FG03",
+    "room": "bonus",
+    "name": "SIGPRO matching commercial landing pad",
+    "retailer": "The Indoor Golf Shop / SIGPRO",
+    "qty": 1,
+    "unit": 289.99,
+    "url": "https://shopindoorgolf.com/products/landing-pad-turf-for-commercial-golf-simulator-enclosure?variant=41853834985561",
+    "configuration": "Size matched to the chosen five-foot-deep enclosure. Separate from the hitting/stance mats.",
+    "dimensions": "10′1″ W × 5′ D.",
+    "priceEvidence": "Selected US merchant variant 41853834985561, 10'1\" / 5', price USD 289.99. Verified in public merchant variant data (landing-pad-turf-for-commercial-golf-simulator-enclosure.js).",
+    "priceCheckedOn": "2026-12-05",
+    "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+    "note": "Covers the enclosure floor. The SG07 quote must extend impact-safe floor/landing turf between this pad and the two SG04 tee mats once the tee locations are established.",
+    "product": "products/FG03.jpg",
+    "fitStatus": "Hold for measured room, window-protection scope and installer design"
+  },
+  {
+    "id": "FG04",
+    "room": "bonus",
+    "name": "SIGPRO supplementary side barrier netting, pair",
+    "retailer": "The Indoor Golf Shop / SIGPRO",
+    "qty": 1,
+    "unit": 399.99,
+    "url": "https://shopindoorgolf.com/products/sigpro-side-barrier-netting?variant=40361668149337",
+    "configuration": "Two nets with hook-and-loop attachments, two sandbags and two carabiners. The main enclosure already includes five-foot-deep side and roof panels.",
+    "dimensions": "Each net 10′ long × 8′ high.",
+    "priceEvidence": "Selected US merchant variant 40361668149337, Default Title, price USD 399.99. Verified in public merchant variant data (sigpro-side-barrier-netting.js).",
+    "priceCheckedOn": "2026-12-05",
+    "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+    "note": "Supplementary catch coverage for the area toward the tees. Deployed shape must protect both off-center lines and keep the gray door and open approach usable. Conditional on installer choosing approved anchoring/coverage and verifying ballast.",
+    "product": "products/FG04.jpg",
+    "fitStatus": "Hold for measured room, window-protection scope and installer design"
+  },
+  {
+    "id": "FG05",
+    "room": "bonus",
+    "name": "SIGPRO overhead baffle, commercial 10′5″ model",
+    "retailer": "The Indoor Golf Shop / SIGPRO",
+    "qty": 1,
+    "unit": 129.99,
+    "url": "https://shopindoorgolf.com/products/golf-simulator-baffle-accessory?variant=42185664036953",
+    "configuration": "One vinyl ceiling baffle matched to enclosure width. Verify final number and installation positions with the installer.",
+    "dimensions": "9′6″ wide model for the 10′5″ commercial enclosure.",
+    "priceEvidence": "Selected US merchant variant 42185664036953, Commercial Enclosures / 9'6\" (Commercial 10'5\"), price USD 129.99. Verified in public merchant variant data (golf-simulator-baffle-accessory.js).",
+    "priceCheckedOn": "2026-12-05",
+    "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+    "note": "One provisional baffle; the manufacturer suggests multiple depending on the application. A five-foot enclosure roof or a single baffle cannot demonstrate containment from either off-center tee. Additional high-loft/overhead coverage belongs in the installer design.",
+    "product": "products/FG05.jpg",
+    "fitStatus": "Hold for measured room, window-protection scope and installer design"
+  },
+  {
+    "id": "B04",
+    "room": "bonus",
+    "name": "West Elm Mid-Century 32″ dry bar cabinet, Acorn",
+    "retailer": "West Elm",
+    "qty": 1,
+    "unit": 899,
+    "url": "https://www.westelm.com/products/mid-century-bar-cabinet-small-h2253/?sku=1852321",
+    "configuration": "Acorn finish, kiln-dried eucalyptus and engineered wood with acacia veneer, oil-rubbed bronze hardware, two storage cubbies within each door, stemware storage and seven-bottle rack.",
+    "dimensions": "32″ W × 19″ D × 36″ H.",
+    "priceEvidence": "US SKU-specific Acorn product page displays $899 for SKU 1852321. Product family spans two finishes and a different price range; this row uses the specific selected Acorn offer.",
+    "priceCheckedOn": "2026-12-05",
+    "availability": "Delivery requires Dallas ZIP and retailer confirmation.",
+    "note": "Keep cabinet doors closed during play and store breakables inside. Staged barware in retailer photograph is not included. Verify usable rear-wall length, door swings and anchoring per manufacturer. No plumbing or spanning counter included.",
+    "product": "products/B04.jpg",
+    "fitStatus": "Hold for measured protected rear-wall location, safe circulation and installation design"
+  },
+  {
+    "id": "B05",
+    "room": "bonus",
+    "name": "Summit ASDS1523 shallow solid-door drinks refrigerator",
+    "retailer": "AJ Madison",
+    "qty": 1,
+    "unit": 1399,
+    "url": "https://www.ajmadison.com/cgi-bin/ajmadison/ASDS1523.html",
+    "configuration": "1.72-cubic-foot all-refrigerator for chilled drinks, solid stainless steel reversible locking door, finished black cabinet, adjustable shelves, front-breathing, approved for freestanding or built-in placement.",
+    "dimensions": "14¾″ W × 17¾″ cabinet D × 32″ H. Handle projects to 19¾″ overall depth. Depth to front of open door at 90° is 31¼″.",
+    "priceEvidence": "AJ Madison lists stainless-steel ASDS1523 at $1,399.00; confirmed selected SKU and add-to-cart price, distinct from panel-ready ASDS1523IF.",
+    "priceCheckedOn": "2026-12-05",
+    "availability": "AJ Madison identifies offer as in stock. Confirm Dallas delivery, freight and lead time before ordering.",
+    "note": "Keep separate from cabinet; front ventilation grille must remain clear. Door position/hinge direction and plug location must preserve adequate access while open. Solid door limits glass exposure; appliance still requires a protected location outside both swing paths, with breakable contents secured.",
+    "product": "products/B05.jpg",
+    "fitStatus": "Hold for measured protected rear-wall location, safe circulation and installation design"
   }
 ]

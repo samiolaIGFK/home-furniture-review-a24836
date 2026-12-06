@@ -1,75 +1,94 @@
 ROYAL CREST FAMILY FURNITURE PLAN — SELECTED PRODUCTS
-Updated 2026-12-05. Operative catalog: selected-products-3.
+Updated 2026-12-05. Operative catalog: selected-products-4.
 
 Family viewing link:
 https://samiolaigfk.github.io/home-furniture-review-a24836/
-Room views: ?room=living (or ?room=game, ?room=elliott, ?room=bonus)
+Golf / bar room: ?room=bonus
 Budget: ?view=budget
 Room dimensions and walkthrough: ?view=dimensions
 
-Anyone with the link can view without signing in. Checkboxes change only the
-viewer's scenario and never place orders. Copy link to my choices shares the
-checked IDs using current catalog prices. Older links leave newly added IDs
-unchecked; the catalog-change notice flags changed prices/configurations.
-JSON export contains current quantities/prices and the exact selection.
+Anyone with the link can view without signing in. Checkboxes change a viewer's
+scenario and do not place orders. Copy link to my choices shares checked IDs
+using current prices. Older saved/shared choices leave newly added fixed-golf
+and bar IDs unchecked. Use Reset suggested plan for the complete new proposal.
+The original retractable SG03/SG03N records are retired, preserved in retiredItems
+and Git history; those IDs cannot silently select a different fixed product.
 
-WHAT IS SPECIFIED
-112 purchase lines, of which 106 are actual retailer-priced products with direct
-links, selected configuration, quantity, price evidence and actual product photos.
-Six service/window lines remain estimates: window treatments, TV installation,
-receiving/delivery/assembly, optional hired design support, golf survey, and golf
-installation/protection. They need vendor quotes. No purchases have been made.
+CURRENT SUGGESTED PLAN
+117 purchase lines: 111 retailer-priced products and six service/window estimates.
+Selected: 99 lines, $113,819.71 pretax = $82,819.71 products + $31,000 estimates.
+Tax model: $8,400.13; contingency: $11,381.97 (10% of selected pretax).
+Whole-house selected total: $133,601.81 including modeled tax/contingency.
+Before golf and bar: $84,135.55 on the same basis.
+Furnishings category including bar/fridge: $48,070.35 pretax.
+All non-golf specified goods including bar/fridge and art/decals: $50,785.78 pretax.
+Golf group: $39,533.93 pretax, including $7,500 survey/installation estimates.
+Independent bar/fridge group: $2,298 pretax, $2,717.39 with tax/contingency.
+These totals describe the default scenario; personal/shared choices may differ.
 
-SUGGESTED PLAN
-Furniture/rugs/lamps/bedding/small goods: $45,772.35 pretax.
-All specified non-golf products including art/decals: $48,487.78 pretax.
-Broader project BEFORE golf: $84,135.55 including modeled tax/contingency.
-Broader project WITH full golf/projector: $128,597.50 on the same basis.
-Selected pretax: $109,587.74 = $78,587.74 products + $31,000 service estimates.
-Tax model: $8,050.99; contingency: $10,958.77 (10% of pretax).
-Optional window treatments ($40,000 estimate) start UNCHECKED.
-Paid design support ($12,000 reserve) starts checked and can be removed.
-Cinema furniture, yoga, rowing machine, larger craft set, replacement island
-stools, and wide entry console/lamp are independent options, initially unchecked.
-Existing furniture and TVs have $0 purchase cost. Annual Trackman Home renewal
-$700 after included first year is outside the one-time purchase total.
+Window treatments ($40,000 estimate) remain unchecked. Paid design support
+($12,000 reserve) starts checked and can be removed. Cinema furniture, yoga,
+rowing machine, large craft set, replacement island stools and entry console
+remain independent unchecked choices. Existing furniture and all owned TVs cost
+$0 to purchase. Trackman Home renewal $700/year after the included first year
+is outside the one-time budget. Checkout, freight, stock and tax require review.
 
-ROOMS AND VISUALS
+FIXED GOLF / BAR ROOM
+User choices: fixed golf enclosure, minimal seating, overhead dual-handed
+tracking if feasible, tallest regular player about 6 ft, longest desired club
+3-wood. Driver optional. Do not infer 3-wood clearance from omitting driver.
+
+SIGPRO 10 ft 5 in x 8 ft x 5 ft enclosure, matching pipe frame, five-foot landing
+pad, side-net pair and one provisional overhead baffle: $4,331.96.
+West Elm 32-inch Acorn cabinet: $899. Solid-door Summit ASDS1523 fridge: $1,399.
+Pair's body width 46.75 inches before gaps; fridge depth with handle 19.75 inches,
+31.25 inches with its door at 90 degrees. No sink or continuous counter priced.
+Existing budget retains the $2,995 simulator PC and $500 22-inch touchscreen.
+Touchscreen wall mount is included; no full desk or extra monitor mount added.
+PC tower must be separately protected, dry and ventilated, with designed wiring.
+
+The 16:01 actual-room mockup faces the fixed enclosure at the window end.
+The 16:07 reverse view shows the bar/control wall while retaining the open route.
+Fan removal is proposed work. Neither rendering establishes physical fit.
+The window remains behind the screen. Screen fabric alone is insufficient:
+independent full-opening impact protection, structural anchoring, edges/top
+containment and clear deflection space must be professionally designed/quoted.
+The current $6,000 SG07 installation/protection reserve is not a quote or cap;
+custom glass protection, extended landing turf and ceiling work can exceed it.
+The optional decorative window-treatment budget does not cover golf protection.
+
+Eighteen feet is not a universal golf minimum. This SIGPRO model's room guide
+names 11 ft 6 in W x 17 ft D x 9 ft H. Its screen guidance advises 10–12 ft from
+screen to golfer and 12–16 inches behind the screen. An independent guard can
+consume further depth. DUO's dealer configuration separately lists 18 ft and
+needs approval for a shorter custom implementation. No primary source approves
+this exact DUO / SIGPRO / glass-room combination. All equipment orders remain
+on hold for a measured integrated design and both actual 3-wood swings.
+
+OTHER ROOM VISUALS / DIMENSIONS
 Stuffies and two KALLAX units/eight bins belong in Elliott's bedroom.
-Toys, LEGO, action figures, Hot Wheels and gaming go in the open upstairs game
-room. Two TROFAST units provide twelve toy bins. Keep the walk-through route.
-Elliott's clothes dresser starts unchecked pending storage-wall measurements.
-The Avengers kit is an actual $17.23 product, DIY application; the licensed
-retailer photo shows the graphic. It is not a wall-size mural.
+Toys, LEGO, action figures, Hot Wheels and gaming go in the open game room;
+mandatory passage to all bedrooms remains clear. Elliott dresser is unchecked.
+The Avengers kit is the $17.23 licensed product, DIY, not a wall-size mural.
+Game-room 12:12 / 16:22 views retain the actual steps, openings and dormers.
+Retailer photos govern exact products; AI views approximate placement/scale.
+Unchecked pieces remain in fixed images or separate product references.
 
-Room previews use selected product references. Exact retailer photos are the
-visual authority; AI renderings approximate geometry, scale and placement.
-The game room was corrected using actual HD 12:12 and 16:22 video frames, with the
-stepped passage, secondary opening, window recesses and ceiling retained.
-Unaltered comparison frames appear alongside it. All clearances still require
-measurement. Diagrams for golf/movies remain unmeasured equipment studies.
-Changing a checkbox does not redraw fixed images.
-
-DIMENSION AUDIT
-Astra 6.2 cross-matched 27 spaces, 12 MLS room records and 78 timestamped tour references;
-60 additional 1920 x 1080 frames improve room and ceiling identification.
-Bonus/flex 12 x 17 (204 sq ft) is the longest listed available candidate. Bedroom4 is
-likely 14 x 13. Elliott / Bedroom 2 and spare Bedroom 3 could be 14 x 13 or 16 x 12; neither is proven.
-The selected DUO dealer's 18-ft minimum exceeds the nominal 17-ft bonus depth.
-Do not order golf hardware or move Jessica's office until a measured installer
-layout establishes both-handed swing, screen, mounting and protection fit.
-No verified upstairs floor-plan geometry was recovered; the first floor is the
-original scan with a separate illustrative assignment/furniture overlay.
+Astra 6.2 cross-matched 27 spaces, 12 MLS records and 78 tour references, then
+reviewed 60 additional full-HD frames. Bonus 12 x 17 is the longest listed
+available candidate. Bedroom 4 is likely 14 x 13. Bedroom 2 versus 3 could be
+14 x 13 or 16 x 12; neither assignment is proven. No measured upstairs plan
+was recovered. First floor uses the original scan with illustrative overlays.
 
 FILES
-project-data.json — operative data and price/selection model
-source/template.html and source/app.js — presentation sources
-build.py — rebuild index.html after changes
-product-price-register.json — specific product references and price evidence
+project-data.json — operative product, price, selection and room model
+source/template.html / source/app.js / build.py — presentation sources and build
+product-price-register.json — actual product references and checked price evidence
 dimensions-audit.json / dimensions-hd-addendum.json — crosswalk and HD evidence
 selected-product-visuals.json — current image prompts and correction record
-change-record.json — earlier catalog comparison and preservation check
-publication-receipt.json — published commit and final verification
+assets/golf-window-protection.svg — conceptual layers, not a construction detail
+change-record.json — comparison, preserved history and retired-ID semantics
+publication-receipt.json — verified release content and publication state
 
 Repository: https://github.com/samiolaIGFK/home-furniture-review-a24836
 Published branch: main, GitHub Pages. Prior drafts remain in Git history.

@@ -1,5 +1,5 @@
 CURRENT SELECTED-PRODUCT RENDER PROMPTS
-Full prompts and corrections: selected-product-visuals.json. Product photos govern exact models/finishes. Game-room12:12and16:22views independently matched to unalteredHDframes.
+Full prompts and corrections: selected-product-visuals.json. Product photos govern exact models/finishes. Game-room 12:12 and 16:22 views independently matched to unaltered HD frames. Fixed golf 16:01 and reverse bar/control 16:07 views now use the actual flex room; full prompts, references and projector orientation correction are in the current JSON ledger.
 
 EARLIER DRAFT PROMPTS — HISTORICAL, NOT THE CURRENT CATALOG
 

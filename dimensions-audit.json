@@ -2,7 +2,7 @@
   "property": "5945 Royal Crest Drive, Dallas, TX · 6,083 sq ft replacement home",
   "checked": "2026-12-05",
   "scope": "Complete room/space crosswalk for retained tour and actual first-floor SVG. Room dimensions in feet; all field-clear dimensions and ceiling heights unverified.",
-  "primaryConclusion": "The provisional 12 × 17-ft bonus/flex room has the largest listed area and longest listed span of the three available candidates. Moving Jessica’s office might free a room with different ceiling or window constraints, but no listed upstairs bedroom provides an 18-ft straight bay. Keep the current proposed assignments until measured.",
+  "primaryConclusion": "The provisional 12 × 17-ft flex room is still the longest listed available candidate. Eighteen feet is not a universal golf minimum. The selected fixed SIGPRO model recommends a 17-ft room, but this does not verify the full DUO / glass-protection / both-handed 3-wood installation. Keep current room assignments until measured; no bedroom swap creates more listed straight length.",
   "identityResolution": {
     "topic": "Which room is 16 × 12?",
     "strongestEvidence": "Feature triangulation supports Bedroom 4 as probably the 14×13 without a listed built-in. The 16×12 is more likely among the two bench rooms. Each of the other two rows has a built-in, walk-in closet and ensuite, without tub/shower labels.",
@@ -26,10 +26,10 @@
   ],
   "roomComparison": {
     "nominalArea": "12×17=204 ft², 16×12=192 ft², 14×13=182 ft². Neither floor area nor diagonal measures a playable bay.",
-    "nominalDepthShortfallVsDealer": "Best-case contiguous straight axes before deductions: 17/16/14 ft, respectively 1/2/4 ft below dealer’s 18-ft screen. These are not certified physical upper bounds. Approximate MLS reporting and odd recesses require field measurement.",
-    "behindTeeIllustration": "If the selected screen has a full 18-in wall gap and tee is 8 ft 6 in from it, each tee falls 10 ft from the screen-side wall. Nominal straight depth 17, 16 or 14 ft then leaves 7, 6 or 4 ft to the opposite wall, before baseboards, doors, furniture or padding. These remainders are not safe-swing thresholds and do not override the dealer’s 18-ft room minimum.",
-    "height": "Dealer lists ≥9′4″. Measure floor-to-ceiling from finished mat height across both offset tee/swing paths, not just at the highest point. Confirm structure/mount range, fan and access.",
-    "priority": "Measure flex first (only 1 ft shy on nominal dimension), then Bedroom 4 for an unobstructed-looking alternative, then the more visibly constrained dormer bedroom. Office can remain where proposed unless a verified, materially better setup emerges."
+    "nominalDepthShortfallVsDealer": "Available listed axes are 17 / 16 / 14 ft. Against this selected fixed model’s 17-ft room guidance, those are nominally equal / 1 ft short / 3 ft short, before any custom constraints. The dealer DUO build separately lists 18 ft; an approved custom implementation is required for a shorter room. No universal 18-ft cutoff is used.",
+    "behindTeeIllustration": "The selected SIGPRO model has published room guidance of 11′6″ W × 17′ D × 9′ H. Its maker advises standing 10–12 ft from the screen and allowing 12–16 inches behind the screen. In a truly clear 17-ft bay, those figures leave approximately 3′8″–6 ft behind the golfer reference plane before any extra guard depth, furniture or trim. This arithmetic does not establish ball position, either 3-wood swing, or a complete approved installation.",
+    "height": "Selected enclosure’s room guidance is 9 ft high; DUO dealer implementation lists 9 ft 4 in. Those do not establish sensor mounting or either golfer’s 3-wood clearance. Measure from finished mat height throughout both swing paths, under slopes, fan, lights and grilles.",
+    "priority": "Measure the separate flex room first, then Bedroom 4 if its ceiling is materially better, then the dormer bedroom. A 3-wood is only modestly shorter than many drivers: do not infer its clearance from omitting driver."
   },
   "dimensionSources": [
     {
@@ -130,6 +130,26 @@
       "title": "Selected HomeCourse screen requirements",
       "url": "https://homecoursegolf.com/resources/",
       "verified": "Maker recommends screen 18″ from wall, says at least 10′6″ width with Pro-Arms fully extended and housing no more than 8′ above floor. Screen-mount height is independent of required tracker height."
+    },
+    {
+      "title": "Fixed SIGPRO model / protection guidance",
+      "url": "https://support.shopindoorgolf.com/en-US/sigpro-simulator-enclosure-dimensions-and-space-requirements-1135673",
+      "verified": "Exact fixed commercial 10 ft 5 in wide model and 11 ft 6 in × 17 ft × 9 ft room guidance."
+    },
+    {
+      "title": "Fixed SIGPRO model / protection guidance",
+      "url": "https://support.shopindoorgolf.com/en-US/how-to-clean-and-prevent-dirty-golf-simulator-screens-1125438",
+      "verified": "SIGPRO golfer-to-screen 10–12 ft bounce-back guidance."
+    },
+    {
+      "title": "Fixed SIGPRO model / protection guidance",
+      "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-wrinkles-in-your-impact-screen-1125434",
+      "verified": "12–16 in wall-to-screen airspace for impact absorption."
+    },
+    {
+      "title": "Fixed SIGPRO model / protection guidance",
+      "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-excess-ball-bounce-back-in-my-golf-simulator-1126520",
+      "verified": "Additional archery netting/backing layers may attenuate rebound. Does not certify window protection."
     }
   ],
   "rooms": [
@@ -879,13 +899,13 @@
           182,
           192
         ],
-        "dealerStraightDepthDeficitFt": [
-          2,
-          4
-        ],
         "ceiling": "Center and slopes visible; unobstructed full-height width, fan clearance and flat span unknown.",
         "surveyPriority": 3,
-        "officeImplication": "Desk use compatible in principle with a window recess. Substituting this room for golf loses listed depth and the dormer reduces usable overhead width."
+        "officeImplication": "Desk use compatible in principle with a window recess. Substituting this room for golf loses listed depth and the dormer reduces usable overhead width.",
+        "historicalDealerDepthDeficitFt": [
+          2,
+          4
+        ]
       },
       "bestView": {
         "seconds": 836,
@@ -963,13 +983,13 @@
           182,
           192
         ],
-        "dealerStraightDepthDeficitFt": [
-          2,
-          4
-        ],
         "ceiling": "White suspended fan and shallow upper angled plane visible in HD. Measure full swing-height width across both offset tee positions; the flat-looking center is insufficient.",
         "surveyPriority": 2,
-        "officeImplication": "Could offer a cleaner ceiling or a wider swing cross-section than the dormer room, but longest published bedroom has only 16′. No reason to move the office now."
+        "officeImplication": "Could offer a cleaner ceiling or a wider swing cross-section than the dormer room, but longest published bedroom has only 16′. No reason to move the office now.",
+        "historicalDealerDepthDeficitFt": [
+          2,
+          4
+        ]
       },
       "bestView": {
         "seconds": 888,
@@ -1072,12 +1092,12 @@
         "boxAreaSqFt": [
           204
         ],
-        "dealerStraightDepthDeficitFt": [
-          1
-        ],
         "ceiling": "Central region looks flat in this view. End glass and hanging fan matter. Grille, joists, all soffits and overhead clear height remain to measure. HD also shows an offset entry return: do not add hallway length to the clear bay.",
         "surveyPriority": 1,
-        "officeImplication": "Largest listed area and longest potential straight run of these three. Measure first. If measured 17′ is accurate, a complete bay under this dealer specification is not supported."
+        "officeImplication": "Longest listed candidate. This fixed enclosure’s room guide names 17 ft; the unverified listing merely matches that recommendation, with no margin. Both-handed 3-wood swings, custom window protection and compatible overhead tracking remain unresolved.",
+        "historicalDealerDepthDeficitFt": [
+          1
+        ]
       },
       "bestView": {
         "seconds": 961,

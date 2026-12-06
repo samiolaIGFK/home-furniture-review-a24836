@@ -511,135 +511,52 @@
     },
     {
       "id": "bonus",
-      "name": "Golf / movie flex room",
+      "name": "Fixed golf / movies + compact bar",
       "level": "Upstairs",
-      "tour": 960,
+      "tour": 961,
       "dims": "MLS bonus 12 × 17 ft · strong provisional tour match; exact clear size/height unmeasured",
-      "keep": "An existing TV if useful; projector is a separate possible purchase.",
-      "intent": "Priority use: shared golf and movies, with actual Trackman iO DUO, impact-screen/protection, twin hitting mats, BenQ projection and PC/control selections. Survey and installation remain estimates. Cinema furniture is an independent unchecked option; its permanent parking footprint must clear both swings and doors.",
-      "open": "Priority survey room for both-handed golf + movies. It has the longest listed span among available flex/bedrooms, but 17 ft is below the selected DUO dealer’s 18-ft minimum. Equipment selection is on hold for an installer-approved measured design.",
-      "frame": "0960s-flex-room.jpg",
-      "concept": "golf-flex-layout.svg",
-      "diagram": true,
-      "golfTags": [
-        [
-          "SG02",
-          38.2,
-          40.2
-        ],
-        [
-          "SG03",
-          37.6,
-          30.5
-        ],
-        [
-          "SG04",
-          38.2,
-          57.3
-        ],
-        [
-          "SG05",
-          48.4,
-          38
-        ],
-        [
-          "SG06",
-          12,
-          54.8
-        ],
-        [
-          "SG08",
-          60.7,
-          36.9
-        ],
-        [
-          "B01",
-          63,
-          78.5
-        ]
-      ],
-      "movieTags": [
-        [
-          "SG02",
-          38.2,
-          40.2
-        ],
-        [
-          "SG03",
-          37.6,
-          30.5
-        ],
-        [
-          "SG04",
-          38.2,
-          57.3
-        ],
-        [
-          "SG05",
-          48.4,
-          38
-        ],
-        [
-          "SG06",
-          12,
-          54.8
-        ],
-        [
-          "SG08",
-          60.7,
-          36.9
-        ],
-        [
-          "B01",
-          37.8,
-          82.9
-        ],
-        [
-          "B02",
-          27.8,
-          81.7
-        ],
-        [
-          "B03",
-          48.9,
-          88.5
-        ]
-      ],
+      "keep": "Existing TV only if useful; all owned TVs remain $0 purchase. No new TV or full computer desk is needed for this concept.",
+      "intent": "Fixed enclosure with minimal seating, overhead right-/left-handed tracking if feasible, and 3-wood as the longest desired club. The same projector can show movies. A compact Acorn cabinet, solid-door drinks fridge and wall touchscreen occupy a proposed rear return; the PC is separately ventilated. All placements remain conditional.",
+      "open": "Measure the true bay, ceiling and both 3-wood swing paths first. Eighteen feet is not a universal requirement: this fixed enclosure has 17-ft room guidance, exactly the unverified listed depth. Custom window protection and a compatible DUO installation can consume more space. Neither golf fit nor bar clearance is approved. Driver is optional; no equipment orders until an installer approves the integrated design.",
+      "frame": "tour-hd/0961s.jpg",
+      "concept": "bonus-fixed-golf-concept.jpg",
+      "diagram": false,
       "tags": [
         [
           "SG02",
-          38.2,
-          40.2
+          48,
+          24,
+          "overhead DUO"
         ],
         [
-          "SG03",
-          37.6,
-          30.5
+          "FG01",
+          51,
+          37,
+          "fixed enclosure"
         ],
         [
-          "SG04",
-          38.2,
-          57.3
+          "FG04",
+          22,
+          57,
+          "catch nets"
         ],
         [
           "SG05",
-          48.4,
-          38
+          52,
+          10,
+          "projector"
         ],
         [
-          "SG06",
-          12,
-          54.8
+          "SG04",
+          53,
+          85,
+          "2 mats"
         ],
         [
-          "SG08",
-          60.7,
-          36.9
-        ],
-        [
-          "B01",
-          63,
-          78.5
+          "SG07",
+          80,
+          44,
+          "install/protection reserve"
         ]
       ],
       "geometryReferences": [
@@ -653,7 +570,77 @@
           "title": "16:07 · actual room / ceiling reference",
           "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=967s"
         }
-      ]
+      ],
+      "conceptCaption": "Proposed fixed golf view edited from the actual 16:01 walkthrough frame. Fan removal is proposed work. The window stays behind the screen and a required independent custom protection assembly, which is concealed and unverified. Sensor, projector, tee positions and scale are illustrative; no swing or glass-safety approval is implied.",
+      "secondaryView": {
+        "title": "Reverse view · compact bar + simulator controls",
+        "image": "bonus-bar-controls-concept.jpg",
+        "items": [
+          "B04",
+          "B05",
+          "SG06T",
+          "SG06"
+        ],
+        "caption": "Actual 16:07 return-wall view with proposed West Elm 32-inch Acorn cabinet ($899), separate solid-door Summit fridge ($1,399) and the already budgeted $500 touchscreen with included wall mount. Combined body width 46¾ inches before gaps and doors. No spanning counter, sink, stool or desk is included. PC tower is not pictured: its dry, ventilated, protected service position remains to be designed. The open route and both swings take priority; relocate the bar if measured clearance is inadequate.",
+        "tags": [
+          [
+            "B04",
+            24,
+            65
+          ],
+          [
+            "B05",
+            40,
+            65
+          ],
+          [
+            "SG06T",
+            23,
+            35
+          ]
+        ]
+      },
+      "golfPlanning": {
+        "diagram": "golf-window-protection.svg",
+        "window": "Screen fabric alone is not a window-protection solution. Require an independent full-opening, golf-impact protection design anchored to suitable structure, including edges, corners and overhead misses, and a clear deflection space between the screen and the nearest backing/guard. Do not attach protective loads to the glass or cosmetic trim. Regular shades, blackout cloth and film are not the proposed impact guard. The window remains in place; any required operation or access must be preserved.",
+        "depth": "The selected SIGPRO model has published room guidance of 11′6″ W × 17′ D × 9′ H. Its maker advises standing 10–12 ft from the screen and allowing 12–16 inches behind the screen. In a truly clear 17-ft bay, those figures leave approximately 3′8″–6 ft behind the golfer reference plane before any extra guard depth, furniture or trim. This arithmetic does not establish ball position, either 3-wood swing, or a complete approved installation.",
+        "computer": "SG06 PC ($2,995) and SG06T 22-inch touchscreen ($500, wall mount included) were already budgeted. Use the wall screen for normal play and keyboard/mouse for setup and service. No full desk is specified. Keep the PC separate from the refrigerator and liquids, with ventilation and protected power, network, video and USB paths.",
+        "cost": "Fixed enclosure + frame + five-foot landing pad + side-net pair + one provisional baffle: $4,331.96 before tax and installation. Bar/fridge: $2,298. Independent window protection, extra floor turf, fan/ceiling work and final wiring need itemized quotes; the retained $6,000 SG07 reserve is not proof of their final cost.",
+        "sources": [
+          {
+            "url": "https://support.shopindoorgolf.com/en-US/sigpro-simulator-enclosure-dimensions-and-space-requirements-1135673",
+            "supports": "Exact fixed commercial 10 ft 5 in wide model and 11 ft 6 in × 17 ft × 9 ft room guidance."
+          },
+          {
+            "url": "https://support.shopindoorgolf.com/en-US/how-to-clean-and-prevent-dirty-golf-simulator-screens-1125438",
+            "supports": "SIGPRO golfer-to-screen 10–12 ft bounce-back guidance."
+          },
+          {
+            "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-wrinkles-in-your-impact-screen-1125434",
+            "supports": "12–16 in wall-to-screen airspace for impact absorption."
+          },
+          {
+            "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-excess-ball-bounce-back-in-my-golf-simulator-1126520",
+            "supports": "Additional archery netting/backing layers may attenuate rebound. Does not certify window protection."
+          },
+          {
+            "url": "https://www.trackman.com/golf/launch-monitors/trackman-io",
+            "supports": "DUO accommodates right- and left-handed players in narrow bays down to 10 feet. Tracking distance alone does not establish a safe bay."
+          },
+          {
+            "url": "https://www.trackman.com/golf/simulator/tech-specs",
+            "supports": "General eighteen-foot recommendation; single-dexterity off-center minimum is not the dual-handed screen limit."
+          },
+          {
+            "url": "https://www.trackman.com/shop/golf/touchscreen-budget",
+            "supports": "Exact control-screen package and included wall mount."
+          },
+          {
+            "url": "https://www.summitappliance.com/catalog/model/ASDS1523",
+            "supports": "Solid-door shallow fridge dimensions, front ventilation and door opening."
+          }
+        ]
+      }
     },
     {
       "id": "foyer",
@@ -1877,7 +1864,7 @@
       "basis": "Retailer price",
       "rendered": false,
       "optional": "cinema",
-      "visualReference": true,
+      "visualReference": false,
       "url": "https://www.article.com/product/27069/sven-88-tufted-sofa-biscuit-cream",
       "productUrl": "https://cdn-images.article.com/products/SKU23885/2890x1500/image168858.jpg?fit=max&w=1100",
       "configuration": "Stocked Biscuit Cream textured polyester/acrylic fabric, walnut-stained legs and matching bolster pair.",
@@ -1902,7 +1889,7 @@
       "basis": "Retailer price",
       "rendered": false,
       "optional": "cinema",
-      "visualReference": true,
+      "visualReference": false,
       "url": "https://www.article.com/product/27061/sven-30-ottoman-biscuit-cream",
       "productUrl": "https://cdn-images.article.com/products/SKU23877/2890x1500/image168751.jpg?fit=max&w=1100",
       "configuration": "Matching stocked Biscuit Cream textured fabric with walnut-stained legs. Price per ottoman.",
@@ -1928,7 +1915,7 @@
       "rendered": false,
       "note": "Movie-mode rug only, to be kept outside a golf swing/hitting area. Buy only after measuring the room.",
       "optional": "cinema",
-      "visualReference": true,
+      "visualReference": false,
       "url": "https://www.quince.com/home/merritt-rug?color=natural&size=8%27-x-10%27",
       "productUrl": "https://images.quince.com/67K6J48i7H3MbttjRzSVxN/61323ee4cefa5c79244d5486daf0a862/JAMES0JAM-1NAT.jpg?fm=webP&q=90&w=1600",
       "configuration": "Natural · Wool Rug · 8' x 10'",
@@ -2450,7 +2437,7 @@
       "rendered": false,
       "optional": "golf",
       "requiredForGolf": false,
-      "note": "Specialist site survey estimate, not a quote. Measure finished clear width, depth, height across both offset tees and driver swing envelopes; identify structural mounting and safe protection before equipment orders.",
+      "note": "Site survey estimate, not a quote. Measure finished clear width, depth and ceiling from mat height across both offset tees and the tallest right- and left-handed players’ actual 3-wood swing envelopes. Driver is optional. Identify structural mounting, window protection and clear entry before equipment orders.",
       "visualReference": true,
       "retailer": "Quote required"
     },
@@ -2467,12 +2454,12 @@
       "rendered": false,
       "optional": "golf",
       "requiredForGolf": true,
-      "note": "If this is the MLS 12′×17′ room, its listed depth misses the dealer minimum. Measure finished clearances, screen setback, overhead mounting and right- and left-handed driver swings for the tallest golfer (assumed 6 ft). Home renewal is $700/yr after the included first year, outside purchase total. SG07 must include the required network hardware, Cat6 routing and calibration.",
+      "note": "Conditional overhead dual-handed tracking. Trackman supports narrow dual-handed bays; 18 ft is not a universal tracking minimum. The selling dealer lists 18 ft depth and 9 ft 4 in height for its implementation. No primary source approves this exact DUO / SIGPRO / window combination in this room: require a custom integrated design, both 3-wood swings, sensor layout, ceiling structure and protection approval. Home renewal $700/year after included year one, outside the one-time total. Network hardware, Cat6, calibration and independently supported ceiling mounting belong in SG07.",
       "visualReference": true,
       "url": "https://shopindoorgolf.com/products/trackman-io-duo?variant=41944657723481",
       "productUrl": "https://shopindoorgolf.com/cdn/shop/files/trackman-io-duo.jpg?v=1729611222&width=1600",
       "configuration": "Two ceiling-mounted iO units on the DUO bracket. Two offset strike zones for alternating left- and right-handed play. Home software year one included.",
-      "dimensions": "Dealer minimum bay 9′6″W × 18′D × 9′4″H. Each tee area 24″ × 16″ centered on at least 40″ × 40″ green. Tee to screen at least 8′6″.",
+      "dimensions": "Manufacturer: DUO can support dual-handed bays as narrow as 10 ft; actual dual-tee geometry and sensor height require design. Dealer implementation: 9′6″ W × 18′ D × 9′4″ H. That dealer’s 8′6″ tee-to-screen figure is not permission to stand that close to the selected SIGPRO screen.",
       "retailer": "The Indoor Golf Shop",
       "priceEvidence": "The Indoor Golf Shop lists Trackman iO DUO Home Edition at USD 18,995.00 for one selected unit or set.",
       "availability": "Retailer offer marked backorder. Confirm Dallas delivery, lead time and installer sign-off.",
@@ -2480,33 +2467,6 @@
       "fitStatus": "Hold for measured room / installer design",
       "priceCheckedOn": "2026-12-05",
       "product": "products/SG02.jpg"
-    },
-    {
-      "id": "SG03",
-      "room": "bonus",
-      "name": "HomeCourse ProScreen 180 with landing pad turf",
-      "qty": 1,
-      "unit": 2198.99,
-      "low": 4000,
-      "high": 10000,
-      "category": "Specialty",
-      "basis": "Retailer price",
-      "rendered": false,
-      "optional": "golf",
-      "requiredForGolf": true,
-      "note": "Installer must map the deployed wings and both off-center tee trajectories, screen width, extra netting, rebound, window coverage, ceiling drops and anchorage. Keep wings protective during golf. Recheck stock: selected dealer bundle is marked in stock, while manufacturer store flags its base screen out of stock.",
-      "visualReference": true,
-      "url": "https://shopindoorgolf.com/products/homecourse-pro-golf-simulator-screen?variant=6216005681184",
-      "productUrl": "https://shopindoorgolf.com/cdn/shop/products/homecoursescreensideangle.jpg?v=1701292270&width=1600",
-      "configuration": "Motorized retractable ballistic screen with Pro-Arms, ceiling mount, remote, charger and reach pole. Selected dealer bundle includes landing-pad turf.",
-      "dimensions": "Manufacturer lists the central screen at 8′ × 8′. FAQ lists 10′6″ minimum width with arms extended, recommended 18″ wall setback and screen housing at or below 8′.",
-      "retailer": "The Indoor Golf Shop",
-      "priceEvidence": "The Indoor Golf Shop lists HomeCourse ProScreen 180 with landing pad turf at USD 2,198.99 for one selected unit or set.",
-      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-      "sku": "HC-PS180-LPT",
-      "fitStatus": "Hold for measured room / installer design",
-      "priceCheckedOn": "2026-12-05",
-      "product": "products/SG03.jpg"
     },
     {
       "id": "SG04",
@@ -2521,7 +2481,7 @@
       "rendered": false,
       "optional": "golf",
       "requiredForGolf": true,
-      "note": "Installer must confirm two uniform green zones, safe seams, tee spacing, sufficient stance area for both hands and finished mat height. Separate ball landing turf is included with SG03.",
+      "note": "Two 5 × 5 ft mats, not two golfers swinging together. Installer must confirm matched level surfaces, seams, tee spacing, stance and club paths for each handedness. FG03 covers only the five-foot enclosure floor; SG07 must specify the additional protected floor/landing turf to the tees.",
       "visualReference": true,
       "url": "https://shopindoorgolf.com/products/fairway-series-golf-mat?variant=31462149324889",
       "productUrl": "https://shopindoorgolf.com/cdn/shop/files/FairwaySeriesSolo.jpg?v=1728334301&width=1600",
@@ -2548,7 +2508,7 @@
       "rendered": false,
       "optional": "golf",
       "requiredForGolf": true,
-      "note": "Survey lens-to-screen distance, image height and width, shadows, fan and net clearance. Proposed illuminated picture will not fill the square screen at native aspect. Projector has two built-in 10W speakers.",
+      "note": "Survey lens-to-screen throw, image size, aspect, shadows and clearance of both club paths, ceiling vents and nets. Picture uses the selected black retail reference with rear housing toward entry and lens toward screen; 4:3 screen is not fully filled by native widescreen projection. Built-in speakers are included.",
       "visualReference": true,
       "url": "https://indoorgolfsource.com/products/benq-lu935st-5500-lumens-short-throw-laser-golf-simulator-projector?variant=49009161928981",
       "productUrl": "https://indoorgolfsource.com/cdn/shop/files/BenQ-LU935ST-front_2048x_b721bfc1-fa5c-4002-99b3-ee183e3ff0df.webp?v=1750097060&width=1920",
@@ -2575,7 +2535,7 @@
       "rendered": false,
       "optional": "golf",
       "requiredForGolf": true,
-      "note": "Trackman recommends this computer for simulator installations. First-year Home license is already included with SG02. Installer to verify DUO switch, network cables, projector and control-display connections.",
+      "note": "Trackman recommends this computer for simulator installations. First-year Home license is already included with SG02. Installer to verify DUO switch, network cables, projector and control-display connections. No desk is necessary for this concept. Locate the tower separately in a dry, impact-protected, ventilated service position; do not put it in the closed bar cabinet. That position, outlet and protected signal/power runs must be resolved in SG07 before installation.",
       "visualReference": true,
       "url": "https://www.trackman.com/shop/golf/pc-standard",
       "productUrl": "https://cdn.shopify.com/s/files/1/0989/3527/5862/files/pc_standard_set_thumbn.webp?v=1787742884",
@@ -2592,7 +2552,7 @@
     {
       "id": "SG07",
       "room": "bonus",
-      "name": "Simulator installation, wiring and calibration",
+      "name": "Golf installation, independent window protection, floor and wiring reserve",
       "qty": 1,
       "unit": 6000,
       "low": 4250,
@@ -2602,7 +2562,7 @@
       "rendered": false,
       "optional": "golf",
       "requiredForGolf": true,
-      "note": "Unquoted reserve for installation, protection beyond the selected nets, cabling/network hardware (gigabit switch/Cat6), anchoring, window/ceiling/fan solutions, calibration and commissioning. Installer must approve an integrated design and itemize any missing materials; structural work is not priced.",
+      "note": "Unquoted $6,000 planning reserve, not a bid or a spending cap. Obtain a separate itemized design/price for independent full-window impact protection, structural anchoring, clear deflection space, side/top containment, connecting landing turf, fan removal/ceiling/electrical work, sensor supports, PC location, cable runs, network hardware and commissioning. No off-the-shelf close-range glass protection assembly has been verified for this room. Final cost can exceed this reserve; major structural renovation is unpriced. The optional $40,000 decorative window-treatment allowance does not cover golf protection.",
       "visualReference": true,
       "retailer": "Quote required"
     },
@@ -3001,7 +2961,8 @@
       "parentId": "B03",
       "note": "Separate matching low-profile rug pad; select with B03 unless a suitable pad is owned.",
       "priceCheckedOn": "2026-12-05",
-      "product": "products/B03P.jpg"
+      "product": "products/B03P.jpg",
+      "visualReference": false
     },
     {
       "room": "living",
@@ -3040,30 +3001,6 @@
       "product": "products/D03P.jpg"
     },
     {
-      "id": "SG03N",
-      "qty": 1,
-      "unit": 199.0,
-      "basis": "Retailer price",
-      "rendered": false,
-      "room": "bonus",
-      "optional": "golf",
-      "category": "Specialty equipment",
-      "name": "HomeCourse supplementary side nets with four sandbags",
-      "url": "https://allbgt.com/products/golf-side-netting?variant=44031746310198",
-      "productUrl": "https://allbgt.com/cdn/shop/files/homecourse-side-netting-7635158.jpg?v=1765782710",
-      "configuration": "One set contains left and right supplemental side nets and four ballast bags.",
-      "dimensions": "Deployed side coverage and ballast positions require installer measurements.",
-      "retailer": "ALLBGT",
-      "priceEvidence": "ALLBGT lists HomeCourse supplementary side nets with four sandbags at USD 199.00 for one selected unit or set.",
-      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
-      "sku": "86880900035",
-      "fitStatus": "Hold for measured room / installer design",
-      "note": "Hold until the installer confirms coverage from both tees. Manufacturer store marks this accessory out of stock although the retailer offer shows stock. Confirm fulfillment and ballast fill. Site-specific wall, glass and overhead protection remain in SG07 scope.",
-      "priceCheckedOn": "2026-12-05",
-      "product": "products/SG03N.jpg",
-      "requiredForGolf": true
-    },
-    {
       "id": "SG05M",
       "qty": 1,
       "unit": 79.0,
@@ -3092,23 +3029,24 @@
       "qty": 1,
       "unit": 500.0,
       "basis": "Retailer price",
-      "rendered": false,
+      "rendered": true,
       "room": "bonus",
       "optional": "golf",
       "category": "Specialty equipment",
       "name": "Trackman 22″ Full HD simulator touchscreen",
       "url": "https://www.trackman.com/shop/golf/touchscreen-budget",
       "productUrl": "https://cdn.shopify.com/s/files/1/0989/3527/5862/files/touchscreen_budget_thumbn.webp?v=1787660623",
-      "configuration": "Auxiliary control display with USB touch and folding stand. HDMI or DisplayPort video, 1920 × 1080.",
+      "configuration": "Planar Helium PCT2235 22-inch Full HD touchscreen; 100 mm VESA wall mount, USB extension and cable sleeve included in Trackman kit. 1920 × 1080, HDMI/DisplayPort video and USB touch.",
       "dimensions": "19.3″W × 11.8″H × 1.9″D, 22″ diagonal.",
       "retailer": "Trackman",
       "priceEvidence": "Trackman lists Trackman 22″ Full HD simulator touchscreen at USD 500.00 for one selected unit or set.",
       "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
       "sku": "",
       "fitStatus": "Hold for measured room / installer design",
-      "note": "Optional protected bay control station. Keyboard and mouse accompany the PC. Installer to route signal, power and USB away from impact and traffic.",
+      "note": "Wall control display shown above the dry end of the bar cabinet. Mount is included; no extra monitor bracket or desk counted. Installer to protect display and route power/video/USB to the separately ventilated PC; no drinks beside electronics during play.",
       "priceCheckedOn": "2026-12-05",
-      "product": "products/SG06T.jpg"
+      "product": "products/SG06T.jpg",
+      "visualReference": true
     },
     {
       "id": "E08",
@@ -3268,6 +3206,200 @@
       "note": "Select with O03. Distribute sand per IKEA instructions, weighing at least 66 lb per bag; the six bags provide 36 lb beyond the total minimum. Sand only; the umbrella already includes the four IGGÖN ballast bags.",
       "priceCheckedOn": "2026-12-05",
       "product": "products/O03S.jpg"
+    },
+    {
+      "id": "FG01",
+      "name": "SIGPRO Commercial fixed enclosure, 10′5″ wide",
+      "room": "bonus",
+      "qty": 1,
+      "unit": 2361.99,
+      "retailer": "The Indoor Golf Shop / SIGPRO",
+      "basis": "Retailer price",
+      "configuration": "Premium white impact screen, black five-foot roof and side surround, fittings and internal/external pipe padding. No front floor pipe.",
+      "dimensions": "10′5″ W × 8′ H × 5′ D. Manufacturer’s model-specific recommended room minimum is 11′6″ W × 17′ D × 9′ H.",
+      "url": "https://shopindoorgolf.com/products/sigpro-commercial-enclosure?variant=40978595381337",
+      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/SIGPRO-Commercial-enclosure.jpg?v=1763148643&width=1400",
+      "sku": "COMMERCIAL-ENCLOSURE-8X10.5X5",
+      "priceEvidence": "Selected US merchant variant 40978595381337, 8' x 10'5\" / 5, price USD 2,361.99. Verified in public merchant variant data (sigpro-commercial-enclosure.js).",
+      "selectedPdpDisplayedPrice": 2361.99,
+      "metadataNote": "",
+      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+      "fitStatus": "Hold for measured room, window-protection scope and installer design",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "requiredForGolf": true,
+      "priceCheckedOn": "2026-12-05",
+      "note": "Require matching pipe kit FG02. Fixed screen provisionally across the window end, subject to the independently approved glass protection design, room survey, door clearances and both 3-wood trajectories.",
+      "rendered": true,
+      "visualReference": true,
+      "product": "products/FG01.jpg"
+    },
+    {
+      "id": "FG02",
+      "name": "SIGPRO 2-inch commercial enclosure pipe frame",
+      "room": "bonus",
+      "qty": 1,
+      "unit": 1150.0,
+      "retailer": "The Indoor Golf Shop / SIGPRO",
+      "basis": "Retailer price",
+      "configuration": "Precut 2-inch frame pipe kit for the selected commercial enclosure. Fittings supplied with FG01.",
+      "dimensions": "For 10′5″ W × 8′ H × 5′ D enclosure.",
+      "url": "https://shopindoorgolf.com/products/sigpro-commercial-enclosure-2-pipe-frame-kit?variant=42430087135321",
+      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/diy-frame_a05765fc-6e30-41aa-99c1-aa4fd5d47deb.jpg?v=1763149711&width=1400",
+      "sku": "COMMERCIAL-ENCLOSURE-8X10.5X5-PIPE-FRAME",
+      "priceEvidence": "Selected US merchant variant 42430087135321, 8' x 10'5\" / 5, price USD 1,150.00. Verified in public merchant variant data (sigpro-commercial-enclosure-2-pipe-frame-kit.js).",
+      "selectedPdpDisplayedPrice": 1150.0,
+      "metadataNote": "",
+      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+      "fitStatus": "Hold for measured room, window-protection scope and installer design",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "requiredForGolf": true,
+      "priceCheckedOn": "2026-12-05",
+      "note": "Required to complete the fixed enclosure as priced. Freight is assessed at checkout. Mount the Trackman DUO independently on a suitable ceiling structure.",
+      "rendered": false,
+      "visualReference": true,
+      "product": "products/FG02.jpg"
+    },
+    {
+      "id": "FG03",
+      "name": "SIGPRO matching commercial landing pad",
+      "room": "bonus",
+      "qty": 1,
+      "unit": 289.99,
+      "retailer": "The Indoor Golf Shop / SIGPRO",
+      "basis": "Retailer price",
+      "configuration": "Size matched to the chosen five-foot-deep enclosure. Separate from the hitting/stance mats.",
+      "dimensions": "10′1″ W × 5′ D.",
+      "url": "https://shopindoorgolf.com/products/landing-pad-turf-for-commercial-golf-simulator-enclosure?variant=41853834985561",
+      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/landing-pad_675fe455-84b7-455e-8376-a227d63c75c8.jpg?v=1712256222&width=1400",
+      "sku": "commercial-landing-pad-10.1x5",
+      "priceEvidence": "Selected US merchant variant 41853834985561, 10'1\" / 5', price USD 289.99. Verified in public merchant variant data (landing-pad-turf-for-commercial-golf-simulator-enclosure.js).",
+      "selectedPdpDisplayedPrice": 289.99,
+      "metadataNote": "",
+      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+      "fitStatus": "Hold for measured room, window-protection scope and installer design",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "requiredForGolf": true,
+      "priceCheckedOn": "2026-12-05",
+      "note": "Covers the enclosure floor. The SG07 quote must extend impact-safe floor/landing turf between this pad and the two SG04 tee mats once the tee locations are established.",
+      "rendered": true,
+      "visualReference": true,
+      "product": "products/FG03.jpg"
+    },
+    {
+      "id": "FG04",
+      "name": "SIGPRO supplementary side barrier netting, pair",
+      "room": "bonus",
+      "qty": 1,
+      "unit": 399.99,
+      "retailer": "The Indoor Golf Shop / SIGPRO",
+      "basis": "Retailer price",
+      "configuration": "Two nets with hook-and-loop attachments, two sandbags and two carabiners. The main enclosure already includes five-foot-deep side and roof panels.",
+      "dimensions": "Each net 10′ long × 8′ high.",
+      "url": "https://shopindoorgolf.com/products/sigpro-side-barrier-netting?variant=40361668149337",
+      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/products/Side-Barrier-Netting.jpg?v=1701293650&width=1400",
+      "sku": "SIG-SIDE-BARRIER-NET",
+      "priceEvidence": "Selected US merchant variant 40361668149337, Default Title, price USD 399.99. Verified in public merchant variant data (sigpro-side-barrier-netting.js).",
+      "selectedPdpDisplayedPrice": 399.99,
+      "metadataNote": "",
+      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+      "fitStatus": "Hold for measured room, window-protection scope and installer design",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "requiredForGolf": true,
+      "priceCheckedOn": "2026-12-05",
+      "note": "Supplementary catch coverage for the area toward the tees. Deployed shape must protect both off-center lines and keep the gray door and open approach usable. Conditional on installer choosing approved anchoring/coverage and verifying ballast.",
+      "rendered": true,
+      "visualReference": true,
+      "product": "products/FG04.jpg"
+    },
+    {
+      "id": "FG05",
+      "name": "SIGPRO overhead baffle, commercial 10′5″ model",
+      "room": "bonus",
+      "qty": 1,
+      "unit": 129.99,
+      "retailer": "The Indoor Golf Shop / SIGPRO",
+      "basis": "Retailer price",
+      "configuration": "One vinyl ceiling baffle matched to enclosure width. Verify final number and installation positions with the installer.",
+      "dimensions": "9′6″ wide model for the 10′5″ commercial enclosure.",
+      "url": "https://shopindoorgolf.com/products/golf-simulator-baffle-accessory?variant=42185664036953",
+      "productUrl": "https://cdn.shopify.com/s/files/1/2031/8247/files/baffle.jpg?v=1763148566&width=1400",
+      "sku": "BAFFLE-9.6",
+      "priceEvidence": "Selected US merchant variant 42185664036953, Commercial Enclosures / 9'6\" (Commercial 10'5\"), price USD 129.99. Verified in public merchant variant data (golf-simulator-baffle-accessory.js).",
+      "selectedPdpDisplayedPrice": 129.99,
+      "metadataNote": "The baffle selected PDP visible price and variant confirm $129.99. Generic social-preview metadata shows $129.98.",
+      "availability": "Merchant product variant is currently orderable; confirm production, shipping, freight and Dallas delivery.",
+      "fitStatus": "Hold for measured room, window-protection scope and installer design",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "requiredForGolf": true,
+      "priceCheckedOn": "2026-12-05",
+      "note": "One provisional baffle; the manufacturer suggests multiple depending on the application. A five-foot enclosure roof or a single baffle cannot demonstrate containment from either off-center tee. Additional high-loft/overhead coverage belongs in the installer design.",
+      "rendered": false,
+      "visualReference": true,
+      "product": "products/FG05.jpg"
+    },
+    {
+      "room": "bonus",
+      "qty": 1,
+      "basis": "Retailer price",
+      "fitStatus": "Hold for measured protected rear-wall location, safe circulation and installation design",
+      "id": "B04",
+      "name": "West Elm Mid-Century 32″ dry bar cabinet, Acorn",
+      "unit": 899,
+      "url": "https://www.westelm.com/products/mid-century-bar-cabinet-small-h2253/?sku=1852321",
+      "productUrl": "https://assets.weimgs.com/weimgs/ab/images/wcm/products/202633/0555/mid-century-bar-cabinet-32-z.jpg",
+      "sku": "1852321",
+      "retailer": "West Elm",
+      "configuration": "Acorn finish, kiln-dried eucalyptus and engineered wood with acacia veneer, oil-rubbed bronze hardware, two storage cubbies within each door, stemware storage and seven-bottle rack.",
+      "dimensions": "32″ W × 19″ D × 36″ H.",
+      "priceEvidence": "US SKU-specific Acorn product page displays $899 for SKU 1852321. Product family spans two finishes and a different price range; this row uses the specific selected Acorn offer.",
+      "availability": "Delivery requires Dallas ZIP and retailer confirmation.",
+      "sources": [
+        "https://www.westelm.com/products/mid-century-bar-cabinet-small-h2253/?catalogId=71&cm_cat=Google&cm_ite=1852321&cm_pla=Furniture+%3E+Bar+Carts+%2B+Storage&cm_ven=PLA&region_id=669090&sku=1852321",
+        "https://www.westelm.com/products/mid-century-bar-cabinet-small-h2253/pip-print.html"
+      ],
+      "optional": "golfbar",
+      "category": "Furnishings",
+      "requiredForGolf": false,
+      "priceCheckedOn": "2026-12-05",
+      "note": "Keep cabinet doors closed during play and store breakables inside. Staged barware in retailer photograph is not included. Verify usable rear-wall length, door swings and anchoring per manufacturer. No plumbing or spanning counter included.",
+      "rendered": true,
+      "visualReference": true,
+      "product": "products/B04.jpg"
+    },
+    {
+      "room": "bonus",
+      "qty": 1,
+      "basis": "Retailer price",
+      "fitStatus": "Hold for measured protected rear-wall location, safe circulation and installation design",
+      "id": "B05",
+      "name": "Summit ASDS1523 shallow solid-door drinks refrigerator",
+      "unit": 1399,
+      "url": "https://www.ajmadison.com/cgi-bin/ajmadison/ASDS1523.html",
+      "productUrl": "https://drtr5fjqqz6ee.cloudfront.net/uploads/fsi/product_image/image/76241/ASDS1523_Front.jpg",
+      "sku": "ASDS1523",
+      "retailer": "AJ Madison",
+      "configuration": "1.72-cubic-foot all-refrigerator for chilled drinks, solid stainless steel reversible locking door, finished black cabinet, adjustable shelves, front-breathing, approved for freestanding or built-in placement.",
+      "dimensions": "14¾″ W × 17¾″ cabinet D × 32″ H. Handle projects to 19¾″ overall depth. Depth to front of open door at 90° is 31¼″.",
+      "priceEvidence": "AJ Madison lists stainless-steel ASDS1523 at $1,399.00; confirmed selected SKU and add-to-cart price, distinct from panel-ready ASDS1523IF.",
+      "availability": "AJ Madison identifies offer as in stock. Confirm Dallas delivery, freight and lead time before ordering.",
+      "sources": [
+        "https://www.ajmadison.com/cgi-bin/ajmadison/ASDS1523.html",
+        "https://www.summitappliance.com/catalog/model/ASDS1523",
+        "https://www.summitappliance.com/document/871?m=ASDS1523#page=10"
+      ],
+      "optional": "golfbar",
+      "category": "Furnishings",
+      "requiredForGolf": false,
+      "priceCheckedOn": "2026-12-05",
+      "note": "Keep separate from cabinet; front ventilation grille must remain clear. Door position/hinge direction and plug location must preserve adequate access while open. Solid door limits glass exposure; appliance still requires a protected location outside both swing paths, with breakable contents secured.",
+      "rendered": true,
+      "visualReference": true,
+      "product": "products/B05.jpg"
     }
   ],
   "taxRate": 0.0825,
@@ -3281,7 +3413,8 @@
     "cinema": false,
     "yoga": false,
     "windows": false,
-    "foyerconsole": false
+    "foyerconsole": false,
+    "golfbar": true
   },
   "notes": [
     "Furniture and equipment lines identify actual products, selected configurations, quantities, checked retailer prices and links. No purchases or vendor commitments have been made.",
@@ -3290,10 +3423,10 @@
     "Prices are a checked retail snapshot, not guaranteed checkout offers. Exact variants govern; disclosed sale prices may change. No assumed trade discounts. Stock, shipping, regional availability and return terms need confirmation before ordering.",
     "Remaining service lines are estimates, not vendor quotes: TV installation, delivery/receiving/assembly, optional hired design support, golf site survey and golf installation/protection. Window treatments remain a separate optional $40,000 estimate, unchecked.",
     "Tax uses an 8.25% planning rate on selected merchandise and taxable services, excluding paid design fees from this provisional tax base. Actual invoices govern. Contingency is 10% of selected pretax costs.",
-    "Existing-furniture moving/storage, renovations, appliances, landscaping, pool work and house-purchase costs are excluded. The first year of Trackman Home software is included in the selected equipment; its $700 annual renewal is outside the one-time purchase total.",
+    "Existing-furniture moving/storage, renovations, appliances other than the specified drinks fridge, landscaping, pool work and house-purchase costs are excluded. The first year of Trackman Home software is included in the selected equipment; its $700 annual renewal is outside the one-time purchase total.",
     "Retailer photos are the visual authority for models and finishes. AI room renderings approximate placement, scale and appearance. Room and furniture dimensions, delivery paths and clearances remain to be measured.",
     "The first-floor scan conflicts with MLS room dimensions, so both are preserved. Upstairs rooms are matched to the walkthrough by features; no measured upstairs floor plan was recovered. Bedroom 2 versus 3 dimensions remain unresolved.",
-    "Golf and projector equipment are fully specified as a selectable cost scenario but on hold for measured installer approval. The nominal 17-ft flex length is below the selected dealer’s 18-ft minimum. Jessica’s office stays proposed in Bedroom 4.",
+    "Fixed golf equipment is a conditional purchase scenario with 3-wood as the desired longest club, driver optional. Eighteen feet is not a universal minimum. The selected fixed enclosure has 17-ft room guidance; actual dual-handed swings, ceiling tracking, independent glass protection and circulation remain unverified. The $6,000 installation reserve is unquoted and can be exceeded. Jessica’s office stays proposed in Bedroom 4.",
     "Every purchase can be selected separately. Fixed room renderings do not redraw when boxes change. Copy link to my choices shares the exact selected IDs; it uses current catalog prices, not an immutable historical quote.",
     "Additional furniture that is not visible in a room rendering appears on the actual-product board. Pads, inserts, sheets and other components are separately priced; unchecking a parent initially removes its linked components unless individually overridden."
   ],
@@ -3325,7 +3458,8 @@
     }
   ],
   "nextDecisions": [
-    "Measure upstairs bonus depth/width and ceiling across both offset tee/swing paths; obtain installer design before ordering any golf hardware.",
+    "Measure the bonus bay and ceiling from finished mat height, test each right-/left-handed player with their actual 3-wood, and obtain a complete installer design including independent window protection, tees, ceiling devices, landing turf and clear entry before ordering.",
+    "Measure the rear return for the 46¾-inch bar/fridge pair, fridge/cabinet door openings and swing clearance. Resolve a separate dry, ventilated PC service location and protected wiring.",
     "Confirm Bedroom 2 and Bedroom 3 main wall spans and dormer recesses; verify Bedroom 4 as the likely 14 × 13-ft office.",
     "Measure the game-room circulation path and usable toy-storage walls. Separately measure Elliott’s bedroom walls and count oversized stuffies before confirming both KALLAX units.",
     "Review exact retailer product cards, room by room. Check or uncheck pieces, then copy a choices link for Jessica/family.",
@@ -3336,7 +3470,7 @@
     "hosting": "GitHub Pages",
     "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/"
   },
-  "catalogVersion": "selected-products-3",
+  "catalogVersion": "selected-products-4",
   "selectionSchemaVersion": 2,
   "optionGroups": [
     {
@@ -3347,12 +3481,17 @@
     {
       "id": "golf",
       "name": "Golf / projector components",
-      "note": "Specific equipment + survey/install estimates · room fit unresolved"
+      "note": "Fixed enclosure, overhead DUO, PC/projector + unquoted installation/survey reserves · custom fit unresolved"
+    },
+    {
+      "id": "golfbar",
+      "name": "Compact golf-room dry bar + drinks fridge",
+      "note": "$2,298 in separate products · shown and included by default · measured placement pending"
     },
     {
       "id": "cinema",
       "name": "Movable movie seating / rug",
-      "note": "Separate from the golf equipment"
+      "note": "Separate alternate, unchecked; fixed golf concept has no sofa or stools"
     },
     {
       "id": "design",
@@ -3387,14 +3526,21 @@
     "room": "bonus",
     "handedness": "Right- and left-handed",
     "tallestPlayer": "Assumed 6 ft",
-    "note": "All equipment orders on hold. Nominal bonus 12 × 17 ft, selected dealer DUO minimum 18 ft depth / 9 ft 4 in height, manufacturer 18 ft recommended. Exact room/swing/clearance and protection design are unverified. Game room excluded because it is required circulation.",
-    "recurringCost": "Trackman Home renewal $700/year after included first year; not capitalized in the purchase budget."
+    "note": "All equipment orders remain on hold. Eighteen feet is not a universal minimum. SIGPRO’s selected fixed model recommends a 17-ft room, matching only the unverified listed depth; Trackman DUO and the complete window/ceiling/two-tee design still need installer approval. No 3-wood clearance or window protection is verified. The open game room is excluded because it is required circulation.",
+    "recurringCost": "Trackman Home renewal $700/year after included first year; not capitalized in the purchase budget.",
+    "longestDesiredClub": "3-wood",
+    "driverRequired": false,
+    "seating": "Fixed enclosure, minimal seating",
+    "windowProtectionVerified": false,
+    "windowProtection": "Independent, site-specific and unpriced until quoted. Require a full-aperture secondary impact barrier and/or an independently framed, padded guard engineered for repeated close-range golf-ball impacts from both tee positions. Secure to suitable structure, clear of glazing and cosmetic trim. Determine clear deflection distances, overlap and mounting, ball containment on sides and top, access for inspection and any required window function. A screen material impact rating, light-blocking backing, anti-shatter film, regular shade or the seller’s rebound advice does not establish glass protection for this installation. Further landing turf beyond the five-foot pad, any ceiling/fan work and window guard/anchorage must be separately identified in SG07 quote; no invented hardware price.",
+    "barPlacement": "46¾″ combined cabinet/appliance physical widths before clearance, plug, end gaps and cabinet-door swing. Cabinet has 36″ high top, refrigerator 32″ adjustable to 34″ per Summit. These are separate pieces. No continuous counter. If rear entry geometry or clear 3-wood swings do not accommodate both, choose one or relocate service outside the room.",
+    "computer": "The budget already includes the Trackman-compatible Windows PC and touchscreen with its wall mount. No full desk is needed. Keep the tower in a separate dry, ventilated, impact-protected service location. PC-tower support, extended cable runs or an outlet/ventilation change, if required, belong in the installer quote; do not charge another display bracket."
   },
   "dimensionAudit": {
     "property": "5945 Royal Crest Drive, Dallas, TX · 6,083 sq ft replacement home",
     "checked": "2026-12-05",
     "scope": "Complete room/space crosswalk for retained tour and actual first-floor SVG. Room dimensions in feet; all field-clear dimensions and ceiling heights unverified.",
-    "primaryConclusion": "The provisional 12 × 17-ft bonus/flex room has the largest listed area and longest listed span of the three available candidates. Moving Jessica’s office might free a room with different ceiling or window constraints, but no listed upstairs bedroom provides an 18-ft straight bay. Keep the current proposed assignments until measured.",
+    "primaryConclusion": "The provisional 12 × 17-ft flex room is still the longest listed available candidate. Eighteen feet is not a universal golf minimum. The selected fixed SIGPRO model recommends a 17-ft room, but this does not verify the full DUO / glass-protection / both-handed 3-wood installation. Keep current room assignments until measured; no bedroom swap creates more listed straight length.",
     "identityResolution": {
       "topic": "Which room is 16 × 12?",
       "strongestEvidence": "Feature triangulation supports Bedroom 4 as probably the 14×13 without a listed built-in. The 16×12 is more likely among the two bench rooms. Each of the other two rows has a built-in, walk-in closet and ensuite, without tub/shower labels.",
@@ -3418,10 +3564,10 @@
     ],
     "roomComparison": {
       "nominalArea": "12×17=204 ft², 16×12=192 ft², 14×13=182 ft². Neither floor area nor diagonal measures a playable bay.",
-      "nominalDepthShortfallVsDealer": "Best-case contiguous straight axes before deductions: 17/16/14 ft, respectively 1/2/4 ft below dealer’s 18-ft screen. These are not certified physical upper bounds. Approximate MLS reporting and odd recesses require field measurement.",
-      "behindTeeIllustration": "If the selected screen has a full 18-in wall gap and tee is 8 ft 6 in from it, each tee falls 10 ft from the screen-side wall. Nominal straight depth 17, 16 or 14 ft then leaves 7, 6 or 4 ft to the opposite wall, before baseboards, doors, furniture or padding. These remainders are not safe-swing thresholds and do not override the dealer’s 18-ft room minimum.",
-      "height": "Dealer lists ≥9′4″. Measure floor-to-ceiling from finished mat height across both offset tee/swing paths, not just at the highest point. Confirm structure/mount range, fan and access.",
-      "priority": "Measure flex first (only 1 ft shy on nominal dimension), then Bedroom 4 for an unobstructed-looking alternative, then the more visibly constrained dormer bedroom. Office can remain where proposed unless a verified, materially better setup emerges."
+      "nominalDepthShortfallVsDealer": "Available listed axes are 17 / 16 / 14 ft. Against this selected fixed model’s 17-ft room guidance, those are nominally equal / 1 ft short / 3 ft short, before any custom constraints. The dealer DUO build separately lists 18 ft; an approved custom implementation is required for a shorter room. No universal 18-ft cutoff is used.",
+      "behindTeeIllustration": "The selected SIGPRO model has published room guidance of 11′6″ W × 17′ D × 9′ H. Its maker advises standing 10–12 ft from the screen and allowing 12–16 inches behind the screen. In a truly clear 17-ft bay, those figures leave approximately 3′8″–6 ft behind the golfer reference plane before any extra guard depth, furniture or trim. This arithmetic does not establish ball position, either 3-wood swing, or a complete approved installation.",
+      "height": "Selected enclosure’s room guidance is 9 ft high; DUO dealer implementation lists 9 ft 4 in. Those do not establish sensor mounting or either golfer’s 3-wood clearance. Measure from finished mat height throughout both swing paths, under slopes, fan, lights and grilles.",
+      "priority": "Measure the separate flex room first, then Bedroom 4 if its ceiling is materially better, then the dormer bedroom. A 3-wood is only modestly shorter than many drivers: do not infer its clearance from omitting driver."
     },
     "dimensionSources": [
       {
@@ -3522,6 +3668,26 @@
         "title": "Selected HomeCourse screen requirements",
         "url": "https://homecoursegolf.com/resources/",
         "verified": "Maker recommends screen 18″ from wall, says at least 10′6″ width with Pro-Arms fully extended and housing no more than 8′ above floor. Screen-mount height is independent of required tracker height."
+      },
+      {
+        "title": "Fixed SIGPRO model / protection guidance",
+        "url": "https://support.shopindoorgolf.com/en-US/sigpro-simulator-enclosure-dimensions-and-space-requirements-1135673",
+        "verified": "Exact fixed commercial 10 ft 5 in wide model and 11 ft 6 in × 17 ft × 9 ft room guidance."
+      },
+      {
+        "title": "Fixed SIGPRO model / protection guidance",
+        "url": "https://support.shopindoorgolf.com/en-US/how-to-clean-and-prevent-dirty-golf-simulator-screens-1125438",
+        "verified": "SIGPRO golfer-to-screen 10–12 ft bounce-back guidance."
+      },
+      {
+        "title": "Fixed SIGPRO model / protection guidance",
+        "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-wrinkles-in-your-impact-screen-1125434",
+        "verified": "12–16 in wall-to-screen airspace for impact absorption."
+      },
+      {
+        "title": "Fixed SIGPRO model / protection guidance",
+        "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-excess-ball-bounce-back-in-my-golf-simulator-1126520",
+        "verified": "Additional archery netting/backing layers may attenuate rebound. Does not certify window protection."
       }
     ],
     "rooms": [
@@ -4271,13 +4437,13 @@
             182,
             192
           ],
-          "dealerStraightDepthDeficitFt": [
-            2,
-            4
-          ],
           "ceiling": "Center and slopes visible; unobstructed full-height width, fan clearance and flat span unknown.",
           "surveyPriority": 3,
-          "officeImplication": "Desk use compatible in principle with a window recess. Substituting this room for golf loses listed depth and the dormer reduces usable overhead width."
+          "officeImplication": "Desk use compatible in principle with a window recess. Substituting this room for golf loses listed depth and the dormer reduces usable overhead width.",
+          "historicalDealerDepthDeficitFt": [
+            2,
+            4
+          ]
         },
         "bestView": {
           "seconds": 836,
@@ -4355,13 +4521,13 @@
             182,
             192
           ],
-          "dealerStraightDepthDeficitFt": [
-            2,
-            4
-          ],
           "ceiling": "White suspended fan and shallow upper angled plane visible in HD. Measure full swing-height width across both offset tee positions; the flat-looking center is insufficient.",
           "surveyPriority": 2,
-          "officeImplication": "Could offer a cleaner ceiling or a wider swing cross-section than the dormer room, but longest published bedroom has only 16′. No reason to move the office now."
+          "officeImplication": "Could offer a cleaner ceiling or a wider swing cross-section than the dormer room, but longest published bedroom has only 16′. No reason to move the office now.",
+          "historicalDealerDepthDeficitFt": [
+            2,
+            4
+          ]
         },
         "bestView": {
           "seconds": 888,
@@ -4464,12 +4630,12 @@
           "boxAreaSqFt": [
             204
           ],
-          "dealerStraightDepthDeficitFt": [
-            1
-          ],
           "ceiling": "Central region looks flat in this view. End glass and hanging fan matter. Grille, joists, all soffits and overhead clear height remain to measure. HD also shows an offset entry return: do not add hallway length to the clear bay.",
           "surveyPriority": 1,
-          "officeImplication": "Largest listed area and longest potential straight run of these three. Measure first. If measured 17′ is accurate, a complete bay under this dealer specification is not supported."
+          "officeImplication": "Longest listed candidate. This fixed enclosure’s room guide names 17 ft; the unverified listing merely matches that recommendation, with no margin. Both-handed 3-wood swings, custom window protection and compatible overhead tracking remain unresolved.",
+          "historicalDealerDepthDeficitFt": [
+            1
+          ]
         },
         "bestView": {
           "seconds": 961,
@@ -4846,5 +5012,69 @@
         "result": "Passes as a furnishing concept from this angle. The green-wall junction, pendant, vent, two-riser opening, deep hall/door and separate far-right opening retain their source positions. TV/storage occupy the green wall. Visible access routes stay clear. Real furniture and walking clearances still require field measurement."
       }
     }
-  }
+  },
+  "retiredItems": [
+    {
+      "id": "SG03",
+      "room": "bonus",
+      "name": "HomeCourse ProScreen 180 with landing pad turf",
+      "qty": 1,
+      "unit": 2198.99,
+      "low": 4000,
+      "high": 10000,
+      "category": "Specialty",
+      "basis": "Retailer price",
+      "rendered": false,
+      "optional": "golf",
+      "requiredForGolf": true,
+      "note": "Installer must map the deployed wings and both off-center tee trajectories, screen width, extra netting, rebound, window coverage, ceiling drops and anchorage. Keep wings protective during golf. Recheck stock: selected dealer bundle is marked in stock, while manufacturer store flags its base screen out of stock.",
+      "visualReference": true,
+      "url": "https://shopindoorgolf.com/products/homecourse-pro-golf-simulator-screen?variant=6216005681184",
+      "productUrl": "https://shopindoorgolf.com/cdn/shop/products/homecoursescreensideangle.jpg?v=1701292270&width=1600",
+      "configuration": "Motorized retractable ballistic screen with Pro-Arms, ceiling mount, remote, charger and reach pole. Selected dealer bundle includes landing-pad turf.",
+      "dimensions": "Manufacturer lists the central screen at 8′ × 8′. FAQ lists 10′6″ minimum width with arms extended, recommended 18″ wall setback and screen housing at or below 8′.",
+      "retailer": "The Indoor Golf Shop",
+      "priceEvidence": "The Indoor Golf Shop lists HomeCourse ProScreen 180 with landing pad turf at USD 2,198.99 for one selected unit or set.",
+      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
+      "sku": "HC-PS180-LPT",
+      "fitStatus": "Hold for measured room / installer design",
+      "priceCheckedOn": "2026-12-05",
+      "product": "products/SG03.jpg",
+      "retirementReason": "Prior retractable-screen scenario; superseded by the separately identified fixed enclosure. Not selected, purchasable or counted in this catalog."
+    },
+    {
+      "id": "SG03N",
+      "qty": 1,
+      "unit": 199.0,
+      "basis": "Retailer price",
+      "rendered": false,
+      "room": "bonus",
+      "optional": "golf",
+      "category": "Specialty equipment",
+      "name": "HomeCourse supplementary side nets with four sandbags",
+      "url": "https://allbgt.com/products/golf-side-netting?variant=44031746310198",
+      "productUrl": "https://allbgt.com/cdn/shop/files/homecourse-side-netting-7635158.jpg?v=1765782710",
+      "configuration": "One set contains left and right supplemental side nets and four ballast bags.",
+      "dimensions": "Deployed side coverage and ballast positions require installer measurements.",
+      "retailer": "ALLBGT",
+      "priceEvidence": "ALLBGT lists HomeCourse supplementary side nets with four sandbags at USD 199.00 for one selected unit or set.",
+      "availability": "Retailer offer marked in stock. Confirm Dallas delivery, lead time and installer sign-off.",
+      "sku": "86880900035",
+      "fitStatus": "Hold for measured room / installer design",
+      "note": "Hold until the installer confirms coverage from both tees. Manufacturer store marks this accessory out of stock although the retailer offer shows stock. Confirm fulfillment and ballast fill. Site-specific wall, glass and overhead protection remain in SG07 scope.",
+      "priceCheckedOn": "2026-12-05",
+      "product": "products/SG03N.jpg",
+      "requiredForGolf": true,
+      "retirementReason": "Prior retractable-screen scenario; superseded by the separately identified fixed enclosure. Not selected, purchasable or counted in this catalog."
+    }
+  ],
+  "catalogAddedIds": [
+    "FG01",
+    "FG02",
+    "FG03",
+    "FG04",
+    "FG05",
+    "B04",
+    "B05"
+  ]
 }
