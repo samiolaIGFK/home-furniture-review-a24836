@@ -901,13 +901,15 @@
       "basis": "Retailer price",
       "rendered": true,
       "url": "https://www.article.com/product/24359/nosh-dining-chair-walnut-and-hemlock-green",
-      "note": "Budget ten individual chairs (five pairs), with eight shown around the table and two stored. Checkout pair count must be five, not ten.",
+      "note": "Ten chairs (five pairs) remain budgeted once: eight at the dining table and two can serve the golf-room chair study between larger family dinners. Two shown in the golf room are part of this ten, not an additional pair. Checking this line includes all ten.",
       "product": "products/D02.jpg",
-      "configuration": "Walnut / Hemlock Green · SKU24359 · sold in pairs",
+      "configuration": "Walnut / Hemlock Green · SKU22219 · sold in pairs; price per chair.",
       "retailer": "Article",
       "priceEvidence": "Selected Walnut / Hemlock Green page: $149 per chair.",
       "priceCheckedOn": "2026-12-05",
-      "availability": "Listed for sale; delivery date and Dallas inventory require retailer confirmation."
+      "availability": "Listed for sale; delivery date and Dallas inventory require retailer confirmation.",
+      "sku": "SKU22219",
+      "dimensions": "20″ W × 21″ D × 31″ H each; 19″ seat height."
     },
     {
       "id": "D03",
@@ -1704,11 +1706,13 @@
       "optional": "craft",
       "url": "https://www.article.com/product/24359/nosh-dining-chair-walnut-and-hemlock-green",
       "product": "products/R04.jpg",
-      "configuration": "Walnut / Hemlock Green · SKU24359 · sold in pairs",
+      "configuration": "Walnut / Hemlock Green · SKU22219 · sold in pairs; price per chair.",
       "retailer": "Article",
       "priceEvidence": "Selected Walnut / Hemlock Green page: $149 per chair.",
       "priceCheckedOn": "2026-12-05",
-      "availability": "Listed for sale; delivery date and Dallas inventory require retailer confirmation."
+      "availability": "Listed for sale; delivery date and Dallas inventory require retailer confirmation.",
+      "sku": "SKU22219",
+      "dimensions": "20″ W × 21″ D × 31″ H each; 19″ seat height."
     },
     {
       "id": "R05",
@@ -3400,6 +3404,54 @@
       "rendered": true,
       "visualReference": true,
       "product": "products/B05.jpg"
+    },
+    {
+      "name": "Popgrain live-edge freestanding counter table",
+      "id": "B06",
+      "qty": 1,
+      "unit": 389,
+      "sku": "PO-Single-481836",
+      "retailer": "Popgrain",
+      "configuration": "Single-live-edge solid kiln-dried wood top, matte oil finish, matte-black powder-coated rectangular steel legs; 36″ counter-height SKU. Species and color tone of each slab unverified; do not promise walnut.",
+      "dimensions": "48″W × 18″D × 36″H; approximately two-inch-thick top.",
+      "url": "https://popgrain.com/products/live-edge-bar-table-solid-wood-counter-height-bar-height-table?variant=48219773599898",
+      "productUrl": "https://cdn.shopify.com/s/files/1/0699/3343/2986/files/Live_Edge_Bar_Table_11.webp?v=1781095939",
+      "priceEvidence": "Selected variant in manufacturer HTML/offer and .js, sku PO-Single-481836, USD $389.00. Merchant provides a collection reference image; photographed slab size is unconfirmed.",
+      "availability": "Orderable direct; confirm manufacturing/dispatch and exact delivery to Dallas before commitment.",
+      "basis": "Retailer price",
+      "room": "bonus",
+      "category": "Furnishings",
+      "optional": "golfcounter",
+      "rendered": true,
+      "visualReference": true,
+      "priceCheckedOn": "2026-12-05",
+      "fitStatus": "Alternative only; occupied seating, entry access and both 3-wood swings remain unverified",
+      "note": "Alternative B replaces B04, not an addition to that cabinet. Use the counter-option button to apply a coherent furniture selection. The rendering does not prove seated pull-out, end access or a protected spectator zone. No table is an impact guard.",
+      "product": "products/B06.jpg"
+    },
+    {
+      "name": "Article Alta swivel counter stool, walnut and Camellia Gray",
+      "id": "B07",
+      "qty": 2,
+      "unit": 329,
+      "sku": "SKU24859",
+      "retailer": "Article",
+      "configuration": "Solid walnut legs, upholstered padded seat and back, 360-degree swivel, counter height.",
+      "dimensions": "20½″W × 19½″D × 36″H each; seat 26″H and 16″D, weight 22½ lb.",
+      "url": "https://www.article.com/product/24859/alta-swivel-counter-stool-walnut-and-camellia-gray",
+      "productUrl": "https://cdn-images.article.com/products/SKU24859/2890x1500/image157113.jpg?fit=max&w=1000",
+      "priceEvidence": "US PDP shows $329 in USD for Camellia Gray and SKU24859. Two stools total $658.",
+      "availability": "Add to Cart displayed; local stock and delivery depend on Dallas address.",
+      "basis": "Retailer price",
+      "room": "bonus",
+      "category": "Furnishings",
+      "optional": "golfcounter",
+      "rendered": true,
+      "visualReference": true,
+      "priceCheckedOn": "2026-12-05",
+      "fitStatus": "Alternative only; occupied seating, entry access and both 3-wood swings remain unverified",
+      "note": "Alternative B replaces B04, not an addition to that cabinet. Use the counter-option button to apply a coherent furniture selection. The rendering does not prove seated pull-out, end access or a protected spectator zone. No table is an impact guard.",
+      "product": "products/B07.jpg"
     }
   ],
   "taxRate": 0.0825,
@@ -3414,7 +3466,8 @@
     "yoga": false,
     "windows": false,
     "foyerconsole": false,
-    "golfbar": true
+    "golfbar": true,
+    "golfcounter": false
   },
   "notes": [
     "Furniture and equipment lines identify actual products, selected configurations, quantities, checked retailer prices and links. No purchases or vendor commitments have been made.",
@@ -3428,7 +3481,8 @@
     "The first-floor scan conflicts with MLS room dimensions, so both are preserved. Upstairs rooms are matched to the walkthrough by features; no measured upstairs floor plan was recovered. Bedroom 2 versus 3 dimensions remain unresolved.",
     "Fixed golf equipment is a conditional purchase scenario with 3-wood as the desired longest club, driver optional. Eighteen feet is not a universal minimum. The selected fixed enclosure has 17-ft room guidance; actual dual-handed swings, ceiling tracking, independent glass protection and circulation remain unverified. The $6,000 installation reserve is unquoted and can be exceeded. Jessica’s office stays proposed in Bedroom 4.",
     "Every purchase can be selected separately. Fixed room renderings do not redraw when boxes change. Copy link to my choices shares the exact selected IDs; it uses current catalog prices, not an immutable historical quote.",
-    "Additional furniture that is not visible in a room rendering appears on the actual-product board. Pads, inserts, sheets and other components are separately priced; unchecking a parent initially removes its linked components unless individually overridden."
+    "Additional furniture that is not visible in a room rendering appears on the actual-product board. Pads, inserts, sheets and other components are separately priced; unchecking a parent initially removes its linked components unless individually overridden.",
+    "Golf seating studies are alternatives. Two Nosh chairs in A come from the ten-chair D02 line and are counted once. Counter/stools B06/B07 start unchecked and replace B04 if applied. If B04 and B06/B07 are checked together, the budget counts both purchases and flags the incompatible room proposals. No spectator position is approved during golf."
   ],
   "alternates": [
     {
@@ -3459,6 +3513,7 @@
   ],
   "nextDecisions": [
     "Measure the bonus bay and ceiling from finished mat height, test each right-/left-handed player with their actual 3-wood, and obtain a complete installer design including independent window protection, tees, ceiling devices, landing turf and clear entry before ordering.",
+    "Compare seating A/B in the golf room. Tape each option with both spectators seated, test how they enter/exit, then verify both actual 3-wood swings and containment. The counter’s entry conflict may rule it out.",
     "Measure the rear return for the 46¾-inch bar/fridge pair, fridge/cabinet door openings and swing clearance. Resolve a separate dry, ventilated PC service location and protected wiring.",
     "Confirm Bedroom 2 and Bedroom 3 main wall spans and dormer recesses; verify Bedroom 4 as the likely 14 × 13-ft office.",
     "Measure the game-room circulation path and usable toy-storage walls. Separately measure Elliott’s bedroom walls and count oversized stuffies before confirming both KALLAX units.",
@@ -3470,7 +3525,7 @@
     "hosting": "GitHub Pages",
     "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/"
   },
-  "catalogVersion": "selected-products-4",
+  "catalogVersion": "selected-products-5",
   "selectionSchemaVersion": 2,
   "optionGroups": [
     {
@@ -3487,6 +3542,11 @@
       "id": "golfbar",
       "name": "Compact golf-room dry bar + drinks fridge",
       "note": "$2,298 in separate products · shown and included by default · measured placement pending"
+    },
+    {
+      "id": "golfcounter",
+      "name": "Alternative B · counter + two swivel stools",
+      "note": "$1,047 before tax · unchecked · replaces $899 B04 cabinet; use the room comparison button"
     },
     {
       "id": "cinema",
@@ -3534,7 +3594,8 @@
     "windowProtectionVerified": false,
     "windowProtection": "Independent, site-specific and unpriced until quoted. Require a full-aperture secondary impact barrier and/or an independently framed, padded guard engineered for repeated close-range golf-ball impacts from both tee positions. Secure to suitable structure, clear of glazing and cosmetic trim. Determine clear deflection distances, overlap and mounting, ball containment on sides and top, access for inspection and any required window function. A screen material impact rating, light-blocking backing, anti-shatter film, regular shade or the seller’s rebound advice does not establish glass protection for this installation. Further landing turf beyond the five-foot pad, any ceiling/fan work and window guard/anchorage must be separately identified in SG07 quote; no invented hardware price.",
     "barPlacement": "46¾″ combined cabinet/appliance physical widths before clearance, plug, end gaps and cabinet-door swing. Cabinet has 36″ high top, refrigerator 32″ adjustable to 34″ per Summit. These are separate pieces. No continuous counter. If rear entry geometry or clear 3-wood swings do not accommodate both, choose one or relocate service outside the room.",
-    "computer": "The budget already includes the Trackman-compatible Windows PC and touchscreen with its wall mount. No full desk is needed. Keep the tower in a separate dry, ventilated, impact-protected service location. PC-tower support, extended cable runs or an outlet/ventilation change, if required, belong in the installer quote; do not charge another display bracket."
+    "computer": "The budget already includes the Trackman-compatible Windows PC and touchscreen with its wall mount. No full desk is needed. Keep the tower in a separate dry, ventilated, impact-protected service location. PC-tower support, extended cable runs or an outlet/ventilation change, if required, belong in the installer quote; do not charge another display bracket.",
+    "spectators": "User wants seating for movies and watching live golf. No occupied spectator zone is verified. The two-chair and counter studies are cost/layout candidates only. Test seated bodies, legs, swivel, exit paths, both handed 3-wood swings and containment before live spectators use the room."
   },
   "dimensionAudit": {
     "property": "5945 Royal Crest Drive, Dallas, TX · 6,083 sq ft replacement home",
@@ -5069,12 +5130,163 @@
     }
   ],
   "catalogAddedIds": [
-    "FG01",
-    "FG02",
-    "FG03",
-    "FG04",
-    "FG05",
-    "B04",
-    "B05"
-  ]
+    "B06",
+    "B07"
+  ],
+  "catalogIntroductions": [
+    {
+      "version": 4,
+      "ids": [
+        "FG01",
+        "FG02",
+        "FG03",
+        "FG04",
+        "FG05",
+        "B04",
+        "B05"
+      ]
+    },
+    {
+      "version": 5,
+      "ids": [
+        "B06",
+        "B07"
+      ]
+    }
+  ],
+  "golfSeating": {
+    "title": "Compare seating for watching golf and movies",
+    "common": "Both studies use the actual 16:07 reverse view, looking toward the rear return; the golf screen is behind the camera. They remove the B04 cabinet and keep the B05 solid-door fridge and SG06T display. Neither proves a safe occupied position during live golf. Both seated people, swivel/pull-out, end access, the open route, door/fridge operation and both actual 3-wood swings need a measured integrated design. Until approved, keep spectators outside the room during swings.",
+    "defaultUnchanged": "Viewing these studies does not change purchases. The original cabinet/fridge budget remains the default until you apply A or B. Buttons change seating/drinks furniture only; equipment and other rooms stay as checked, except the disclosed D02 ten-chair dependency in A.",
+    "options": [
+      {
+        "id": "chairs",
+        "title": "A · Two compact upholstered chairs",
+        "image": "bonus-seating-chairs.jpg",
+        "products": [
+          "D02",
+          "B05",
+          "SG06T"
+        ],
+        "description": "Two Article Nosh chairs face the screen, with the drinks fridge at left. These are two of the ten already budgeted for dining: eight downstairs, two upstairs between large dinners. Upright dining comfort; not lounge chairs.",
+        "priceNote": "$149 per chair / $298 for the pair, already counted in D02. No extra chair purchase. Retain the $1,399 fridge; omit the $899 B04 cabinet. If D02 was excluded, applying A includes its complete ten-chair line.",
+        "width": "54¾ inches of chair/fridge body widths before gaps, elbows and clear entry. Each chair body is 20 × 21 inches.",
+        "occupied": "For the depth worksheet, test a 36-inch occupied envelope (21-inch chair plus an illustrative 15 inches for legs). This is an assumption to replace with an actual seated tape-out; it is not a clearance standard.",
+        "tradeoff": "Best first layout to measure: shallower furniture and easier to move. Upright seating offers less movie comfort than a sofa. Seated feet and bodies remain part of the clearance test.",
+        "tags": [
+          [
+            "B05",
+            14,
+            67,
+            "B05 · $1,399"
+          ],
+          [
+            "D02",
+            38,
+            70,
+            "D02 · $149 each · already counted"
+          ],
+          [
+            "SG06T",
+            14,
+            36,
+            "SG06T · $500 · already budgeted"
+          ]
+        ],
+        "set": {
+          "B04": false,
+          "B05": true,
+          "B06": false,
+          "B07": false,
+          "D02": true,
+          "B01": false,
+          "B02": false,
+          "B03": false,
+          "B03P": false
+        }
+      },
+      {
+        "id": "counter",
+        "title": "B · Counter + two padded swivel stools",
+        "image": "bonus-seating-counter.jpg",
+        "products": [
+          "B06",
+          "B07",
+          "B05",
+          "SG06T"
+        ],
+        "description": "A 48 × 18 × 36-inch live-edge counter with two Article Alta stools. Occupants face the screen across the counter, so the stools sit between the counter and rear wall. The counter floats into the room.",
+        "priceNote": "Counter $389 + two stools at $329 = $1,047. Retain the $1,399 fridge. These replace the $899 B04 cabinet: $148 more furniture than the original bar proposal, before tax/contingency.",
+        "width": "62¾ inches of counter/fridge widths before gaps, table-leg clearance, swivel and end access. Each stool body is 20½ × 19½ inches; seat 26 inches high.",
+        "occupied": "Test roughly 40–50 inches or more of total occupied depth; the worksheet starts at 50 inches. An 18-inch top is not the occupied footprint. End entry and standing/pull-out need separate checks.",
+        "tradeoff": "Space-hungry candidate. The pictured right corner projects toward the entry and the fridge restricts access at the left. Empty tucked stools do not establish room for two riders to enter, turn or exit. Move or reject this layout if those conflicts survive measurement; the counter provides no impact protection.",
+        "tags": [
+          [
+            "B05",
+            14,
+            68,
+            "B05 · $1,399"
+          ],
+          [
+            "B06",
+            41,
+            56,
+            "B06 · $389"
+          ],
+          [
+            "B07",
+            40,
+            76,
+            "B07 · $329 each × 2"
+          ],
+          [
+            "SG06T",
+            14,
+            36,
+            "SG06T · $500 · already budgeted"
+          ]
+        ],
+        "set": {
+          "B04": false,
+          "B05": true,
+          "B06": true,
+          "B07": true,
+          "B01": false,
+          "B02": false,
+          "B03": false,
+          "B03P": false
+        }
+      }
+    ],
+    "worksheet": {
+      "roomDepthFt": 17,
+      "screenSetbackIn": 16,
+      "screenToGolferFt": 11,
+      "chairEnvelopeIn": 36,
+      "counterEnvelopeIn": 50
+    },
+    "worksheetNote": "Depth-only arithmetic using the unverified 17-ft MLS length. Setback is from the window-end wall to the screen, including any additional guard assembly; 16 inches is only an illustrative starting input. Confirm the required gap from the nearest backing/guard and its own depth. The golfer line is a reference plane, not a ball position or swing envelope. Positive numbers do not establish safe occupied seating. Full room width, both swings, rebound containment and protected access are outside this worksheet.",
+    "sources": [
+      {
+        "url": "https://www.article.com/product/24359/nosh-dining-chair-walnut-and-hemlock-green",
+        "label": "Nosh chair dimensions, $149 each, pairs"
+      },
+      {
+        "url": "https://popgrain.com/products/live-edge-bar-table-solid-wood-counter-height-bar-height-table?variant=48219773599898",
+        "label": "Exact 48 × 18 × 36-inch counter variant, $389"
+      },
+      {
+        "url": "https://www.article.com/product/24859/alta-swivel-counter-stool-walnut-and-camellia-gray",
+        "label": "Alta swivel stool dimensions and $329 price"
+      },
+      {
+        "url": "https://support.shopindoorgolf.com/en-US/how-to-clean-and-prevent-dirty-golf-simulator-screens-1125438",
+        "label": "SIGPRO golfer-distance guidance"
+      },
+      {
+        "url": "https://support.shopindoorgolf.com/en-US/how-to-prevent-wrinkles-in-your-impact-screen-1125434",
+        "label": "SIGPRO rear-screen spacing"
+      }
+    ]
+  }
 }

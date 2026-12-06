@@ -1,5 +1,5 @@
 ROYAL CREST FAMILY FURNITURE PLAN — SELECTED PRODUCTS
-Updated 2026-12-05. Operative catalog: selected-products-4.
+Updated 2026-12-05. Operative catalog: selected-products-5.
 
 Family viewing link:
 https://samiolaigfk.github.io/home-furniture-review-a24836/
@@ -15,7 +15,7 @@ The original retractable SG03/SG03N records are retired, preserved in retiredIte
 and Git history; those IDs cannot silently select a different fixed product.
 
 CURRENT SUGGESTED PLAN
-117 purchase lines: 111 retailer-priced products and six service/window estimates.
+119 purchase lines: 113 retailer-priced products and six service/window estimates.
 Selected: 99 lines, $113,819.71 pretax = $82,819.71 products + $31,000 estimates.
 Tax model: $8,400.13; contingency: $11,381.97 (10% of selected pretax).
 Whole-house selected total: $133,601.81 including modeled tax/contingency.
@@ -64,6 +64,23 @@ consume further depth. DUO's dealer configuration separately lists 18 ft and
 needs approval for a shorter custom implementation. No primary source approves
 this exact DUO / SIGPRO / glass-room combination. All equipment orders remain
 on hold for a measured integrated design and both actual 3-wood swings.
+
+SEATING COMPARISON — ?room=bonus&section=seating
+Two actual-room views now compare watching golf and movies. Neither establishes
+safe occupied spectator seating during swings. Both remove the B04 cabinet.
+A: two 20 x 21-inch Article Nosh chairs borrowed from D02's ten, counted once;
+retain fridge. Default whole-house scenario if applied: $132,538.74 incl. modeled
+tax/contingency, a $899 pretax reduction from removing the cabinet.
+B: Popgrain 48 x 18 x 36-inch counter $389 + two Article Alta swivel stools
+at $329 each. Retain fridge, remove cabinet. Default scenario if applied:
+$133,776.82 incl. tax/contingency; $148 more furniture pretax than the cabinet.
+The pictured counter projects toward the entry; the fridge limits the opposite
+end. Empty tucked stools do not prove access, turn/pull-out or occupied fit.
+The adjustable depth worksheet uses unmeasured assumptions, not a floor plan
+or swing-clearance result. It includes occupied seating depth, not just a top.
+Use A/B buttons change furniture selections. Viewing alternatives alone leaves
+the original default budget unchanged. If cabinet and counter are both checked,
+the app warns and counts both. New counter products start unchecked.
 
 OTHER ROOM VISUALS / DIMENSIONS
 Stuffies and two KALLAX units/eight bins belong in Elliott's bedroom.
