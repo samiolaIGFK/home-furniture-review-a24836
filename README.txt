@@ -1,5 +1,5 @@
 ROYAL CREST FAMILY FURNITURE PLAN — SELECTED PRODUCTS
-Updated 2026-12-05. Operative catalog: selected-products-5.
+Updated 2026-12-05. Operative catalog: selected-products-6.
 
 Family viewing link:
 https://samiolaigfk.github.io/home-furniture-review-a24836/
@@ -71,16 +71,18 @@ safe occupied spectator seating during swings. Both remove the B04 cabinet.
 A: two 20 x 21-inch Article Nosh chairs borrowed from D02's ten, counted once;
 retain fridge. Default whole-house scenario if applied: $132,538.74 incl. modeled
 tax/contingency, a $899 pretax reduction from removing the cabinet.
-B: Popgrain 48 x 18 x 36-inch counter $389 + two Article Alta swivel stools
-at $329 each. Retain fridge, remove cabinet. Default scenario if applied:
-$133,776.82 incl. tax/contingency; $148 more furniture pretax than the cabinet.
-The pictured counter projects toward the entry; the fridge limits the opposite
-end. Empty tucked stools do not prove access, turn/pull-out or occupied fit.
-The adjustable depth worksheet uses unmeasured assumptions, not a floor plan
-or swing-clearance result. It includes occupied seating depth, not just a top.
+B: Same two Article Alta swivel seats at $329 each, plus one Kate and Laurel
+Engles 14-inch white marble / gold adjustable drinks table, $179.99. Furniture
+subtotal $837.99, fridge retained, cabinet omitted. Whole-house scenario:
+$133,529.66 incl. modeled tax/contingency. $61.01 less furniture pretax than the
+original cabinet proposal; $209.01 less than the superseded rectangular counter.
+The top is set at 29.75 inches, 3.75 inches above the 26-inch seat cushions.
+Removing the front counter reduces depth but the bodies in a row total69.75
+inches before gaps/rotation/entry. The 36-inch occupied-depth worksheet input
+is a test assumption, not a measured fit or swing clearance.
 Use A/B buttons change furniture selections. Viewing alternatives alone leaves
-the original default budget unchanged. If cabinet and counter are both checked,
-the app warns and counts both. New counter products start unchecked.
+the original default budget unchanged. If cabinet and swivel/table alternatives are both checked,
+the app warns and counts both. The long B06 counter is retired; new B08 table starts unchecked in prior choices.
 
 OTHER ROOM VISUALS / DIMENSIONS
 Stuffies and two KALLAX units/eight bins belong in Elliott's bedroom.

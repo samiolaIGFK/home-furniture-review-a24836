@@ -2,14 +2,14 @@
   "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/",
   "audience": "Anyone with link, view-only baseline; no sign-in",
   "repository": "https://github.com/samiolaIGFK/home-furniture-review-a24836",
-  "catalog_version": "selected-products-5",
+  "catalog_version": "selected-products-6",
   "purchase_line_count": 119,
   "retailer_priced_line_count": 113,
   "room_count": 15,
   "golf_component_count": 14,
   "window_treatments_default": false,
-  "previous_published_commit": "151473aff6f5ea2b5f55bc86cbe29f6014495841",
-  "status": "Published and anonymously verified",
+  "previous_published_commit": "3c28c19e80932ab7128d1ff3ee9b9b9740940254",
+  "status": "Local swivel/drinks-table checks passed; publication pending",
   "selected_costs": {
     "pre": 113819.71,
     "tax": 8400.126075,
@@ -39,9 +39,7 @@
     "Purchase flow: fixed enclosure completeness, independent bar toggles, window option off, personal and shared selection migration, anonymous choices links, 15-room references and mobile checks passed locally and on the public site.",
     "Both actual-room golf/bar views independently reviewed by Astra against HD sources and exact product references; projector direction corrected and bar return route preserved.",
     "Local and public seating tests pass: two actual-product studies, D02 allocation counted once, A/B/reset recipes, mixed-layout notice, occupied-depth arithmetic, saved v4 migration, selected-IDs sharing, mobile and image/script checks. Default total remains $133,601.81.",
-    "Fresh anonymous Chrome confirms catalog selected-products-5, 119 purchase lines, 113 retailer-priced products, all 15 rooms and the unchanged default $133,601.81.",
-    "Direct seating link scrolls to the comparison; A/B arithmetic agrees with independent Decimal results, D02 is counted once, v3/v4 saved choices migrate correctly, and shared choice links match totals.",
-    "Published project-data.json is byte-identical to operative data; SHA-256 7555dda54baf9e88d1a500ecfcb93dc9d85830fd632bad09abdec09e62fbef84."
+    "Revised B retains B07 seats, retires B06 and adds independently priced B08. Local new-photo, budget-recipe, default total, worksheet, sharing, migration and 15-room image/mobile checks pass."
   ],
   "remaining": [
     "Furniture, room and circulation clearances remain unmeasured; no verified upstairs plan.",
@@ -50,11 +48,11 @@
     "Six service/window estimates need vendor quotes. Checkout prices, stock, shipping and exact finishes require order-time confirmation.",
     "Existing patio TV mounting position remains unresolved and is not pictured.",
     "SG07 $6,000 is an unquoted reserve and can be exceeded by custom window protection, connecting turf, fan/ceiling work and installation.",
-    "No occupied spectator zone is verified during golf. Counter corner/leg projects toward entry, fridge restricts left end, and occupied stool access/pull-out remains unresolved; test with both riders and both handed 3-wood swings."
+    "Occupied swivel, knee/table reach, 69¾-inch group width before gaps, fridge/entry operation and both handed 3-wood paths remain unverified; the drinks table is not a protective barrier."
   ],
-  "data_sha256": "7555dda54baf9e88d1a500ecfcb93dc9d85830fd632bad09abdec09e62fbef84",
+  "data_sha256": "041d82ce0f27b1b5753d260407b29907dc3116c56345f2a12dd0b189be444fa6",
   "independent_consultant": "GPT-6.2 Astra",
-  "pages_build_status": "built",
+  "pages_build_status": "pending",
   "receipt_note": "This records verified site content at the commit above. A subsequent metadata/preview-only commit may publish this receipt without changing app/data assets.",
   "bar_only": {
     "pre": 2298.0,
@@ -62,7 +60,7 @@
     "cont": 229.8,
     "total": 2717.385
   },
-  "previous_verified_content_commit": "fb21cb73237954326e9512d77d8b59f0a4799839",
+  "previous_verified_content_commit": "76fc3e65e0fb06abcfaf6aeb3e312c2bc13d659a",
   "seating_scenarios": {
     "chairs": {
       "pre": 112920.71,
@@ -71,11 +69,11 @@
       "total": 132538.739575
     },
     "counter": {
-      "pre": 113967.71,
-      "tax": 8412.336075,
-      "cont": 11396.771,
-      "total": 133776.817075
+      "pre": 113758.7,
+      "tax": 8395.09275,
+      "cont": 11375.87,
+      "total": 133529.66275
     }
   },
-  "verified_content_commit": "76fc3e65e0fb06abcfaf6aeb3e312c2bc13d659a"
+  "seating_scenario_note": "Internal counter key now denotes revised B with swivel seats and a small B08 drinks table. B06 rectangular counter is retired."
 }

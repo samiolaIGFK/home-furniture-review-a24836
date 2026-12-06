@@ -3406,30 +3406,6 @@
       "product": "products/B05.jpg"
     },
     {
-      "name": "Popgrain live-edge freestanding counter table",
-      "id": "B06",
-      "qty": 1,
-      "unit": 389,
-      "sku": "PO-Single-481836",
-      "retailer": "Popgrain",
-      "configuration": "Single-live-edge solid kiln-dried wood top, matte oil finish, matte-black powder-coated rectangular steel legs; 36″ counter-height SKU. Species and color tone of each slab unverified; do not promise walnut.",
-      "dimensions": "48″W × 18″D × 36″H; approximately two-inch-thick top.",
-      "url": "https://popgrain.com/products/live-edge-bar-table-solid-wood-counter-height-bar-height-table?variant=48219773599898",
-      "productUrl": "https://cdn.shopify.com/s/files/1/0699/3343/2986/files/Live_Edge_Bar_Table_11.webp?v=1781095939",
-      "priceEvidence": "Selected variant in manufacturer HTML/offer and .js, sku PO-Single-481836, USD $389.00. Merchant provides a collection reference image; photographed slab size is unconfirmed.",
-      "availability": "Orderable direct; confirm manufacturing/dispatch and exact delivery to Dallas before commitment.",
-      "basis": "Retailer price",
-      "room": "bonus",
-      "category": "Furnishings",
-      "optional": "golfcounter",
-      "rendered": true,
-      "visualReference": true,
-      "priceCheckedOn": "2026-12-05",
-      "fitStatus": "Alternative only; occupied seating, entry access and both 3-wood swings remain unverified",
-      "note": "Alternative B replaces B04, not an addition to that cabinet. Use the counter-option button to apply a coherent furniture selection. The rendering does not prove seated pull-out, end access or a protected spectator zone. No table is an impact guard.",
-      "product": "products/B06.jpg"
-    },
-    {
       "name": "Article Alta swivel counter stool, walnut and Camellia Gray",
       "id": "B07",
       "qty": 2,
@@ -3450,8 +3426,32 @@
       "visualReference": true,
       "priceCheckedOn": "2026-12-05",
       "fitStatus": "Alternative only; occupied seating, entry access and both 3-wood swings remain unverified",
-      "note": "Alternative B replaces B04, not an addition to that cabinet. Use the counter-option button to apply a coherent furniture selection. The rendering does not prove seated pull-out, end access or a protected spectator zone. No table is an impact guard.",
+      "note": "Same two Alta swivel seats retained in revised seating B with a small B08 drinks table between them. The rectangular B06 counter is retired. Use B to include both seats and drink surface and omit B04 cabinet. Verify seated bodies, rotation, feet, entry and both actual 3-wood paths; furniture does not protect spectators.",
       "product": "products/B07.jpg"
+    },
+    {
+      "id": "B08",
+      "room": "bonus",
+      "name": "Kate and Laurel Engles 14″ adjustable marble drinks table",
+      "sku": "230486",
+      "retailer": "Kate and Laurel",
+      "qty": 1,
+      "unit": 179.99,
+      "basis": "Retailer price",
+      "url": "https://www.kateandlaurel.com/products/engles-adjustable-marble-table-and-plant-stand?variant=43692196495427",
+      "productUrl": "https://cdn.shopify.com/s/files/1/0046/3585/2867/files/unkjlxuomk1pfdfzspx5.jpg?v=1787164356",
+      "configuration": "White/Gold, 14×14×30 variant. White marble round top, gold-tone metal telescoping pedestal with adjustment knob and round base.",
+      "dimensions": "14″ diameter, 22″–29¾″ adjustable height. At full extension the surface is 3¾″ higher than the Alta’s 26″ seat.",
+      "priceEvidence": "Manufacturer US product variant 43692196495427, SKU 230486, White/Gold / 14x14x30: USD $179.99. Lowe’s independently lists the same model and price.",
+      "availability": "Manufacturer variant shows available to order. Confirm delivery to Dallas before purchasing.",
+      "category": "Furnishings",
+      "optional": "golfcounter",
+      "rendered": true,
+      "visualReference": true,
+      "priceCheckedOn": "2026-12-05",
+      "fitStatus": "Small drinks-table alternative; occupied swivel, entry and both 3-wood paths remain unverified",
+      "product": "products/B08.jpg",
+      "note": "Set at full height between the same two Alta stools; only drinks go on the tabletop. Both seats face the screen. Verify table clearance through occupied stool rotation and keep drinks off the fridge/touchscreen/electronics. The long counter is omitted. This is a drink surface, not a dining counter or impact guard."
     }
   ],
   "taxRate": 0.0825,
@@ -3482,7 +3482,7 @@
     "Fixed golf equipment is a conditional purchase scenario with 3-wood as the desired longest club, driver optional. Eighteen feet is not a universal minimum. The selected fixed enclosure has 17-ft room guidance; actual dual-handed swings, ceiling tracking, independent glass protection and circulation remain unverified. The $6,000 installation reserve is unquoted and can be exceeded. Jessica’s office stays proposed in Bedroom 4.",
     "Every purchase can be selected separately. Fixed room renderings do not redraw when boxes change. Copy link to my choices shares the exact selected IDs; it uses current catalog prices, not an immutable historical quote.",
     "Additional furniture that is not visible in a room rendering appears on the actual-product board. Pads, inserts, sheets and other components are separately priced; unchecking a parent initially removes its linked components unless individually overridden.",
-    "Golf seating studies are alternatives. Two Nosh chairs in A come from the ten-chair D02 line and are counted once. Counter/stools B06/B07 start unchecked and replace B04 if applied. If B04 and B06/B07 are checked together, the budget counts both purchases and flags the incompatible room proposals. No spectator position is approved during golf."
+    "Golf seating studies are alternatives. Two Nosh chairs in A come from the ten-chair D02 line and are counted once. Revised B keeps the Alta swivel seats and adds a small round B08 drinks table; B06 long counter is retired. B07/B08 start unchecked and replace B04 if applied. A mixed cabinet/seating selection counts all purchases and is flagged. No occupied spectator position is approved."
   ],
   "alternates": [
     {
@@ -3513,7 +3513,7 @@
   ],
   "nextDecisions": [
     "Measure the bonus bay and ceiling from finished mat height, test each right-/left-handed player with their actual 3-wood, and obtain a complete installer design including independent window protection, tees, ceiling devices, landing turf and clear entry before ordering.",
-    "Compare seating A/B in the golf room. Tape each option with both spectators seated, test how they enter/exit, then verify both actual 3-wood swings and containment. The counter’s entry conflict may rule it out.",
+    "Compare seating A/B in the golf room. Tape each option with both spectators seated, test how they enter/exit, then verify both actual 3-wood swings and containment. The revised swivel/drinks-table group is shallower but needs more wall width; test its full occupied arrangement.",
     "Measure the rear return for the 46¾-inch bar/fridge pair, fridge/cabinet door openings and swing clearance. Resolve a separate dry, ventilated PC service location and protected wiring.",
     "Confirm Bedroom 2 and Bedroom 3 main wall spans and dormer recesses; verify Bedroom 4 as the likely 14 × 13-ft office.",
     "Measure the game-room circulation path and usable toy-storage walls. Separately measure Elliott’s bedroom walls and count oversized stuffies before confirming both KALLAX units.",
@@ -3525,7 +3525,7 @@
     "hosting": "GitHub Pages",
     "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/"
   },
-  "catalogVersion": "selected-products-5",
+  "catalogVersion": "selected-products-6",
   "selectionSchemaVersion": 2,
   "optionGroups": [
     {
@@ -3545,8 +3545,8 @@
     },
     {
       "id": "golfcounter",
-      "name": "Alternative B · counter + two swivel stools",
-      "note": "$1,047 before tax · unchecked · replaces $899 B04 cabinet; use the room comparison button"
+      "name": "Alternative B · swivel seats + small drinks table",
+      "note": "$837.99 before tax · unchecked · replaces B04 cabinet; the long counter is omitted"
     },
     {
       "id": "cinema",
@@ -3595,7 +3595,7 @@
     "windowProtection": "Independent, site-specific and unpriced until quoted. Require a full-aperture secondary impact barrier and/or an independently framed, padded guard engineered for repeated close-range golf-ball impacts from both tee positions. Secure to suitable structure, clear of glazing and cosmetic trim. Determine clear deflection distances, overlap and mounting, ball containment on sides and top, access for inspection and any required window function. A screen material impact rating, light-blocking backing, anti-shatter film, regular shade or the seller’s rebound advice does not establish glass protection for this installation. Further landing turf beyond the five-foot pad, any ceiling/fan work and window guard/anchorage must be separately identified in SG07 quote; no invented hardware price.",
     "barPlacement": "46¾″ combined cabinet/appliance physical widths before clearance, plug, end gaps and cabinet-door swing. Cabinet has 36″ high top, refrigerator 32″ adjustable to 34″ per Summit. These are separate pieces. No continuous counter. If rear entry geometry or clear 3-wood swings do not accommodate both, choose one or relocate service outside the room.",
     "computer": "The budget already includes the Trackman-compatible Windows PC and touchscreen with its wall mount. No full desk is needed. Keep the tower in a separate dry, ventilated, impact-protected service location. PC-tower support, extended cable runs or an outlet/ventilation change, if required, belong in the installer quote; do not charge another display bracket.",
-    "spectators": "User wants seating for movies and watching live golf. No occupied spectator zone is verified. The two-chair and counter studies are cost/layout candidates only. Test seated bodies, legs, swivel, exit paths, both handed 3-wood swings and containment before live spectators use the room."
+    "spectators": "User prefers Alta swivel seats with a small drinks perch, not the rejected rectangular counter. Revised B shows two retained B07 seats with B08 table between. No occupied spectator zone is verified: test seated bodies, feet, swivel/table reach, exit paths, both handed 3-wood swings and containment before live spectators use the room."
   },
   "dimensionAudit": {
     "property": "5945 Royal Crest Drive, Dallas, TX · 6,083 sq ft replacement home",
@@ -5127,11 +5127,35 @@
       "product": "products/SG03N.jpg",
       "requiredForGolf": true,
       "retirementReason": "Prior retractable-screen scenario; superseded by the separately identified fixed enclosure. Not selected, purchasable or counted in this catalog."
+    },
+    {
+      "name": "Popgrain live-edge freestanding counter table",
+      "id": "B06",
+      "qty": 1,
+      "unit": 389,
+      "sku": "PO-Single-481836",
+      "retailer": "Popgrain",
+      "configuration": "Single-live-edge solid kiln-dried wood top, matte oil finish, matte-black powder-coated rectangular steel legs; 36″ counter-height SKU. Species and color tone of each slab unverified; do not promise walnut.",
+      "dimensions": "48″W × 18″D × 36″H; approximately two-inch-thick top.",
+      "url": "https://popgrain.com/products/live-edge-bar-table-solid-wood-counter-height-bar-height-table?variant=48219773599898",
+      "productUrl": "https://cdn.shopify.com/s/files/1/0699/3343/2986/files/Live_Edge_Bar_Table_11.webp?v=1781095939",
+      "priceEvidence": "Selected variant in manufacturer HTML/offer and .js, sku PO-Single-481836, USD $389.00. Merchant provides a collection reference image; photographed slab size is unconfirmed.",
+      "availability": "Orderable direct; confirm manufacturing/dispatch and exact delivery to Dallas before commitment.",
+      "basis": "Retailer price",
+      "room": "bonus",
+      "category": "Furnishings",
+      "optional": "golfcounter",
+      "rendered": true,
+      "visualReference": true,
+      "priceCheckedOn": "2026-12-05",
+      "fitStatus": "Alternative only; occupied seating, entry access and both 3-wood swings remain unverified",
+      "note": "Alternative B replaces B04, not an addition to that cabinet. Use the counter-option button to apply a coherent furniture selection. The rendering does not prove seated pull-out, end access or a protected spectator zone. No table is an impact guard.",
+      "product": "products/B06.jpg",
+      "retirementReason": "User rejected the rectangular counter appearance; retained only as history. Replaced in current seating B by a separately identified small round drinks table B08. No automatic purchase substitution."
     }
   ],
   "catalogAddedIds": [
-    "B06",
-    "B07"
+    "B08"
   ],
   "catalogIntroductions": [
     {
@@ -5151,6 +5175,12 @@
       "ids": [
         "B06",
         "B07"
+      ]
+    },
+    {
+      "version": 6,
+      "ids": [
+        "B08"
       ]
     }
   ],
@@ -5196,52 +5226,52 @@
         "set": {
           "B04": false,
           "B05": true,
-          "B06": false,
           "B07": false,
           "D02": true,
           "B01": false,
           "B02": false,
           "B03": false,
-          "B03P": false
+          "B03P": false,
+          "B08": false
         }
       },
       {
         "id": "counter",
-        "title": "B · Counter + two padded swivel stools",
-        "image": "bonus-seating-counter.jpg",
+        "title": "B · Two swivel seats + a small drinks table",
+        "image": "bonus-seating-swivel-drinks.jpg",
         "products": [
-          "B06",
           "B07",
+          "B08",
           "B05",
           "SG06T"
         ],
-        "description": "A 48 × 18 × 36-inch live-edge counter with two Article Alta stools. Occupants face the screen across the counter, so the stools sit between the counter and rear wall. The counter floats into the room.",
-        "priceNote": "Counter $389 + two stools at $329 = $1,047. Retain the $1,399 fridge. These replace the $899 B04 cabinet: $148 more furniture than the original bar proposal, before tax/contingency.",
-        "width": "62¾ inches of counter/fridge widths before gaps, table-leg clearance, swivel and end access. Each stool body is 20½ × 19½ inches; seat 26 inches high.",
-        "occupied": "Test roughly 40–50 inches or more of total occupied depth; the worksheet starts at 50 inches. An 18-inch top is not the occupied footprint. End entry and standing/pull-out need separate checks.",
-        "tradeoff": "Space-hungry candidate. The pictured right corner projects toward the entry and the fridge restricts access at the left. Empty tucked stools do not establish room for two riders to enter, turn or exit. Move or reject this layout if those conflicts survive measurement; the counter provides no impact protection.",
+        "description": "The same two Article Alta swivel seats face the screen, with one small round drinks table between them. The 48-inch rectangular counter is gone. The drinks surface is beside the seats rather than in front of their knees.",
+        "priceNote": "Two Alta swivel seats at $329 each + a $179.99 Engles drinks table = $837.99. Retain the $1,399 fridge and omit the $899 cabinet: $61.01 less furniture than the original bar proposal, and $209.01 less than the previous counter version.",
+        "width": "69¾ inches of body widths in a straight row: 2 × 20½-inch stools + 14-inch table + 14¾-inch fridge, before gaps and swivel/entry clearance. Removing the counter reduces front-to-back bulk, but this side-by-side arrangement needs more wall width.",
+        "occupied": "The worksheet tests a 36-inch occupied envelope: 19½-inch stool depth plus an illustrative 16½ inches for knees/feet. It is only a tape-out assumption, not a clearance standard. Test occupied rotation and table reach too.",
+        "tradeoff": "A small shared place for drinks, with both seats facing the screen. The 14-inch marble top adjusts to 29¾ inches, about 3¾ inches above the 26-inch seats. Keep a clear route, fridge operation and room for bodies to turn; the wider group and both 3-wood swings still need measurement.",
         "tags": [
           [
             "B05",
-            14,
-            68,
+            12,
+            67,
             "B05 · $1,399"
           ],
           [
-            "B06",
-            41,
-            56,
-            "B06 · $389"
-          ],
-          [
             "B07",
-            40,
-            76,
+            46,
+            72,
             "B07 · $329 each × 2"
           ],
           [
+            "B08",
+            36,
+            57,
+            "B08 · $179.99"
+          ],
+          [
             "SG06T",
-            14,
+            12,
             36,
             "SG06T · $500 · already budgeted"
           ]
@@ -5249,12 +5279,12 @@
         "set": {
           "B04": false,
           "B05": true,
-          "B06": true,
           "B07": true,
           "B01": false,
           "B02": false,
           "B03": false,
-          "B03P": false
+          "B03P": false,
+          "B08": true
         }
       }
     ],
@@ -5263,7 +5293,7 @@
       "screenSetbackIn": 16,
       "screenToGolferFt": 11,
       "chairEnvelopeIn": 36,
-      "counterEnvelopeIn": 50
+      "swivelEnvelopeIn": 36
     },
     "worksheetNote": "Depth-only arithmetic using the unverified 17-ft MLS length. Setback is from the window-end wall to the screen, including any additional guard assembly; 16 inches is only an illustrative starting input. Confirm the required gap from the nearest backing/guard and its own depth. The golfer line is a reference plane, not a ball position or swing envelope. Positive numbers do not establish safe occupied seating. Full room width, both swings, rebound containment and protected access are outside this worksheet.",
     "sources": [
@@ -5272,8 +5302,8 @@
         "label": "Nosh chair dimensions, $149 each, pairs"
       },
       {
-        "url": "https://popgrain.com/products/live-edge-bar-table-solid-wood-counter-height-bar-height-table?variant=48219773599898",
-        "label": "Exact 48 × 18 × 36-inch counter variant, $389"
+        "url": "https://www.kateandlaurel.com/products/engles-adjustable-marble-table-and-plant-stand?variant=43692196495427",
+        "label": "Engles 14-inch adjustable drinks table, $179.99, exact white/gold variant"
       },
       {
         "url": "https://www.article.com/product/24859/alta-swivel-counter-stool-walnut-and-camellia-gray",
