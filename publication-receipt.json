@@ -8,7 +8,7 @@
   "room_count": 15,
   "window_treatments_default": false,
   "previous_published_commit": "c3052e66ae93f888eba9fcf5f4d0d2720c399418",
-  "status": "Local validation passed; pending publication",
+  "status": "Published and anonymously verified",
   "scenario_costs": {
     "golf_with_upstairs_guest": {
       "pre": 117678.2,
@@ -72,5 +72,17 @@
     "Room dimensions and delivery clearances remain unmeasured.",
     "Service estimates are not vendor quotes.",
     "Movie preview does not change the budget; apply a recipe to replace golf."
-  ]
+  ],
+  "verified_content_commit": "0c65a47b544c022dd9d5a3fb111f6db941352199",
+  "verified_on": "2026-12-06T08:07:38.255600-06:00",
+  "verification": {
+    "publicDataMatchesLocalBytes": true,
+    "anonymousBrowserSuite": "passed",
+    "physicalRoomViews": 15,
+    "retailerImagesDecoded": 125,
+    "mobileWidths": "passed",
+    "selectionSharing": "passed",
+    "catalogMigration": "passed"
+  },
+  "metadata_note": "This receipt and review screenshots are a follow-up metadata commit. Verified room imagery, catalog, application and budget code are unchanged from the verified content commit."
 }
