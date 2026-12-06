@@ -1,7 +1,7 @@
 {
   "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/",
   "catalog_version": "selected-products-8",
-  "status": "Local checks pending",
+  "status": "Published and anonymously verified",
   "audience": "Anyone with link, view-only baseline; no sign-in",
   "repository": "https://github.com/samiolaIGFK/home-furniture-review-a24836",
   "previous_published_commit": "156f48671eb1272e748aa6e950d3d60cb70618dd",
@@ -97,5 +97,18 @@
     "N26/N24 backorders disclosed; no promised complete delivery.",
     "Whole-house window allowance excluded and unquoted.",
     "Dimensions and occupied access paths remain to measure."
-  ]
+  ],
+  "verified_content_commit": "fed23b8a8424d5bd36a657b93b51c4282691a733",
+  "verified_on": "2026-12-06T08:37:15.439432-06:00",
+  "verification": {
+    "publicDataMatchesLocalBytes": true,
+    "anonymousBrowserSuite": "passed",
+    "physicalRoomViews": 15,
+    "retailerImagesDecoded": 117,
+    "editablePictureLabels": 26,
+    "mobileWidths": "passed",
+    "selectionSharing": "passed",
+    "localAndSharedMigration": "passed"
+  },
+  "metadata_note": "Follow-up receipt/screenshots commit only. Verified product data, images, app and totals are unchanged from the content commit."
 }

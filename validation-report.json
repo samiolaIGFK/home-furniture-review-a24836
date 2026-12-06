@@ -1,5 +1,5 @@
 {
-  "status": "passed locally; public verification pending",
+  "status": "passed locally and on published site anonymously",
   "catalog": "selected-products-8",
   "purchaseLines": 121,
   "retailerPhotosDecoded": 117,
@@ -99,5 +99,8 @@
       "priced": 11887.74
     }
   },
-  "dataSHA256": "3239c00658be6979f5b85388f4cc68ee7207c007c4c59ba3b1f736fa95ceb587"
+  "dataSHA256": "3239c00658be6979f5b85388f4cc68ee7207c007c4c59ba3b1f736fa95ceb587",
+  "verified_content_commit": "fed23b8a8424d5bd36a657b93b51c4282691a733",
+  "verified_on": "2026-12-06T08:37:15.439432-06:00",
+  "publicDataMatchesLocalBytes": true
 }
