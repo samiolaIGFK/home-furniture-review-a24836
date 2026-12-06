@@ -1,7 +1,7 @@
 {
   "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/",
   "catalog_version": "selected-products-9",
-  "status": "Local validation passed; publication pending",
+  "status": "Published and anonymously verified",
   "previous_published_commit": "46cd3ea61308c35fbe2a20d1ca8f3ecb80c11472",
   "audience": "Anyone with link, view-only baseline; no sign-in",
   "repository": "https://github.com/samiolaIGFK/home-furniture-review-a24836",
@@ -144,5 +144,19 @@
     "No dimensions, installer prices or final fabric selections verified.",
     "Fixed windows and patio doors included in only three requested rooms.",
     "Existing compatible wiring or batteries, one grouped remote per room in quote."
-  ]
+  ],
+  "verified_content_commit": "54341cf484abff5fb12920b7d465b36affa70dbf",
+  "verified_on": "2026-12-06T08:55:03.122879-06:00",
+  "verification": {
+    "publicDataMatchesLocalBytes": true,
+    "anonymousBrowserSuite": "passed",
+    "physicalRoomViews": 15,
+    "retailerImagesDecoded": 117,
+    "selectedPendingShadePackages": 3,
+    "quoteRowsNotDisplayedAsZero": true,
+    "pendingScopeSharing": "passed",
+    "mobileWidths": "passed",
+    "wholeHouseWindowAllowanceExcluded": true
+  },
+  "metadata_note": "Receipt and review screenshots are a follow-up metadata commit. Verified room assets, catalog, app and calculations remain unchanged from the verified content commit."
 }

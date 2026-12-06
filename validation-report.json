@@ -1,5 +1,5 @@
 {
-  "status": "passed locally; public verification pending",
+  "status": "passed locally and on published site anonymously",
   "catalog": "selected-products-9",
   "purchaseScopeLines": 124,
   "retailerPhotosDecoded": 117,
@@ -22,5 +22,8 @@
     "26 printable labels",
     "Mobile widths passed"
   ],
-  "dataSHA256": "34a954d6e3386d9f833caa1a560a90b32b8fbc2d12c661ff5dc1354308af10d6"
+  "dataSHA256": "34a954d6e3386d9f833caa1a560a90b32b8fbc2d12c661ff5dc1354308af10d6",
+  "verified_content_commit": "54341cf484abff5fb12920b7d465b36affa70dbf",
+  "verified_on": "2026-12-06T08:55:03.122879-06:00",
+  "publicDataMatchesLocalBytes": true
 }
