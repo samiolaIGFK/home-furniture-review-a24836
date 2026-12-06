@@ -9,7 +9,7 @@
   "golf_component_count": 14,
   "window_treatments_default": false,
   "previous_published_commit": "151473aff6f5ea2b5f55bc86cbe29f6014495841",
-  "status": "Local seating checks passed; publication pending",
+  "status": "Published and anonymously verified",
   "selected_costs": {
     "pre": 113819.71,
     "tax": 8400.126075,
@@ -38,7 +38,10 @@
     "Independent Decimal arithmetic matches browser total $133,601.81; before golf/bar $84,135.55.",
     "Purchase flow: fixed enclosure completeness, independent bar toggles, window option off, personal and shared selection migration, anonymous choices links, 15-room references and mobile checks passed locally and on the public site.",
     "Both actual-room golf/bar views independently reviewed by Astra against HD sources and exact product references; projector direction corrected and bar return route preserved.",
-    "Local seating tests pass: two actual-product studies, D02 allocation counted once, A/B/reset recipes, mixed-layout notice, occupied-depth arithmetic, saved v4 migration, selected-IDs sharing, mobile and image/script checks. Default total remains $133,601.81."
+    "Local and public seating tests pass: two actual-product studies, D02 allocation counted once, A/B/reset recipes, mixed-layout notice, occupied-depth arithmetic, saved v4 migration, selected-IDs sharing, mobile and image/script checks. Default total remains $133,601.81.",
+    "Fresh anonymous Chrome confirms catalog selected-products-5, 119 purchase lines, 113 retailer-priced products, all 15 rooms and the unchanged default $133,601.81.",
+    "Direct seating link scrolls to the comparison; A/B arithmetic agrees with independent Decimal results, D02 is counted once, v3/v4 saved choices migrate correctly, and shared choice links match totals.",
+    "Published project-data.json is byte-identical to operative data; SHA-256 7555dda54baf9e88d1a500ecfcb93dc9d85830fd632bad09abdec09e62fbef84."
   ],
   "remaining": [
     "Furniture, room and circulation clearances remain unmeasured; no verified upstairs plan.",
@@ -51,7 +54,7 @@
   ],
   "data_sha256": "7555dda54baf9e88d1a500ecfcb93dc9d85830fd632bad09abdec09e62fbef84",
   "independent_consultant": "GPT-6.2 Astra",
-  "pages_build_status": "pending",
+  "pages_build_status": "built",
   "receipt_note": "This records verified site content at the commit above. A subsequent metadata/preview-only commit may publish this receipt without changing app/data assets.",
   "bar_only": {
     "pre": 2298.0,
@@ -73,5 +76,6 @@
       "cont": 11396.771,
       "total": 133776.817075
     }
-  }
+  },
+  "verified_content_commit": "76fc3e65e0fb06abcfaf6aeb3e312c2bc13d659a"
 }
