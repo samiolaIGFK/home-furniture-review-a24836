@@ -1,0 +1,363 @@
+{
+  "basePath": "/Users/samiola/Documents/Codex/2026-12-05/i-w",
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Living room",
+      "primaryFurnished": "outputs/royal-crest/assets/living-motorized-shades.jpg",
+      "primaryActual": "work/consultant/tour-frames/0310s-living-alternate-tv-wall.jpg",
+      "secondaryActual": "work/listing-photos/listing-11.webp",
+      "secondCamera": "Look from the TV-wall side across seating toward the pool glazing, with the dining room and long kitchen axis in the left background.",
+      "preserve": "Keep the white pier/open connection at left, muntin divisions to pool, beam direction, chandelier and wall returns. Fireplace and owned TV stay in their established positions where off-camera.",
+      "visiblePurchaseCandidates": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "WSH02",
+        "D01",
+        "D02"
+      ],
+      "visibleOwnedOrFixed": "Two owned gray sofas in L, wood/metal coffee table, and gray chair if its actual proposed location is in crop.",
+      "visibilityAndFit": "Test sofa orientations against first view. Only place side tables where the camera actually sees the same furniture. Behind-roller muntins must remain in place. Cabinet/TV need not be visible.",
+      "extraActual": [
+        "work/consultant/room-angle-hd/0328s.jpg",
+        "work/listing-photos/listing-10.webp"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.movoto.com/dallas-tx/5945-royal-crest-dr-dallas-tx-75230/pid_tjgrcat0nh/"
+    },
+    {
+      "id": "dining",
+      "name": "Dining room",
+      "primaryFurnished": "outputs/royal-crest/assets/dining-motorized-shades.jpg",
+      "primaryActual": "work/listing-photos/listing-18.webp",
+      "secondaryActual": "work/consultant/room-angle-hd/0455s.jpg",
+      "secondCamera": "From the living end looking lengthwise over the dining table to the sideboard wall. The kitchen island is left; the pool bank runs along the right.",
+      "preserve": "Preserve fixed chandelier, ridge/beam, right glazing, narrow end-wall glazing and kitchen cabinet/hood locations at left. Keep passage beside sideboard clear.",
+      "visiblePurchaseCandidates": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "WSH03",
+        "K02"
+      ],
+      "visibleOwnedOrFixed": "Existing chandelier.",
+      "visibilityAndFit": "Eight Nosh chairs in use; budget accounts for ten total. Repeat the same table orientation as first view. Consider partial runner/stools in background only if visible.",
+      "extraActual": [
+        "work/consultant/room-angle-hd/0457s.jpg",
+        "work/consultant/room-angle-hd/0460s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=455s"
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen & island",
+      "primaryFurnished": "outputs/royal-crest/assets/kitchen-selected-products.jpg",
+      "primaryActual": "work/listing-photos/listing-13.webp",
+      "secondaryActual": "work/consultant/room-angle-hd/0365s.jpg",
+      "secondCamera": "From the cooking side, along the working aisle with sink/island to the left and range/hood to the right. The view terminates toward the living room.",
+      "preserve": "Keep island faucet, sink, fixed range wall, pendants, light-oak cabinets, opening and remote fireplace/pool glass unaltered.",
+      "visiblePurchaseCandidates": [
+        "K01"
+      ],
+      "visibleOwnedOrFixed": "Built-in island, range and pendants.",
+      "visibilityAndFit": "Working aisle is the useful angle for runner. The row of K02 stools is on the far side of the island and may be completely hidden. For a more oblique wide view choose listing12; do not move stools into the cook lane.",
+      "extraActual": [
+        "work/listing-photos/listing-12.webp",
+        "work/consultant/room-angle-hd/0368s.jpg",
+        "work/consultant/room-angle-hd/0371s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=365s"
+    },
+    {
+      "id": "sam",
+      "name": "Sam\u2019s office",
+      "primaryFurnished": "outputs/royal-crest/assets/sam-selected-products.jpg",
+      "primaryActual": "work/listing-photos/listing-21.webp",
+      "secondaryActual": "work/listing-photos/listing-22.webp",
+      "secondCamera": "True reverse, toward the large front window. Smaller windows on both sides and the round pendant line up around it.",
+      "preserve": "Retain blue-green wall, exact front window grids and side windows, pendant, wood window trim and original daylight. Opposite built-in wall should remain out of view.",
+      "visiblePurchaseCandidates": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "visibleOwnedOrFixed": "Wood desk, cognac office chair, arc lamp wherever excerpted.",
+      "visibilityAndFit": "Two Sanna chairs still face the desk, so show their backs or side profiles here. Keep desk tied to same first-view placement. Do not set visitor chairs facing back into the front window because listing staging differs.",
+      "extraActual": [
+        "work/listing-photos/listing-20.webp"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.movoto.com/dallas-tx/5945-royal-crest-dr-dallas-tx-75230/pid_tjgrcat0nh/"
+    },
+    {
+      "id": "primary",
+      "name": "Primary bedroom",
+      "primaryFurnished": "outputs/royal-crest/assets/primary-motorized-shades.jpg",
+      "primaryActual": "work/listing-photos/listing-34.webp",
+      "secondaryActual": "work/consultant/room-angle-hd/0607s.jpg",
+      "secondCamera": "A second three-quarter sightline from the bath side of the bedroom, across the bed to the patio doors and the facing dresser wall.",
+      "preserve": "Keep dark four-panel patio glazing, surrounding trim, hinge-side door to right, original globe chandelier, two bedside openings in their actual positions, with cropping as photographed.",
+      "visiblePurchaseCandidates": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "WSH01"
+      ],
+      "visibleOwnedOrFixed": "Owned gray California king, walnut nightstands and teal bench.",
+      "visibilityAndFit": "Shows dresser wall that primary view crops away. Preserve floor route from bath to door. Bed, bench and dresser are conditional on real footprints. Do not invent an end-on reverse angle absent from footage.",
+      "extraActual": [
+        "work/consultant/room-angle-hd/0608s.jpg",
+        "work/consultant/room-angle-hd/0596s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=607s"
+    },
+    {
+      "id": "guest",
+      "name": "Guest bedroom",
+      "primaryFurnished": "outputs/royal-crest/assets/guest-selected-products.jpg",
+      "primaryActual": "work/listing-photos/listing-35.webp",
+      "secondaryActual": "work/consultant/room-angle-hd/0240s.jpg",
+      "secondCamera": "From the window/chair end across the headboard and foot of the guest bed toward the closet and entry hall.",
+      "preserve": "Keep the two distinct openings on far wall, full-height glazing at right, ceiling fixtures, sage wall and bed orientation. Door swings and route must both remain open.",
+      "visiblePurchaseCandidates": [
+        "G01",
+        "G02",
+        "G03"
+      ],
+      "visibleOwnedOrFixed": "Owned gray queen and walnut nightstands, gray chair where visible.",
+      "visibilityAndFit": "Dresser remains between window openings if outside this crop. Do not place it between the entry/closet doors; first-view placement would conflict.",
+      "extraActual": [
+        "work/consultant/room-angle-hd/0243s.jpg",
+        "work/consultant/room-angle-hd/0246s.jpg",
+        "work/consultant/room-angle-hd/0235s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=240s"
+    },
+    {
+      "id": "elliott",
+      "name": "Elliott\u2019s bedroom",
+      "primaryFurnished": "outputs/royal-crest/assets/elliott-low-plush-storage-v2.jpg",
+      "primaryActual": "work/tour-hd/0826s.jpg",
+      "secondaryActual": "work/tour-hd/0785s.jpg",
+      "secondCamera": "From the entry side, looking into the dormer/window-seat end and adjacent gray closet door. This is the bed-focused counterpart to the existing storage view.",
+      "preserve": "Keep the exact sloping ceiling planes, wicker light, dark closet door, oak floor, paired window, built-in drawer seat and actual opening widths. Bath opening is confirmed at the opposite side of the dormer in 0790/0799; do not invent it within the 0785 crop.",
+      "visiblePurchaseCandidates": [
+        "E01",
+        "E02",
+        "E07"
+      ],
+      "visibleOwnedOrFixed": "Owned wood twin and small original nightstand; retain bench drawers.",
+      "visibilityAndFit": "Use 0790 instead if bath opening needed on right; existing title overlay can be removed in the furnished illustration. No LEGO or general toys. Place the bed on the free side only where compatible with 0826 cubbies and desk; preserve both closet door and access to drawer bank. A partial bed is preferable to an implausible fully visible footprint.",
+      "extraActual": [
+        "work/tour-hd/0790s.jpg",
+        "work/tour-hd/0799s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=785s"
+    },
+    {
+      "id": "jessica",
+      "name": "Jessica\u2019s office",
+      "primaryFurnished": "outputs/royal-crest/assets/jessica-selected-products.jpg",
+      "primaryActual": "work/tour-hd/0890s.jpg",
+      "secondaryActual": "work/consultant/room-angle-hd/0925s.jpg",
+      "secondCamera": "True opposite from the ensuite side toward the paired window overlooking the pool, with projecting entry wall to the right of the picture.",
+      "preserve": "Preserve rectangular gridded window, actual sill, recessed or stepped ceiling visible left, blank rear wall and projecting right wall return. No invented built-ins or dormer.",
+      "visiblePurchaseCandidates": [
+        "J01",
+        "J02",
+        "J03",
+        "J05",
+        "J06"
+      ],
+      "visibleOwnedOrFixed": "Existing window and ceiling.",
+      "visibilityAndFit": "Show the room side of the same desk and chair, not a second desk. Sideboard near bath can be off-camera; leave approach to door at right uninhibited.",
+      "extraActual": [
+        "work/tour-hd/0888s.jpg",
+        "work/consultant/room-angle-hd/0927s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=925s"
+    },
+    {
+      "id": "game",
+      "name": "Elliott\u2019s game room",
+      "primaryFurnished": "outputs/royal-crest/assets/game-lego-storage.jpg",
+      "primaryActual": "work/tour-hd/0732s.jpg",
+      "secondaryActual": "work/tour-hd/0982s.jpg",
+      "secondCamera": "Existing opposite view faces the window/entry end of the open game room.",
+      "preserve": "Preserve two-step opening and all open routes to bedroom landing, green-paneled wall, windows and sloping ceiling.",
+      "visiblePurchaseCandidates": [
+        "LG01",
+        "LG02",
+        "LG03",
+        "LG04",
+        "LG05",
+        "R01",
+        "R06"
+      ],
+      "visibleOwnedOrFixed": "Owned cream sofa and electronic drums.",
+      "visibilityAndFit": "Two furnished angles already exist, both of the same open landing. Do not add a coffee table or plush bins here.",
+      "extraActual": [
+        "work/tour-hd/0738s.jpg"
+      ],
+      "existingSecondFurnished": "outputs/royal-crest/assets/game-lego-storage-reverse.jpg",
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=982s"
+    },
+    {
+      "id": "flexbed",
+      "name": "Upstairs guest suite",
+      "primaryFurnished": "outputs/royal-crest/assets/upstairs-guest-queen.jpg",
+      "primaryActual": "work/tour-hd/0836s.jpg",
+      "secondaryActual": "work/tour-hd/0842s.jpg",
+      "secondCamera": "Reverse from the dormer toward the three distinct doors/openings, black fan above.",
+      "preserve": "At left retain open bathroom/vanity, center-left open hall door, right closed gray door below ceiling slope. Exact fan, floor direction and kneewall intersection matter.",
+      "visiblePurchaseCandidates": [
+        "UG01",
+        "UG04",
+        "UG06",
+        "UG08",
+        "UG10"
+      ],
+      "visibleOwnedOrFixed": "Original bath, fan, dark window bench behind camera.",
+      "visibilityAndFit": "Queen and one lamp or nightstand appear only where the actual bed-axis intersects this reverse crop. Mirror the same bed position, never horizontal-flip architecture. Do not use a view of the ensuite as second bedroom view.",
+      "extraActual": [
+        "work/tour-hd/0841s.jpg",
+        "work/tour-hd/0843s.jpg",
+        "work/tour-hd/0845s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=842s"
+    },
+    {
+      "id": "bonus",
+      "name": "Movie room",
+      "primaryFurnished": "outputs/royal-crest/assets/bonus-movie-tv.jpg",
+      "primaryActual": "work/tour-hd/0961s.jpg",
+      "secondaryActual": "work/tour-hd/0967s.jpg",
+      "secondCamera": "Existing snack-return reverse photographed from the window end of the movie room; valid for either screen option.",
+      "preserve": "Retain actual room entry, gray side door, interrupted rear return, flat ceiling, sidewall extents and corridor clearances.",
+      "visiblePurchaseCandidates": [
+        "B04",
+        "B05",
+        "MV01"
+      ],
+      "visibleOwnedOrFixed": "Rear dry bar/fridge plus partial sofa flank only as first view establishes.",
+      "visibilityAndFit": "Two furnished perspectives already exist. Reconcile selected Samsung sound system with actual available outlets before depicting rear speakers or mounting locations. Front projector view is separate equipment choice, not a new angle.",
+      "extraActual": [
+        "work/tour-hd/0965s.jpg",
+        "work/tour-hd/0969s.jpg"
+      ],
+      "existingSecondFurnished": "outputs/royal-crest/assets/bonus-movie-snacks.jpg",
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=967s"
+    },
+    {
+      "id": "foyer",
+      "name": "Entry & landing",
+      "primaryFurnished": "outputs/royal-crest/assets/foyer-selected-products.jpg",
+      "primaryActual": "work/listing-photos/listing-19.webp",
+      "secondaryActual": "work/consultant/room-angle-hd/0161s.jpg",
+      "secondCamera": "Reverse three-quarter toward entry glazing, transom and front door, with the curved stair rising at right.",
+      "preserve": "Preserve exact stair curve, plaster stringer/wood handrail, right stair rise, adjacent window under paired transoms, door muntins and wall under stair.",
+      "visiblePurchaseCandidates": [
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "visibleOwnedOrFixed": "Sculptural stair, installed entry light.",
+      "visibilityAndFit": "Keep bench and round brass mirror at original under-stair wall and in the actual visible sliver if cropped. Console and lamp form an unselected alternate, do not show both versions together.",
+      "extraActual": [
+        "work/consultant/room-angle-hd/0163s.jpg",
+        "work/consultant/room-angle-hd/0165s.jpg",
+        "work/consultant/room-angle-hd/0158s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=161s"
+    },
+    {
+      "id": "patio",
+      "name": "Covered patio",
+      "primaryFurnished": "outputs/royal-crest/assets/patio-selected-products.jpg",
+      "primaryActual": "work/listing-photos/listing-25.webp",
+      "secondaryActual": "work/consultant/room-angle-hd/1036s.jpg",
+      "secondCamera": "Cross from the lounge toward the grill and dining end.",
+      "preserve": "Preserve black glazed door left, slim black-framed window, exact weathered brick returns, fixed grill and wood-clad hood, right-end glazing and wood ceiling.",
+      "visiblePurchaseCandidates": [
+        "P01",
+        "P02",
+        "P05"
+      ],
+      "visibleOwnedOrFixed": "Built-in grill and hood, existing fixed ceiling/fans.",
+      "visibilityAndFit": "Teak dining is primary foreground, lounge is behind the camera. Do not add a portable grill, relocate hood or put TV above grill. Chairs must leave clear space in front of hot grill; actual clearance still needs measurement.",
+      "extraActual": [
+        "work/consultant/room-angle-hd/1038s.jpg",
+        "work/consultant/room-angle-hd/1033s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=1036s"
+    },
+    {
+      "id": "pool",
+      "name": "Pool & lawn",
+      "primaryFurnished": "outputs/royal-crest/assets/pool-selected-products.jpg",
+      "primaryActual": "work/listing-photos/listing-08.webp",
+      "secondaryActual": "work/listing-photos/listing-05.webp",
+      "secondCamera": "Reverse pool-length sightline toward the rear fence and centered short end, with the spa at camera end and gridded black glazing at right.",
+      "preserve": "Preserve rectangular pool edge, square integral spa, exact coping and paver/grass grid, fence and glass-wall side.",
+      "visiblePurchaseCandidates": [
+        "O01",
+        "O02",
+        "O03"
+      ],
+      "visibleOwnedOrFixed": "Pool/spa and lawn.",
+      "visibilityAndFit": "Looking AWAY from the covered patio toward the fenced lawn, the original concept\u2019s two chaises and umbrella belong in the DISTANT lawn at the far short end of the pool (near-left in the original house-facing concept), not in the near paver-grid foreground. Far lawn depth, clearance, and ballast footprint remain unmeasured; the two chaises will look small or partly occluded, not room-scale in foreground.",
+      "extraActual": [
+        "work/listing-photos/listing-06.webp",
+        "work/listing-photos/listing-07.webp",
+        "work/consultant/room-angle-hd/1049s.jpg",
+        "work/consultant/room-angle-hd/1054s.jpg",
+        "work/consultant/room-angle-hd/1068s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.movoto.com/dallas-tx/5945-royal-crest-dr-dallas-tx-75230/pid_tjgrcat0nh/"
+    },
+    {
+      "id": "utility",
+      "name": "Baths, laundry & mudroom",
+      "primaryFurnished": null,
+      "primaryActual": "work/listing-photos/listing-29.webp",
+      "secondaryActual": "work/listing-photos/listing-27.webp",
+      "secondCamera": "Two authentic angles of the same downstairs primary bath. Complementary third source is the downstairs laundry.",
+      "preserve": "In the bath keep marble shower, glass panels, arched tub alcove and door clear. In the laundry keep cabinets, tiled floor, stone worktop, appliance hookups, door swings and through route.",
+      "visiblePurchaseCandidates": [
+        "U01",
+        "U01H",
+        "U01W",
+        "U03"
+      ],
+      "visibleOwnedOrFixed": "Original bath fixtures/vanity, laundry cabinetry.",
+      "visibilityAndFit": "No furnished primary concept has existed for this combined zone. Create two modestly outfitted bath views from listing29/listing27; optionally add a separately identified downstairs laundry photo edit from 0545. Bath towels and hamper only where reasonable. A laundry view must never be labeled the reverse of the bath. A mudroom is another distinct subspace.",
+      "extraActual": [
+        "work/listing-photos/listing-28.webp",
+        "work/consultant/room-angle-hd/0545s.jpg",
+        "work/consultant/room-angle-hd/0581s.jpg",
+        "work/consultant/room-angle-hd/0470s.jpg"
+      ],
+      "existingSecondFurnished": null,
+      "secondarySourceUrl": "https://www.movoto.com/dallas-tx/5945-royal-crest-dr-dallas-tx-75230/pid_tjgrcat0nh/"
+    }
+  ],
+  "status": "Evidence-backed two-angle plan for 15 furnished or outfitted zones. Actual photos and timestamped frames show the newly built 6,083-sq-ft house. Living/dining/primary incorporate requested shades; exact roller divisions and all furniture clearances unmeasured. A 3D turnaround is not established by these views.",
+  "sourceTimePattern": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t={seconds}s",
+  "reading": "Visible purchase IDs are prompts for potential in-frame objects, not purchase additions. Retain the original fixed camera projection and same furniture placement across views. Cropping a real piece is better than moving it to force visibility. Catalog gives active finish and quantity. References use project-relative paths."
+}

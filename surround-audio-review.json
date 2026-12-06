@@ -1,0 +1,80 @@
+{
+  "decision": "Select Samsung HW-Q990H/ZA for the dedicated movie room. Carry one system and one pair of rear brackets across the TV and projection alternatives. The earlier Bar 500MK2 is superseded.",
+  "items": [
+    {
+      "id": "MVSR01",
+      "name": "Samsung Q-Series 11.1.4-channel movie surround system with physical left and right rear speakers",
+      "room": "bonus",
+      "retailer": "Samsung US",
+      "basis": "Retailer price",
+      "qty": 1,
+      "unit": 1499.99,
+      "configuration": "HW-Q990H/ZA in black with front soundbar, two wireless-signal AC-powered surrounds, subwoofer, remote, power leads and main-bar wall-mount brackets.",
+      "dimensions": "Front bar 48.50 W × 2.80 H × 5.43 D in. Each rear 5.10 W × 7.93 H × 5.53 D in and 7.49 lb. Sub 9.80 W × 9.91 H × 9.80 D in.",
+      "url": "https://www.samsung.com/us/audio-devices/soundbar/q-series-soundbars-sku-hw-q990h-za/",
+      "productUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/hw-q990h-za/gallery/us-q-series-soundbar-hw-q990h-hw-q990h-za-551913296?wid=1000&fmt=jpg",
+      "localImage": "work/product-references/SURROUND-Q990H.jpg",
+      "priceEvidence": "Current US product structured Offer for exact SKU says USD 1499.99, crossed-out 1999.99, priceValidUntil 2026-12-07.",
+      "availability": "Manufacturer's structured offer says InStock; Dallas ZIP shipping date and stock must be checked at checkout.",
+      "notes": "One HDMI eARC system for either display. Both physical rears and subwoofer require outlets. Samsung-TV-only features such as Q-Symphony are excluded from setup. T01 is the existing installation reserve."
+    },
+    {
+      "id": "MVSR02",
+      "name": "SANUS universal rear speaker wall mounts, black pair",
+      "parentId": "MVSR01",
+      "room": "bonus",
+      "retailer": "SANUS",
+      "basis": "Retailer price",
+      "qty": 1,
+      "unit": 59.99,
+      "configuration": "WSWMU2, black, one pair. Tilt/swivel universal rear attachment for a ¼-20 threaded insert and a speaker up to 10 lb.",
+      "dimensions": "Samsung rear speaker 7.49 lb per side. Samsung manual calls for ¼-20 UNC, 18 mm standard screw length; wall must support at least 17.6 lb at each location. Installer must verify exact screw engagement, mounting surface and power-cord clearance.",
+      "url": "https://www.sanus.com/en_US/products/speaker-stands/wswmu2/",
+      "productUrl": "https://www.sanus.com/assets/products/wswmu2/images/large/WSWMU2_B2_18680175BEUCNA_AllAssets_MountTV_0.jpg",
+      "localImage": "work/product-references/SURROUND-WSWMU2.jpg",
+      "priceEvidence": "Manufacturer’s exact pair PDP shows $59.99 USD in Black.",
+      "availability": "Order/fulfillment depends on retailer stock and ZIP.",
+      "notes": "Manufacturer ratings match the speaker weight and thread. Exact Samsung model is not named in the SANUS example list. Installer must check interface, required hardware length, power routing and clear rear/top/side driver paths. One pair covers both speakers; omit if suitable existing shelves are used."
+    }
+  ],
+  "totals": {
+    "oneSharedAudioSystem": 1499.99,
+    "oneRearBracketPair": 59.99,
+    "newSubtotalPretax": 1559.98,
+    "retiredJbl500MK2": 449.95,
+    "netAddedPretax": 1110.03
+  },
+  "layout": {
+    "speakers": "Propose left/right rear locations just outside or slightly behind the listening positions on the sofa side. Sofa is close to wall, so rear separation and angle still need the room survey. Check both physical power outlets and concealed or perimeter cord routes, protect the room entry and sofa access, and leave overhead/upfiring and lateral driver paths open. No stands or floor wiring through the doorway assumed.",
+    "TV": "Center the bar beneath the wall-mounted TCL 98QM6K, installed with clear top/side sound paths and an unobstructed screen. Use HDMI eARC. Can use console surface or included front-bar brackets after confirming clearance.",
+    "projection": "AWOL LTV-3000 Pro has eARC on HDMI 2. Its fixed screen, steep UST light cone and motorized walnut cabinet occupy the soundbar's normal front-wall position. Installer should draw the screen bottom, actual beam, extended drawer, service access, venting and the 48.5 × 2.8 × 5.43-inch bar in section. Approve a stationary acoustically open front-bar location only after checking both screen coverage and full cabinet cycle; no resting the bar on or in front of the moving drawer. A conventional below-screen wall mount is conditional. Do not depict a fixed location if clearance is unresolved. If none works within the existing cabinet layout, redesign and requote audio or select the TV route before purchase.",
+    "budget": "Labor is within the existing shared T01 installation allowance subject to measured quote. New electrical work is not priced. Select one audio package only; existing JBL Bar 500MK2 is replaced."
+  },
+  "comparison": {
+    "Q990F": {
+      "unit": 1599.99,
+      "includingMounts": 1659.98,
+      "url": "https://www.samsung.com/us/audio-devices/soundbar/q-series-11-1-4-ch-soundbar-rear-speakers-sku-hw-q990f-za/",
+      "localImage": "work/product-references/SURROUND-Q990F.jpg",
+      "notes": "Current official structured offer for HW-Q990F/ZA, USD $1599.99, InStock through its stated 2026-12-07 pricing validity. The H successor is currently $100 less; reconsider if the offers reverse."
+    },
+    "JBL1000MK2": {
+      "unit": 899.95,
+      "includingMounts": 899.95,
+      "url": "https://www.jbl.com/BAR-1000MK2.html",
+      "localImage": "work/product-references/SURROUND-JBL1000MK2.jpg",
+      "notes": "Fresh US canonical PDP lists $899.95 (regular $1199.95), in stock. Sub, two rechargeable detachable rears, front and rear mounts, and HDMI cable included. Up to 10 hours depending on content and level. Dock to charge or connect each satellite to a USB-C supply in place; USB-C cable is not supplied. No AC is required at rear listening locations for battery operation. Best alternative if outlets are absent and owner accepts recharging. Relative to Samsung plus brackets, savings $660.03."
+    },
+    "quality": "RTINGS' direct F-versus-JBL testing found stronger height placement and more balanced default tuning from Samsung, with some blending of panned surround effects and lag from the JBL satellites. They found broadly similar performance from Q990H and Q990F. Given permanent use and reachable AC, select Samsung. Acoustic alignment and surround calibration still depend on the furnished room."
+  },
+  "sources": {
+    "samsungSpecs": "https://www.samsung.com/us/audio-devices/soundbar/q990h-black-hw-q990h-za/",
+    "samsungGuide": "https://static.pcrichard.com/docs/HW-Q990H_Owners-Manual_01.pdf",
+    "samsungReview": "https://www.rtings.com/soundbar/reviews/samsung/hw-q990h",
+    "instrumentedDirectComparison": "https://www.rtings.com/soundbar/tools/compare/samsung-hw-q990f-vs-jbl-bar-1000mk2/88604/107300",
+    "jblCharging": "https://support.jbl.com/howto/jbl-bar-700-800-1000-charging-the-rear-speakers-us/000037085.html",
+    "jblSpecSheet": "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwbfcc4213/pdfs/JBL_BAR_1000MK2_Specsheet_EN.pdf",
+    "tcl": "https://us.tcl.com/products/qm6k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv?variant=43949519011905",
+    "awol": "https://awolvision.com/products/ltv-3000-pro-100-120-wall-mount-cinematic-alr-screen-bundle?variant=43585364230192"
+  }
+}

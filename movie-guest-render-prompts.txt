@@ -1,3 +1,5 @@
+Catalog10 supersedes prior soundbar and budget statements below. Current Samsung surround is MVSR01/MVSR02; see project-data.json and room-angle-render-prompts.txt. The following is preserved generation provenance.
+
 Built-in image generation. Actual walkthrough frames and exact retailer photographs were used as references.
 AI furniture placement, proportions, light and screen brightness remain illustrative. Product cards govern models, sizes and prices. No measurement, construction change or installation approval is implied.
 

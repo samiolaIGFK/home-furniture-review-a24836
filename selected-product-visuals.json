@@ -325,5 +325,364 @@
     ],
     "limitations": "Warm-white fabric target; final swatches pending. Panel counts, widths, drop, power and door operating clearances unmeasured. No fabrication approval.",
     "review": "Astra6.2 visual QC: openings and furniture retained; no material issue."
+  },
+  {
+    "room": "living",
+    "image": "living-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/listing-photos/listing-11.webp",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/listing-photos/listing-11.webp",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/living-motorized-shades.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Living room. Camera: Look from the TV-wall side across seating toward the pool glazing, with the dining room and long kitchen axis in the left background.\nArchitecture locks: Keep the white pier/open connection at left, muntin divisions to pool, beam direction, chandelier and wall returns. Fireplace and owned TV stay in their established positions where off-camera.\nExisting or fixed items: Two owned gray sofas in L, wood/metal coffee table, and gray chair if its actual proposed location is in crop.\nConsistency / fit rules: Test sofa orientations against first view. Only place side tables where the camera actually sees the same furniture. Behind-roller muntins must remain in place. Cabinet/TV need not be visible.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nL01: Crate & Barrel Orly wool-blend rug, Ivory, 10 × 14 ft. Ivory · 10 × 14 ft · SKU 194582\nL02: Quince contrast linen pillow cover, Sage/Pine, 20 × 20 in. Sage/Pine · 20 × 20 in · individual cover\nL03: Crate & Barrel Carmel extra-large ceramic serving bowl. Cream reactive glaze · SKU 234637\nL04: Article Maren storage side table, Walnut. Walnut · SKU29166\nWSH02: Motorized light-filtering privacy roller shades for downstairs living room. Lutron Serena Smart Roller with white architectural metal fascia, regular roll, warm-white fine-textured translucent Luna target. Sample pale Luna colors and confirm nighttime silhouettes from outside. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.\nD01: Article Seno extendable dining table, Walnut, 71–110 in. Walnut · 71–110 in · SKU27597\nD02: Article Nosh dining chair, Walnut / Hemlock Green. Walnut / Hemlock Green · SKU22219 · sold in pairs; price per chair.\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.",
+    "productIds": [
+      "L01",
+      "L02",
+      "L03",
+      "L04",
+      "WSH02",
+      "D01",
+      "D02"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": []
+  },
+  {
+    "room": "dining",
+    "image": "dining-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/consultant/room-angle-hd/0455s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/consultant/room-angle-hd/0455s.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/dining-motorized-shades.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/D05.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Dining room. Camera: From the living end looking lengthwise over the dining table to the sideboard wall. The kitchen island is left; the pool bank runs along the right.\nArchitecture locks: Preserve fixed chandelier, ridge/beam, right glazing, narrow end-wall glazing and kitchen cabinet/hood locations at left. Keep passage beside sideboard clear.\nExisting or fixed items: Existing chandelier.\nConsistency / fit rules: Eight Nosh chairs in use; budget accounts for ten total. Repeat the same table orientation as first view. Consider partial runner/stools in background only if visible.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nD01: Article Seno extendable dining table, Walnut, 71–110 in. Walnut · 71–110 in · SKU27597\nD02: Article Nosh dining chair, Walnut / Hemlock Green. Walnut / Hemlock Green · SKU22219 · sold in pairs; price per chair.\nD03: Tavira Performance Traditional Blue handknotted rug. Blue, handknotted traditional pattern, 10′ × 14′.\nD04: Crate & Barrel Calistoga wooden serving bowl with handle. Wood · SKU227959\nD05: Article Seno 71 in sideboard, Walnut. 71 in · Walnut\nWSH03: Motorized light-filtering privacy roller shades for downstairs dining room. Lutron Serena Smart Roller with white architectural metal fascia, regular roll, same warm-white fine-textured translucent Luna target as living room. Final swatch and brackets pending. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.\nK02: Nosh Leather Counter Stool – Walnut and Black. Black leather and walnut-finished frame; counter-height.\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.",
+    "productIds": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "WSH03",
+      "K02"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": [
+      {
+        "prompt": "Edit IMAGE1 only. Retain exact camera, dining table walnut Seno, brass chandelier, actual kitchen, gridded windows, motorized translucent shades, sideboard, blue rug and light. Fix chair count to EXACTLY EIGHT matching Article Nosh walnut/green chairs: THREE on left long side, THREE on right long side, ONE at near short end and ONE at far short end. Remove all excess chairs; do not leave any fourth chair in either long-side row. Image2 is same layout from other side and shows intended eight-chair arrangement. Keep sideboard and paths clear. No other changes, labels or text. Photorealistic.",
+        "refs": [
+          "/Users/samiola/.codex/generated_images/01a24836-dd93-77a3-bc20-cc5304b642da/exec-c61c87a0-8d11-4d28-84fd-ff20dd9c0160.png",
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/dining-motorized-shades.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "room": "kitchen",
+    "image": "kitchen-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/consultant/room-angle-hd/0365s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/consultant/room-angle-hd/0365s.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/kitchen-selected-products.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Kitchen & island. Camera: From the cooking side, along the working aisle with sink/island to the left and range/hood to the right. The view terminates toward the living room.\nArchitecture locks: Keep island faucet, sink, fixed range wall, pendants, light-oak cabinets, opening and remote fireplace/pool glass unaltered.\nExisting or fixed items: Built-in island, range and pendants.\nConsistency / fit rules: Working aisle is the useful angle for runner. The row of K02 stools is on the far side of the island and may be completely hidden. For a more oblique wide view choose listing12; do not move stools into the cook lane.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nK01: LÄTTBETONG Runner, flatwoven - beige/light brown 2 ' 7 \"x8 ' 2 \". beige, brown\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.",
+    "productIds": [
+      "K01"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": [
+      {
+        "prompt": "Edit IMAGE1 minimally, preserving exact kitchen camera, walls, fixtures, cabinetry, island, sink, brass faucet, pendants, cooking aisle and beige runner. The counter stools glimpsed at far left must be the BLACK LEATHER and WALNUT Article Nosh stools in IMAGE2, not ivory upholstery. Keep stools on FAR side of island, never in cook lane. Through the far living opening replace seller white sofa staging with the TWO GRAY owned sofas consistent with IMAGE3, and replace pale geometric art over fireplace with the green floral framed art from IMAGE3. Far pool glass gets matching warm-white translucent roller shades as IMAGE3, keeping actual muntins. These are distant background details, do not relocate walls or furniture to bring them into view. Remove seller vase/flowers on island. No extra pieces, people, labels or text.",
+        "refs": [
+          "/Users/samiola/.codex/generated_images/01a24836-dd93-77a3-bc20-cc5304b642da/exec-d766b2ff-4038-4a66-8014-b3df1de111c2.png",
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/kitchen-selected-products.jpg",
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/living-motorized-shades.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "room": "sam",
+    "image": "sam-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/listing-photos/listing-22.webp",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/listing-photos/listing-22.webp",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/sam-selected-products.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/S01.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Sam’s office. Camera: True reverse, toward the large front window. Smaller windows on both sides and the round pendant line up around it.\nArchitecture locks: Retain blue-green wall, exact front window grids and side windows, pendant, wood window trim and original daylight. Opposite built-in wall should remain out of view.\nExisting or fixed items: Wood desk, cognac office chair, arc lamp wherever excerpted.\nConsistency / fit rules: Two Sanna chairs still face the desk, so show their backs or side profiles here. Keep desk tied to same first-view placement. Do not set visitor chairs facing back into the front window because listing staging differs.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nS01: Sanna 29″ Chair – Kinsey oatmeal, walnut frame. Kinsey oatmeal upholstery; walnut wood frame. Exact variant 10012409/K15/O03/WA.\nS02: Indie Hand-Loomed Wool Rug in Coffee, Size 9' x 12'. Coffee · Wool Rug · 9' x 12'\nS03: FSC-Certified Solid Oak Accent Table in Natural, Size 18\" End Table. Natural FSC-certified solid oak, clear matte finish; 18-inch end-table option.\nS04: RÖDFLIK Desk lamp - gray-green. gray, green · Metal\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.",
+    "productIds": [
+      "S01",
+      "S02",
+      "S03",
+      "S04"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": [
+      {
+        "prompt": "Create one photorealistic REVERSE VIEW of the furnished office in IMAGE2, using the ACTUAL HOUSE camera/architecture in IMAGE1. Preserve exactly the three windows, blue-green walls, grids, pendant and daylight of IMAGE1; discard its seller staging. IMAGE3 is exact oatmeal/walnut Sanna visitor chair. CRITICAL PHYSICAL ORIENTATION: camera now stands at the BUILT-INS BEHIND SAM, looking toward large front window. From front to back: (1) cropped stitched BACK of single cognac owner chair closest to lens, its seat FACES AWAY toward large center window; (2) original warm wood desk just beyond owner chair, seen from its WORKING EDGE, desktop monitor SCREEN FACES THIS CAMERA, on image-right if visible; (3) TWO oatmeal/walnut Sanna visitor chairs PAST desk, nearer window, FACING BACK TOWARD CAMERA/OWNER. Show their SEAT FRONTS and INNER cushions, not wooden backs; desk may hide lower parts. Small round natural-oak three-plank-leg side table stays BETWEEN visitor chairs past desk toward window. Tall curved-wood arc lamp stands along image-LEFT sidewall, not right (the lamp was right in opposite view). Sage dome desk lamp stays on same physical desk end, now image-left if visible. Deep coffee patterned wool rug under entire desk/visitor group. No extra seats against glass. Cropping is better than moving furniture. Do not merely put image2 arrangement against window background; this camera sees furniture FROM ITS OPPOSITE SIDE. No people, text, labels or new decor.",
+        "refs": [
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/listing-photos/listing-22.webp",
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/sam-selected-products.jpg",
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/S01.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "room": "primary",
+    "image": "primary-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/consultant/room-angle-hd/0607s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/consultant/room-angle-hd/0607s.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/primary-motorized-shades.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/M04.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Primary bedroom. Camera: A second three-quarter sightline from the bath side of the bedroom, across the bed to the patio doors and the facing dresser wall.\nArchitecture locks: Keep dark four-panel patio glazing, surrounding trim, hinge-side door to right, original globe chandelier, two bedside openings in their actual positions, with cropping as photographed.\nExisting or fixed items: Owned gray California king, walnut nightstands and teal bench.\nConsistency / fit rules: Shows dresser wall that primary view crops away. Preserve floor route from bath to door. Bed, bench and dresser are conditional on real footprints. Do not invent an end-on reverse angle absent from footage.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nM01: Crate & Barrel Orly wool-blend rug, Ivory, 9 × 12 ft. Ivory · 9 × 12 ft · SKU 194521\nM02: Quince organic cotton stripe-stitch quilt and sham set, White, King/Cal King. White · King/Cal King · quilt + 2 king shams · SKU32125217243247\nM03: Crate & Barrel Eino ivory ceramic table lamp, 26.5 in. Ivory ceramic · ivory linen shade · SKU 409842\nM04: Article Lenia six-drawer double dresser, Walnut. 6 drawers · Walnut\nWSH01: Motorized blackout roller shades for downstairs primary bedroom. Lutron Serena Smart Roller with white architectural metal fascia, regular roll, warm ivory/soft-white opaque Luna Blackout fabric target. Final sample and mounting detail pending. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.",
+    "productIds": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "WSH01"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": [
+      {
+        "prompt": "Edit IMAGE1 minimally. Replace only the tall BUTTON-TUFTED gray bed headboard with the owners smooth, unbuttoned dark-gray upholstered rectangular California king headboard seen in IMAGE2. No buttons, tufting or studs. Keep bed position, white quilt, walnut nightstand, ivory lamp, teal bench, walnut dresser, rug, patio glazing, motorized shades, chandelier, walls and camera of IMAGE1 exactly unchanged. No other edits, text or people.",
+        "refs": [
+          "/Users/samiola/.codex/generated_images/01a24836-dd93-77a3-bc20-cc5304b642da/exec-94b1fa29-a2d8-4e4f-8030-d017fab27aa1.png",
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/primary-motorized-shades.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "room": "guest",
+    "image": "guest-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/consultant/room-angle-hd/0240s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/consultant/room-angle-hd/0240s.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/guest-selected-products.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Guest bedroom. Camera: From the window/chair end across the headboard and foot of the guest bed toward the closet and entry hall.\nArchitecture locks: Keep the two distinct openings on far wall, full-height glazing at right, ceiling fixtures, sage wall and bed orientation. Door swings and route must both remain open.\nExisting or fixed items: Owned gray queen and walnut nightstands, gray chair where visible.\nConsistency / fit rules: Dresser remains between window openings if outside this crop. Do not place it between the entry/closet doors; first-view placement would conflict.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nG01: Article Berge rug, Blue Wash, 8 × 10 ft. Blue Wash · 8 × 10 ft · SKU25880\nG02: Quince organic cotton stripe-stitch quilt and sham set, White, Full/Queen. White · Full/Queen · quilt + 2 standard shams · SKU32125217210479\nG03: Crate & Barrel Eino ivory ceramic table lamp, 26.5 in. Ivory ceramic / linen · SKU409842\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.",
+    "productIds": [
+      "G01",
+      "G02",
+      "G03"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": []
+  },
+  {
+    "room": "elliott",
+    "image": "elliott-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/tour-hd/0785s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/tour-hd/0785s.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/elliott-low-plush-storage-v2.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/E07.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Elliott’s bedroom. Camera: From the entry side, looking into the dormer/window-seat end and adjacent gray closet door. This is the bed-focused counterpart to the existing storage view.\nArchitecture locks: Keep the exact sloping ceiling planes, wicker light, dark closet door, oak floor, paired window, built-in drawer seat and actual opening widths. Bath opening is confirmed at the opposite side of the dormer in 0790/0799; do not invent it within the 0785 crop.\nExisting or fixed items: Owned wood twin and small original nightstand; retain bench drawers.\nConsistency / fit rules: Use 0790 instead if bath opening needed on right; existing title overlay can be removed in the furnished illustration. No LEGO or general toys. Place the bed on the free side only where compatible with 0826 cubbies and desk; preserve both closet door and access to drawer bank. A partial bed is preferable to an implausible fully visible footprint.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nE01: Article Berge rug, Blue Wash, 8 × 10 ft. Blue Wash · 8 × 10 ft · SKU25880\nE02: Quince European linen box quilt, Navy, Twin. Navy · Twin · quilt only · SKU46443756650666\nE07: RoomMates Avengers Assemble personalization decal kit. One RoomMates RMK2240GM peel-and-stick kit, 108 pieces; user-applied.\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.\nShow the owned WOOD TWIN bed and small wood nightstand in the free wall stretch at the LEFT edge of image 1, partially cropped if necessary, with navy quilt, white sheets and blue-wash rug. Keep closet door and drawer-seat access clear. The low stuffie cubbies and desk seen in image 2 are toward the ENTRY BEHIND THIS CAMERA and must NOT be duplicated at the window. Image 3 is the selected Avengers wall-decal style: put a modest Avengers superhero grouping above the twin bed if this wall is in crop. No LEGO or general toys here. Keep all sloped ceiling shapes unchanged.",
+    "productIds": [
+      "E01",
+      "E02",
+      "E07"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": [
+      {
+        "prompt": "Photorealistic furnishing edit of IMAGE1, an empty bedroom in the actual house. Preserve exactly its camera, sloping ceiling, closet door, paired window, built-in drawer seat, pendant light and floor. IMAGE2 shows the same room from its entry end, with low storage and desk near entry BEHIND this camera; do not duplicate those units at window. Add one small wooden TWIN bed with navy quilt and white sheets along the clear LEFT wall, mostly cropped at left edge if needed, plus one small wooden nightstand and a blue-wash area rug. Leave the gray closet door and built-in drawers fully usable. Keep all openings and narrow floor routes; do not enlarge room. Remove the video title overlay. No people, toys, extra furniture, labels, graphic text or collage. The separately selected wall graphic is shown on the project product board.",
+        "refs": [
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/tour-hd/0785s.jpg",
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/elliott-low-plush-storage-v2.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "room": "jessica",
+    "image": "jessica-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/consultant/room-angle-hd/0925s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/consultant/room-angle-hd/0925s.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/jessica-selected-products.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Jessica’s office. Camera: True opposite from the ensuite side toward the paired window overlooking the pool, with projecting entry wall to the right of the picture.\nArchitecture locks: Preserve rectangular gridded window, actual sill, recessed or stepped ceiling visible left, blank rear wall and projecting right wall return. No invented built-ins or dormer.\nExisting or fixed items: Existing window and ceiling.\nConsistency / fit rules: Show the room side of the same desk and chair, not a second desk. Sideboard near bath can be off-camera; leave approach to door at right uninhibited.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nJ01: Krossa 58.5″ Desk – Walnut. Walnut with brass-tone hardware; two drawers on one side.\nJ02: GRÖNFJÄLL Office chair with armrests - Letafors gray/black. GRÖNFJÄLL Office chair with armrests - Letafors gray/black\nJ03: Merritt Rug in Natural, Size 8' x 10'. Natural · Wool Rug · 8' x 10'\nJ05: Otio 26″ Velvet Lounge Chair – Walnut and Hale Fir Green. Walnut frame, Hale Fir Green performance velvet.\nJ06: RANARP Work lamp - off-white. white · Metal\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.",
+    "productIds": [
+      "J01",
+      "J02",
+      "J03",
+      "J05",
+      "J06"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": [
+      {
+        "prompt": "Create one photoreal reverse view of this SAME office. IMAGE1 is actual target camera/architecture; IMAGE2 establishes furniture location from opposite side; IMAGE3 is exact Article Krossa walnut desk. Lock IMAGE1 camera/window/wall returns/ceiling. Camera is at bathroom looking toward pool window. KEEP DESK FACING SAME PHYSICAL WAY AS IMAGE2: BLACK TASK CHAIR BACK nearest camera in foreground, its seat FACING AWAY toward window. Desk lies BEYOND chair between it and window. See WORKING side of desk and open laptop SCREEN toward camera/owner. Do NOT put owner chair between desk and window. White RANARP task lamp on IMAGE-LEFT desk end in this reverse view. Green angular walnut lounge chair beyond desk near far LEFT wall, facing into room, no second desk. Pale natural rectangular rug beneath workstation. Sideboard behind camera may be omitted. No new decor, furniture, doors, text or people. Furniture may be cropped naturally to retain true camera and orientation.",
+        "refs": [
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/consultant/room-angle-hd/0925s.jpg",
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/jessica-selected-products.jpg",
+          "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/J01.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "room": "flexbed",
+    "image": "flexbed-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/tour-hd/0842s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/tour-hd/0842s.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/upstairs-guest-queen.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Upstairs guest suite. Camera: Reverse from the dormer toward the three distinct doors/openings, black fan above.\nArchitecture locks: At left retain open bathroom/vanity, center-left open hall door, right closed gray door below ceiling slope. Exact fan, floor direction and kneewall intersection matter.\nExisting or fixed items: Original bath, fan, dark window bench behind camera.\nConsistency / fit rules: Queen and one lamp or nightstand appear only where the actual bed-axis intersects this reverse crop. Mirror the same bed position, never horizontal-flip architecture. Do not use a view of the ensuite as second bedroom view.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nUG01: Article Lenia Queen upholstered bed, Walnut and Flou Moss. Queen; walnut frame, Flou Moss upholstered headboard; wood slats included; no box spring.\nUG04: Article Berge rug, Blue Wash, 8 × 10 ft. Blue Wash · 8 × 10 ft · SKU25880\nUG06: Quince organic cotton stripe-stitch quilt and sham set, White, Full/Queen. White · Full/Queen · quilt + 2 standard shams · SKU32125217210479\nUG08: Quince Premium Down Alternative Pillow, medium standard. Standard, medium; cotton sateen shell, hypoallergenic microfiber fill, white. Each purchase unit contains one sleeping pillow.\nUG10: IKEA RANARP adjustable bedside reading lamp, off-white. Off-white powder-coated steel, brass-color accents, adjustable arm/head, E26 bulb sold separately.\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.",
+    "productIds": [
+      "UG01",
+      "UG04",
+      "UG06",
+      "UG08",
+      "UG10"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": []
+  },
+  {
+    "room": "foyer",
+    "image": "foyer-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/consultant/room-angle-hd/0161s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/consultant/room-angle-hd/0161s.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/foyer-selected-products.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Entry & landing. Camera: Reverse three-quarter toward entry glazing, transom and front door, with the curved stair rising at right.\nArchitecture locks: Preserve exact stair curve, plaster stringer/wood handrail, right stair rise, adjacent window under paired transoms, door muntins and wall under stair.\nExisting or fixed items: Sculptural stair, installed entry light.\nConsistency / fit rules: Keep bench and round brass mirror at original under-stair wall and in the actual visible sliver if cropped. Console and lamp form an unselected alternate, do not show both versions together.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nF06: Rain Handwoven Jute Rug in Natural, Size 5' x 8'. Natural · Jute Rug · 5' x 8'\nF07: Oak and Performance Boucle Storage Bench in Ivory. Ivory performance bouclé, oak base, lift-top storage. Bench and console are different functions; both need field placement.\nF08: LINDBYN Mirror - gold 31 1/2 \". gold\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.",
+    "productIds": [
+      "F06",
+      "F07",
+      "F08"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": []
+  },
+  {
+    "room": "patio",
+    "image": "patio-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/consultant/room-angle-hd/1036s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/consultant/room-angle-hd/1036s.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/patio-selected-products.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Covered patio. Camera: Cross from the lounge toward the grill and dining end.\nArchitecture locks: Preserve black glazed door left, slim black-framed window, exact weathered brick returns, fixed grill and wood-clad hood, right-end glazing and wood ceiling.\nExisting or fixed items: Built-in grill and hood, existing fixed ceiling/fans.\nConsistency / fit rules: Teak dining is primary foreground, lounge is behind the camera. Do not add a portable grill, relocate hood or put TV above grill. Chairs must leave clear space in front of hot grill; actual clearance still needs measurement.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nP01: FSC-Certified Linear Solid Teak Outdoor Dining Table in Natural Teak, Size 84\". Natural Teak · Teak · 84\"\nP02: Solid Teak Outdoor Dining Armchair in Natural Teak/Canvas. Solid teak dining armchair, Sunbrella canvas cushion; this selection replaces the earlier woven-rope concept.\nP05: BLANDA MATT Serving bowl - bamboo 11 \". beige · Bamboo\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.",
+    "productIds": [
+      "P01",
+      "P02",
+      "P05"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": []
+  },
+  {
+    "room": "pool",
+    "image": "pool-reverse.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/listing-photos/listing-05.webp",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/listing-photos/listing-05.webp",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/pool-selected-products.jpg"
+    ],
+    "prompt": "Create ONE photorealistic furnished room image. Edit image 1, the ACTUAL HOUSE photographed from the requested second viewpoint. Preserve image 1's camera, field of view, room shape, EXACT windows/doors/stairs/built-ins/ceiling and material finishes. Image 2 is the EXISTING FURNITURE PROPOSAL for the SAME ROOM from another angle: reproduce that furniture arrangement, finishes and products as seen from camera 1. Do not imitate image 2's architecture or camera. This is NOT a new room and NOT an alternative furniture layout. No text, logos, watermark, labels, collage or inset. Remove video title overlays/people, not house elements.\nRoom: Pool & lawn. Camera: Reverse pool-length sightline toward the rear fence and centered short end, with the spa at camera end and gridded black glazing at right.\nArchitecture locks: Preserve rectangular pool edge, square integral spa, exact coping and paver/grass grid, fence and glass-wall side.\nExisting or fixed items: Pool/spa and lawn.\nConsistency / fit rules: Looking AWAY from the covered patio toward the fenced lawn, the original concept’s two chaises and umbrella belong in the DISTANT lawn at the far short end of the pool (near-left in the original house-facing concept), not in the near paver-grid foreground. Far lawn depth, clearance, and ballast footprint remain unmeasured; the two chaises will look small or partly occluded, not room-scale in foreground.\nPurchased furniture to show ONLY where physically visible in this camera (partial crops and items hidden behind camera are correct):\nO01: Solid Teak Outdoor Chaise Lounge in Natural Teak/Canvas. Solid teak, natural finish, canvas quick-dry cushions.\nO02: Haven Side Table – Concrete. Natural grey concrete top and solid teak base. Variant 41230259617872. Two tables, priced individually.\nO03: SVALÖN / IGGÖN Hanging umbrella with base - light grey-beige/dark gray 118 1/8x78 3/4 \". SVALÖN / IGGÖN Hanging umbrella with base - light grey-beige/dark gray 118 1/8x78 3/4 \"\nWarm comfortable refined style, natural realistic light. Retain open circulation, real doors and glazing. Do not add artwork, furniture, lamps or decor other than what appears in image 2 or the listed products. No people. Match recognizable product shapes; images are design illustrations, not a guarantee of fit.\nCRITICAL: Image 2 shows only TWO new chaises on the lawn at the far short end in camera 1. In image 1 put that same pair SMALL AND DISTANT at the far fence/end of pool, with one umbrella and two side tables. Never add chairs to near spa coping or paver/grass grid. Keep water, spa and path exact.",
+    "productIds": [
+      "O01",
+      "O02",
+      "O03"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": []
+  },
+  {
+    "room": "utility",
+    "image": "utility-bath-vanity.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/listing-photos/listing-29.webp",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/listing-photos/listing-29.webp",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/U01.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/U01H.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/U03.jpg"
+    ],
+    "prompt": "Edit image 1 into a restrained photorealistic outfitting concept for this EXACT house. Lock camera, every opening, wall, floor, cabinetry, plumbing and lighting. Remaining images are exact accessories to reproduce. Show one bamboo SALUDING hamper tucked at a free wall, white BROKGLIM towels folded on vanity. No stools in this view. Keep all vanity drawers usable. No text, labels, collage, people or unpriced decoration. This is not a renovation.",
+    "productIds": [
+      "U01",
+      "U01H",
+      "U03"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": []
+  },
+  {
+    "room": "utility",
+    "image": "utility-bath-shower.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/listing-photos/listing-27.webp",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/listing-photos/listing-27.webp",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/U01.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/U01H.jpg"
+    ],
+    "prompt": "Edit image 1 into a restrained photorealistic outfitting concept for this EXACT house. Lock camera, every opening, wall, floor, cabinetry, plumbing and lighting. Remaining images are exact accessories to reproduce. Add only a neatly folded white BROKGLIM towel on the existing safe dry ledge if visible; no new hardware or cabinetry. Shower/tub/door geometry unchanged. No text, labels, collage, people or unpriced decoration. This is not a renovation.",
+    "productIds": [
+      "U01",
+      "U01H"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": []
+  },
+  {
+    "room": "utility",
+    "image": "utility-laundry.jpg",
+    "tool": "Built-in image generation",
+    "source": "work/consultant/room-angle-hd/0545s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/consultant/room-angle-hd/0545s.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/products/U03.jpg"
+    ],
+    "prompt": "Edit image 1 into a restrained photorealistic outfitting concept for this EXACT house. Lock camera, every opening, wall, floor, cabinetry, plumbing and lighting. Remaining images are exact accessories to reproduce. One bamboo SALUDING lined hamper with lid beneath existing clear counter space where it fits. Do not hide hookups or obstruct door. No extra washer/dryer purchases or invented cabinetry. No text, labels, collage, people or unpriced decoration. This is not a renovation.",
+    "productIds": [
+      "U03"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": []
+  },
+  {
+    "room": "bonus",
+    "image": "bonus-tv-surround.jpg",
+    "tool": "Built-in image generation",
+    "source": "outputs/royal-crest/assets/tour-hd/0961s.jpg",
+    "references": [
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/outputs/royal-crest/assets/bonus-movie-tv.jpg",
+      "/Users/samiola/Documents/Codex/2026-12-05/i-w/work/product-references/SURROUND-Q990H.jpg"
+    ],
+    "prompt": "Edit the FIRST image, retaining this exact movie-room camera, dimensions, white walls, window, fan, existing TV position, deep pale sectional with chaise at window end, ottoman, rug and small round drinks table. The SECOND image is the selected Samsung HW-Q990H sound system. Replace the old front soundbar with the second image long black bar centered beneath the TV. Replace the old tall subwoofer by the Samsung compact roughly 10-inch cube sub near the TV/window end of wall, clear of aisle. Add the TWO small black Samsung physical rear speakers on wall mounts on the sofa-side right wall, one toward each end of the listening seats, no higher than practical seated-ear-height plus clearance; nearest rear may be partly cropped at right frame. They need plausible space for upward/side drivers. Do not enlarge, change or add windows/doors. No cables crossing walking routes, new furniture, text or diagram. Photorealistic conditional placement illustration, natural light.",
+    "productIds": [
+      "MVTV01",
+      "MV01",
+      "MV02",
+      "B08",
+      "MVSR01",
+      "MVSR02"
+    ],
+    "geometry": "Actual source camera; unmeasured design illustration",
+    "revisionHistory": []
   }
 ]

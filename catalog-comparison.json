@@ -1,20 +1,26 @@
 {
-  "current": "selected-products-9",
-  "replaces": "selected-products-8",
+  "current": "selected-products-10",
+  "replaces": "selected-products-9",
   "addedIds": [
+    "MVSR01",
+    "MVSR02"
+  ],
+  "retiredIds": [
+    "MVAV01"
+  ],
+  "retainedActiveIds": 123,
+  "pricedChangeIds": [
     "WSH01",
-    "WSH02",
-    "WSH03"
+    "WSH03",
+    "WSH02"
   ],
-  "retiredIds": [],
-  "priorActiveItemsPreserved": 121,
-  "allPriorPricesAndQuantitiesUnchanged": true,
-  "archive": "OLDER VERSIONS/2026-12-06 catalog 8 before three-room motorized shades",
-  "dispositions": [
-    "All121 prior active lines retained. W01 adds explanatory note but stays excluded.",
-    "Three selected room-package quotes have null prices; no actual shade quantity or fabricated house price.",
-    "Three room visuals add proposed shades and remotes. Existing architecture/furniture preserved; panel count and fabric provisional.",
-    "Existing shared links retain selections. Requested scope joins older local saved plans; W01 off."
-  ],
-  "twin": "No Word twin; current HTML built from current JSON/UI."
+  "allUnrelatedPricesAndQuantitiesUnchanged": true,
+  "roomIdsPreserved": true,
+  "archive": "OLDER VERSIONS/2026-12-06 catalog 9 before shade allowances surround and angle galleries",
+  "dispositions": {
+    "MVAV01": "Full original record in retiredItems and catalog9 archive; no ID reused.",
+    "WSH01/02/03": "Scope IDs retained; null values replaced by 7000/8000/7000 installed estimates.",
+    "galleries": "15 room pages with 33 named views. Existing source evidence retained; two unaltered bath/mudroom references clearly labeled."
+  },
+  "twin": "No Word twin applies."
 }

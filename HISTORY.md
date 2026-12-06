@@ -41,3 +41,15 @@ contact/order. Original before/after hashes in archive README. No Word twin.
 | Retired snapshot | Destination | Comparison | Current pointers | Twin |
 | --- | --- | --- | --- | --- |
 | Catalog8 model/UI/readme/price/visual/cost/receipt | OLDER VERSIONS/2026-12-06 catalog 8 before three-room motorized shades/ | SHA256 before=after; all121 lines retained | README/model/app/visuals/scope/register/receipts | None |
+
+
+2026-12-06: Catalog10 adds source-matched multi-angle room galleries, three installed
+shade allowances totaling $22,000 pretax and physical Samsung rear-speaker audio.
+All15 room IDs retained. One old JBL line retires with its original record; two
+new audio IDs added. The three shade IDs retain scope and receive provisional prices.
+Every other retained product price and quantity is unchanged. Catalog9 source/data,
+UI, costs, price/visual registers and receipts archived with matching SHA256 hashes
+before modification; archive README records each. Current README, data, price/visual
+registers, budget scenarios and publication pointers repointed to catalog10.
+No Word twin or War Room receipt applies. Source camera matching and orientation
+review includes independent Astra review; source/model fit remains unmeasured.

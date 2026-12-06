@@ -70,12 +70,12 @@
       "id": "WSH01",
       "room": "primary",
       "name": "Motorized blackout roller shades for downstairs primary bedroom",
-      "basis": "Custom installed quote pending",
-      "unit": null,
+      "basis": "Provisional installed estimate",
+      "unit": 7000,
       "qty": 1,
       "quoteScopeQty": 1,
       "selection": "Included in requested scope",
-      "priceEvidence": "Site measurement and opening schedule required for an installed amount. No amount included in known-price total.",
+      "priceEvidence": "Planning estimate of $7,000 before tax. $5,700 for shades, fascia, compatible power and one grouped remote. $1,300 for measuring, delivery, installation and programming. Pricing assumes 6 roller sections pending field measurement. Replace the allowance with the measured installer quote.",
       "configuration": "Lutron Serena Smart Roller with white architectural metal fascia, regular roll, warm ivory/soft-white opaque Luna Blackout fabric target. Final sample and mounting detail pending. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.",
       "dimensions": "No opening widths, drops, installation recess depths or motor counts verified.",
       "url": "https://www.serenashades.com/design-your-shade/?style=roller",
@@ -84,26 +84,42 @@
       "survey": "Two narrow openings flank the headboard. Include the black-framed multi-panel patio-door glass as well as all fixed glazing in this room; measure sidelights, fixed glass, active door and handles separately.",
       "privacy": "Blackout describes transmission through the cloth. A standard roller admits light around its sides and hem. Have installer propose an overlapping outside mount where feasible or a compatible light-blocking channel solution if near-darkness is required; confirm hardware and actual-room sample before promising darkness.",
       "availability": "Made to order; confirm achievable configuration, local installation, tax, freight and lead time per opening.",
-      "purchaseUnit": "One measured room package, not one individual shade",
-      "quotePending": true,
+      "purchaseUnit": "One installed room package",
+      "quotePending": false,
       "category": "Window coverings",
       "optional": "targetedshades",
       "rendered": true,
       "visualReference": true,
       "priceCheckedOn": "2026-12-06",
       "product": "products/WSH01.jpg",
-      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire."
+      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire.",
+      "measuredQuotePending": true,
+      "allowanceBreakdown": {
+        "room": "primary",
+        "illustrativeRollers": 6,
+        "assumedGroups": "Two bedside windows and four patio-glass sections.",
+        "fabric": "Opaque blackout",
+        "hardwareAndControls": 5700,
+        "measureDeliveryInstallSetup": 1300,
+        "installedPretax": 7000
+      },
+      "sources": [
+        "https://www.serenashades.com/products/roller-shades/",
+        "https://capitoltechnologygroup.com/blog/item/lutron-motorized-shades-cost-austin-houston-tx",
+        "https://www.exoticshades.com/lutron-vs-crestron"
+      ],
+      "provisionalEstimate": true
     },
     {
       "id": "WSH02",
       "room": "living",
       "name": "Motorized light-filtering privacy roller shades for downstairs living room",
-      "basis": "Custom installed quote pending",
-      "unit": null,
+      "basis": "Provisional installed estimate",
+      "unit": 8000,
       "qty": 1,
       "quoteScopeQty": 1,
       "selection": "Included in requested scope",
-      "priceEvidence": "Site measurement and opening schedule required for an installed amount. No amount included in known-price total.",
+      "priceEvidence": "Planning estimate of $8,000 before tax. $6,500 for shades, fascia, compatible power and one grouped remote. $1,500 for measuring, delivery, installation and programming. Pricing assumes 6 roller sections pending field measurement. Replace the allowance with the measured installer quote.",
       "configuration": "Lutron Serena Smart Roller with white architectural metal fascia, regular roll, warm-white fine-textured translucent Luna target. Sample pale Luna colors and confirm nighttime silhouettes from outside. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.",
       "dimensions": "No opening widths, drops, installation recess depths or motor counts verified.",
       "url": "https://www.serenashades.com/design-your-shade/?style=roller",
@@ -112,26 +128,42 @@
       "survey": "Include the two windows around the fireplace and both fixed pool-facing glass and patio-door glazing. Identify operating leaves and traffic, measure each bank and mullion, and protect access to the patio.",
       "privacy": "Translucent cloth diffuses daylight and obscures a defined exterior view, while nearby people may still appear as silhouettes when the room is lit. Avoid open-weave/solar cloth as sole privacy solution; test the sample from outside after dark.",
       "availability": "Made to order; confirm achievable configuration, local installation, tax, freight and lead time per opening.",
-      "purchaseUnit": "One measured room package, not one individual shade",
-      "quotePending": true,
+      "purchaseUnit": "One installed room package",
+      "quotePending": false,
       "category": "Window coverings",
       "optional": "targetedshades",
       "rendered": true,
       "visualReference": true,
       "priceCheckedOn": "2026-12-06",
       "product": "products/WSH02.jpg",
-      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire."
+      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire.",
+      "measuredQuotePending": true,
+      "allowanceBreakdown": {
+        "room": "living",
+        "illustrativeRollers": 6,
+        "assumedGroups": "Two fireplace windows and four pool-facing sections.",
+        "fabric": "Translucent privacy",
+        "hardwareAndControls": 6500,
+        "measureDeliveryInstallSetup": 1500,
+        "installedPretax": 8000
+      },
+      "sources": [
+        "https://www.serenashades.com/products/roller-shades/",
+        "https://capitoltechnologygroup.com/blog/item/lutron-motorized-shades-cost-austin-houston-tx",
+        "https://www.exoticshades.com/lutron-vs-crestron"
+      ],
+      "provisionalEstimate": true
     },
     {
       "id": "WSH03",
       "room": "dining",
       "name": "Motorized light-filtering privacy roller shades for downstairs dining room",
-      "basis": "Custom installed quote pending",
-      "unit": null,
+      "basis": "Provisional installed estimate",
+      "unit": 7000,
       "qty": 1,
       "quoteScopeQty": 1,
       "selection": "Included in requested scope",
-      "priceEvidence": "Site measurement and opening schedule required for an installed amount. No amount included in known-price total.",
+      "priceEvidence": "Planning estimate of $7,000 before tax. $5,600 for shades, fascia, compatible power and one grouped remote. $1,400 for measuring, delivery, installation and programming. Pricing assumes 5 roller sections pending field measurement. Replace the allowance with the measured installer quote.",
       "configuration": "Lutron Serena Smart Roller with white architectural metal fascia, regular roll, same warm-white fine-textured translucent Luna target as living room. Final swatch and brackets pending. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.",
       "dimensions": "No opening widths, drops, installation recess depths or motor counts verified.",
       "url": "https://www.serenashades.com/design-your-shade/?style=roller",
@@ -140,15 +172,111 @@
       "survey": "Include fixed glazing in the panoramic bank and end window and every patio-door glazed section serving this room. Establish actual operating leaves and room boundaries on site; avoid counting a shared opening twice.",
       "privacy": "Match the living room’s daylight diffusion; test with dining lights on after dark before accepting privacy.",
       "availability": "Made to order; confirm achievable configuration, local installation, tax, freight and lead time per opening.",
-      "purchaseUnit": "One measured room package, not one individual shade",
-      "quotePending": true,
+      "purchaseUnit": "One installed room package",
+      "quotePending": false,
       "category": "Window coverings",
       "optional": "targetedshades",
       "rendered": true,
       "visualReference": true,
       "priceCheckedOn": "2026-12-06",
       "product": "products/WSH03.jpg",
-      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire."
+      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire.",
+      "measuredQuotePending": true,
+      "allowanceBreakdown": {
+        "room": "dining",
+        "illustrativeRollers": 5,
+        "assumedGroups": "Four panoramic sections and one end window.",
+        "fabric": "Translucent privacy",
+        "hardwareAndControls": 5600,
+        "measureDeliveryInstallSetup": 1400,
+        "installedPretax": 7000
+      },
+      "sources": [
+        "https://www.serenashades.com/products/roller-shades/",
+        "https://capitoltechnologygroup.com/blog/item/lutron-motorized-shades-cost-austin-houston-tx",
+        "https://www.exoticshades.com/lutron-vs-crestron"
+      ],
+      "provisionalEstimate": true
     }
-  ]
+  ],
+  "budgetStatus": "Three provisional installed room allowances are priced and included, pending measured installer quotes.",
+  "allowanceReview": {
+    "decision": "Carry $22,000 USD for the three requested rooms, installed and before project tax and contingency. Replace each room allowance when an itemized measured quote arrives.",
+    "currency": "USD",
+    "roomAllowances": [
+      {
+        "room": "primary",
+        "illustrativeRollers": 6,
+        "assumedGroups": "Two bedside windows and four patio-glass sections.",
+        "fabric": "Opaque blackout",
+        "hardwareAndControls": 5700,
+        "measureDeliveryInstallSetup": 1300,
+        "installedPretax": 7000
+      },
+      {
+        "room": "living",
+        "illustrativeRollers": 6,
+        "assumedGroups": "Two fireplace windows and four pool-facing sections.",
+        "fabric": "Translucent privacy",
+        "hardwareAndControls": 6500,
+        "measureDeliveryInstallSetup": 1500,
+        "installedPretax": 8000
+      },
+      {
+        "room": "dining",
+        "illustrativeRollers": 5,
+        "assumedGroups": "Four panoramic sections and one end window.",
+        "fabric": "Translucent privacy",
+        "hardwareAndControls": 5600,
+        "measureDeliveryInstallSetup": 1400,
+        "installedPretax": 7000
+      }
+    ],
+    "assumptions": {
+      "installedPackage": "One motorized single-layer shade per illustrative section. Hardware includes fabric, motor, brackets, white fascia, compatible power hardware or initial batteries and one grouped Pico per room. No separate remote purchase. Survey includes all fixed and patio-door glass in these rooms. Identify operating leaves, handle clearance, accessible raised position and any independent controls at survey.",
+      "power": "Use existing low-voltage wiring only where validated for the selected motor; otherwise budget battery motors. No smart hub, new whole-house wiring, ceiling pockets or construction assumed.",
+      "differenceBetweenRooms": "Living and dining carry higher average hardware costs per roller for the tall glazed banks. Primary includes two assumed smaller units. Actual dimensions, quantities, fabric grade, room boundaries and labor are unverified. These room component splits are judgmental cost allocations, not retailer unit prices.",
+      "includedCosts": "Delivery, measuring, installation, grouping and commissioning are included in the service allowance. No separate installation or freight on top for these rooms unless the measured proposal identifies a difference.",
+      "measurementRisk": "Size limits may require different divisions, a dealer-level WIDR model, or another custom treatment. Special access, separate active-door controls and any requested blackout channels require explicit quote lines. Outside-range bids remain possible.",
+      "excludedCosts": "Project tax and general contingency are calculated by the existing project model. Neither is embedded here. The optional whole-house window-treatment line remains off; exclude these scopes from any future overlapping package."
+    },
+    "scenarios": [
+      {
+        "scenario": "Lower planning case",
+        "hardwareAndControls": 14500,
+        "measureDeliveryInstallSetup": 3500,
+        "installedPretax": 18000
+      },
+      {
+        "scenario": "Budgeted case",
+        "hardwareAndControls": 17800,
+        "measureDeliveryInstallSetup": 4200,
+        "installedPretax": 22000
+      },
+      {
+        "scenario": "Higher planning case",
+        "hardwareAndControls": 22200,
+        "measureDeliveryInstallSetup": 5800,
+        "installedPretax": 28000
+      }
+    ],
+    "benchmarkComparison": "At 17 illustrative rollers, the center estimate averages $1,294 installed. Extending the manufacturer's single 48 × 72 starting example to 17 units yields $13,974 before any adjustment for actual dimensions, fabric, installation, or controls. It is a scale check only. The assumed hardware and control package is $3,826 above this comparison. The estimated $4,200 of services is consistent with the Texas installer's broader 15-to-20-window project range.",
+    "sources": [
+      {
+        "publisher": "Lutron Serena",
+        "url": "https://www.serenashades.com/products/roller-shades/",
+        "evidence": "US comparison lists starting $822 for a 4 × 6 foot Serena roller with fascia. Standard online maximum width 96 inches, maximum height 120 inches; wider units go through a professional."
+      },
+      {
+        "publisher": "Capitol Technology Group",
+        "url": "https://capitoltechnologygroup.com/blog/item/lutron-motorized-shades-cost-austin-houston-tx",
+        "evidence": "Austin/Houston installer publishes $13,200–27,500 for hardware, fabric and power panels and $3,300–6,500 for installation, commissioning and scenes on a broader 15–20-window project. Includes integration and mixed wireless or wired configurations; regional comparison only, not a Dallas bid."
+      },
+      {
+        "publisher": "Exotic Shades & Draperies",
+        "url": "https://www.exoticshades.com/lutron-vs-crestron",
+        "evidence": "Installer's pre-tax installed/programmed USD examples for Triathlon battery shades are approximately $1,293 for 72 × 84 inches and $1,475 for 96 × 108 inches. Their E Screen 3% fabric, remotes, hub and delivery assumptions differ from this project's Luna target and grouped remotes; no hardware substitution inferred."
+      }
+    ]
+  }
 }

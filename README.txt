@@ -1,68 +1,65 @@
-ROYAL CREST FAMILY FURNITURE PLAN — CURRENT CATALOG9
-Updated 2026-12-06. Current model: project-data.json. UI: source/app.js / source/template.html.
-Family link: https://samiolaigfk.github.io/home-furniture-review-a24836/
-Shade room views: ?room=primary / ?room=living / ?room=dining
-Budget: ?view=budget | Opening/scope/source record: motorized-shade-scope.json
+ROYAL CREST FAMILY FURNITURE PLAN — CURRENT CATALOG10
+Family link: https://samiolaigfk.github.io/home-furniture-review-a24836/?view=rooms
+Current model: project-data.json. UI source: source/app.js and source/template.html.
 
-REQUESTED SHADES
-Only downstairs primary, living and dining. Fixed windows AND patio-door glass.
-Remote-controlled motorized retractable rollers, slim white metal fascias. Proposed
-Lutron Serena family where qualified by actual sizes: warm-white opaque blackout
-target in primary, coordinated translucent light-filtering living/dining fabric.
-Confirm swatches, nighttime silhouettes and blackout edge gaps. Dealer must size
-each opening and choose a compatible larger roller family if Serena limits fail.
-Roller divisions in the pictures are style proposals, not measured motor counts.
-Use existing shade wiring only after suitable conductors and listed power supply
-are verified; batteries elsewhere. Compatible Serena battery rollers use replaceable
-alkaline D cells, not an assumed rechargeable system. Include accessible battery
-service, one grouped physical remote per room, measurement/install/programming.
-No new whole-house prewire or mandatory smart hub. No vendor contacted or orders placed.
-Check active doors, handles, swings/tracks and raised head clearance before ordering.
+ROOM ANGLES
+All15 room pages have angle thumbnails and previous/next controls, with33 named
+views across the house.31 are furnished concepts; the attached upstairs bath and
+mudroom are explicitly unaltered references. Utility combines labeled separate
+subspaces: two primary-bath cameras, downstairs laundry and mudroom. The camera
+reference switch shows the actual source for the selected view. Galleries do not
+alter checked purchases. Pictures do not redraw when an item is unchecked.
+These are source-matched images, not a measured3D scan or continuous360 panorama.
+No verified upstairs drawing or furniture-fit measurements have been recovered.
+Sources and full generation prompts: room-angle-source-manifest.json,
+room-angle-render-prompts.txt and selected-product-visuals.json. Retailer photos
+and product links identify actual models; renders approximate shape and scale.
 
-QUOTE-AWARE BUDGET
-Whole-house W01$40,000 placeholder remains OFF. WSH01/02/03 are three selected ROOM
-PACKAGES, not three individual shades. Each has unit price null and displays Quote
-pending. No $0/free shading, guessed motor count, or multiplied advertised starting
-price. Require pretax quote subtotal, separately itemized tax/freight and lead time.
-Include remotes once within room quotes; check freight against DEL for overlap.
-Current TV-plan dollar subtotal: $101,348.06 PLUS three room-shade quotes.
-Projection alternative: $103,771.02 PLUS the same shade scopes. These subtotals
-include modeled tax, contingency and checked existing service estimates on priced
-lines. They are not final complete project costs while shade amounts are unknown.
-124 active purchase/scope lines =117 retailer products +4 existing service/window
-estimates +3 selected null-price shade scopes. All121 earlier active prices and
-quantities retained. No new shade scope in other rooms.
+SHADES INCLUDED AS PROVISIONAL ESTIMATES
+Primary$7,000;living$8,000;dining$7,000 = $22,000 installed before model tax/contingency.
+Includes requested fixed windows AND patio glass, motors, fabric/fascia, compatible
+power or initial batteries, one grouped remote per room, measurement, delivery,
+installation and programming. Existing compatible wiring; batteries elsewhere.
+Working cases$18,000–$28,000 are not quotes or bounds.17roller sections are an
+illustration only. Final opening count, sizes, operation, fabric and power require
+survey. Replace each room estimate with a measured itemized quote; do not add
+included remotes/freight/install a second time. Whole-house W01$40,000 remains off.
+See motorized-shade-scope.json. No vendor contacted; no orders placed.
 
-USE / SHARING
-Room shade checkboxes include/exclude scope and update pending-quote counts; dollar
-subtotals await real prices. Older local plans add requested scope and keep W01 off;
-older shared links retain exact IDs. Copy a fresh choices link to share current scope.
-Previewing images does not change purchases; applying TV/projector replaces only
-movie-room lines. Item selections stay editable. No orders or payments are made.
+MOVIE ROOM AND SURROUND
+Default remains98-inch TCLQM6K with deep sectional/ottoman and snack/drink station.
+Projection alternative is120-inch AWOLLTV3000Pro bundle. In this windowed room,
+TV recommended for ease/daylight; projection prioritizes evening scale, not an
+established picture-quality upgrade. Primary test links, sample-size limitations
+and mixed review findings are in the movie-room viewing research.
+SamsungHW-Q990H/ZA$1,499.99 +SANUSWSWMU2rear mount PAIR$59.99 = $1,559.98 pretax.
+Physical powered rear speakers and sub included once with either display option.
+Samsung sale snapshot may change. Retired JBL449.95 preserved in history.
+Two rear AC outlets, supports, cable routes and driver clearance need verification.
+Projection front-bar placement must clear UST beam and motorized drawer before
+purchase. Existing T01$3,500 whole-house AV reserve retained; installer quote pending.
+
+BUDGET / SHARING
+Suggested TV whole-house model: $128,675.67;projection alternative:$131,098.63.
+Includes selected services,22kshade allowance,8.25%modeled tax (except professional
+fees) and10%pretax contingency, each once.125active purchase/scope lines:
+118retailer-priced products and7service/window estimate lines.0unpriced active lines.
+Selected pretax furnishings57428.45;prices/availability retain checked dates.
+Furniture, shades and service estimates need final quotes/checkout. Excludes house
+purchase, renovation, moving/storage, landscape and pool work. Optional design12k
+and delivery/receiving8k remain selected service estimates. No purchase commitments.
+Family link opens without login. Local choices save in the current browser;
+Copy link to my choices shares exact checkedIDs. Old local audio opt-outs stay off.
+Old shared links filter retiredIDs without automatically buying new replacements.
 
 PRESERVED PLAN
-Golf removed. Dedicated movie room, deep sectional/ottoman, snack station and98-inch
-TV or120-inch projection. Upstairs Queen guest suite retained. Nilo LEGO station
-$798.88 before tax/freight; bin and tall legs backordered. Stuffies in low bedroom
-cubbies/floor bins, toys and LEGO in open game room with clear bedroom passage.
-Primary CalKing/downstairs guest Queen/Elliott twin mattresses retained; upstairs
-guest mattress/linens new. Existing furniture/owned TVs have$0 purchase cost.
+Golf removed. Upstairs Queen guest suite retained. Toys/LEGO in open game room;
+stuffies in Elliottbedroom. NiloLEGO station798.88pretax;bin/legkit backordered.
+Owned primaryCalKing,downstairs guestQueen,Elliotttwin and other owned furniture
+and TVs retain zero new-purchase cost. No duplicated toy table/audio/display bundle.
 
-FILES / LIMITS
-project-data.json: current model. product-price-register.json:117 retail products.
-motorized-shade-scope.json: three room packages, sources, controls and measurements.
-scenario-costs.json: independent Decimal priced sums and separate pending IDs.
-motorized-shade-render-prompts.txt / selected-product-visuals.json: new visual source.
-child-storage-render-prompts.txt / toy-storage-labels.html: child-storage plan.
-dimensions-audit.json / dimensions-hd-addendum.json: room/footage evidence unchanged.
-No measured upstairs drawing or confirmed bedroom2/3 dimension assignment. Furniture,
-shade placement and delivery paths remain to measure. Retailer photos govern models;
-AI room images approximate placement, scale and fabric appearance.
-Tax model8.25% except professional design fees; contingency10% of priced pretax.
-AV installation$3,500, receiving/delivery$8,000 and optional design$12,000 remain
-unquoted shared service estimates. Window placeholder excluded. Other product prices
-retain checked dates. Actual quotes/invoices/checkout govern. Existing-furniture
-moving/storage, renovations, landscape/pool and house-purchase costs excluded.
-Catalog8 source/data/price/visual/cost/receipt files preserved with SHA256 before=after
-under OLDER VERSIONS. See catalog-comparison.json, change-record.json and HISTORY.md.
-No Word twin applies. publication-receipt.json / validation-report.json record release.
+RELEASE RECORDS
+scenario-costs.json: independentDecimal sums. product-price-register.json:118goods.
+catalog-comparison.json /change-record.json /HISTORY.md: catalog10change record.
+Catalog9before-change archive and hashes: OLDER VERSIONS/2026-12-06 catalog 9 before shade allowances surround and angle galleries/
+publication-receipt.json /validation-report.json: local/public verification status.

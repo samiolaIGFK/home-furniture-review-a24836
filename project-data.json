@@ -32,7 +32,7 @@
       "dims": "MLS 24 × 21 ft · Zillow scan 25′7″ × 22′8″",
       "keep": "Two gray sofas, gray armchair, wood/metal coffee table; existing TV.",
       "intent": "Retain both gray sofas in an L around the existing coffee table. Put the owned TV on the broad solid wall perpendicular to the fireplace, with a low cabinet; check pool-window glare. Add remote-controlled retractable roller shades to the room’s fixed windows and patio-door glass.",
-      "open": "TV placement follows the adjacent solid wall seen in the walkthrough. Confirm the owned approximately 80-inch TV, two sofa footprints, 80-inch console and daylight glare before final placement. Product photos establish the selected pieces. Motorized shade package is selected but unpriced pending measured openings, door-safe panel layout, power verification, fabric sample and installed quote.",
+      "open": "TV placement follows the adjacent solid wall seen in the walkthrough. Confirm the owned approximately 80-inch TV, two sofa footprints, 80-inch console and daylight glare before final placement. Product photos establish the selected pieces. The $8,000 installed shade allowance awaits measured openings, door-safe panel layout, power verification, fabric sample and installed quote.",
       "tags": [
         [
           "L01",
@@ -80,7 +80,86 @@
       "tour": 310,
       "selectedProductsVisual": true,
       "shadeItem": "WSH02",
-      "conceptCaption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Coordinated warm-white translucent/light-filtering target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. Shade packages are selected with installed quotes pending; no fixed price is implied."
+      "conceptCaption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Coordinated warm-white translucent/light-filtering target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. The working budget includes $8,000 for this room pending an installed quote.",
+      "angles": [
+        {
+          "id": "living-front",
+          "title": "Fireplace & TV",
+          "image": "living-motorized-shades.jpg",
+          "sourceImage": "room-angle-sources/living-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=310s",
+          "items": [
+            "L01",
+            "L02",
+            "L03",
+            "L06",
+            "L07",
+            "WSH02"
+          ],
+          "tags": [
+            [
+              "L01",
+              49,
+              92
+            ],
+            [
+              "L02",
+              19,
+              69
+            ],
+            [
+              "L03",
+              52,
+              81
+            ],
+            [
+              "L06",
+              83,
+              67
+            ],
+            [
+              "TV KEEP",
+              82,
+              40
+            ],
+            [
+              "KEEP",
+              21,
+              76
+            ],
+            [
+              "L07",
+              47,
+              35
+            ],
+            [
+              "WSH02",
+              54,
+              18,
+              "motorized shades"
+            ]
+          ],
+          "caption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Coordinated warm-white translucent/light-filtering target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. The working budget includes $8,000 for this room pending an installed quote."
+        },
+        {
+          "id": "living-reverse",
+          "title": "Toward pool & dining",
+          "image": "living-reverse.jpg",
+          "sourceImage": "room-angle-sources/living-reverse.jpg",
+          "sourceUrl": "https://www.movoto.com/dallas-tx/5945-royal-crest-dr-dallas-tx-75230/pid_tjgrcat0nh/",
+          "items": [
+            "L01",
+            "L02",
+            "L03",
+            "L04",
+            "WSH02",
+            "D01",
+            "D02"
+          ],
+          "tags": [],
+          "caption": "Look from the TV-wall side across seating toward the pool glazing, with the dining room and long kitchen axis in the left background. Same proposed furnishings from the source camera; scale and clearances remain approximate."
+        }
+      ]
     },
     {
       "id": "dining",
@@ -91,7 +170,7 @@
       "dims": "MLS 21 × 15 ft · Zillow scan 21 × 14 ft",
       "keep": "Existing ceiling chandelier; movable furniture in the listing is staging.",
       "intent": "A warm walnut extension table and green upholstered chairs. Eight chairs are shown; budget ten, with two stored for gatherings. Use the patio and island for additional party seating. Add remote-controlled retractable roller shades to the room’s fixed windows and patio-door glass.",
-      "open": "This first render tests a value-oriented Article set. A more substantial table and more generous chairs can be compared next. Confirm sideboard depth and chair pull-out clearance; a large party need not sit at one permanent table. Motorized shade package is selected but unpriced pending measured openings, door-safe panel layout, power verification, fabric sample and installed quote.",
+      "open": "This first render tests a value-oriented Article set. A more substantial table and more generous chairs can be compared next. Confirm sideboard depth and chair pull-out clearance; a large party need not sit at one permanent table. The $7,000 installed shade allowance awaits measured openings, door-safe panel layout, power verification, fabric sample and installed quote.",
       "tags": [
         [
           "D01",
@@ -122,7 +201,70 @@
       ],
       "selectedProductsVisual": true,
       "shadeItem": "WSH03",
-      "conceptCaption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Coordinated warm-white translucent/light-filtering target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. Shade packages are selected with installed quotes pending; no fixed price is implied."
+      "conceptCaption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Coordinated warm-white translucent/light-filtering target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. The working budget includes $7,000 for this room pending an installed quote.",
+      "angles": [
+        {
+          "id": "dining-front",
+          "title": "Table & pool glass",
+          "image": "dining-motorized-shades.jpg",
+          "sourceImage": "room-angle-sources/dining-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+          "items": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "WSH03"
+          ],
+          "tags": [
+            [
+              "D01",
+              55,
+              61
+            ],
+            [
+              "D02",
+              69,
+              77
+            ],
+            [
+              "D03",
+              83,
+              91
+            ],
+            [
+              "D04",
+              52,
+              56
+            ],
+            [
+              "WSH03",
+              54,
+              18,
+              "motorized shades"
+            ]
+          ],
+          "caption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Coordinated warm-white translucent/light-filtering target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. The working budget includes $7,000 for this room pending an installed quote."
+        },
+        {
+          "id": "dining-reverse",
+          "title": "Toward kitchen & sideboard",
+          "image": "dining-reverse.jpg",
+          "sourceImage": "room-angle-sources/dining-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=455s",
+          "items": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "WSH03",
+            "K02"
+          ],
+          "tags": [],
+          "caption": "From the living end looking lengthwise over the dining table to the sideboard wall. The kitchen island is left; the pool bank runs along the right. Same proposed furnishings from the source camera; scale and clearances remain approximate."
+        }
+      ]
     },
     {
       "id": "kitchen",
@@ -148,6 +290,46 @@
           79,
           "runner"
         ]
+      ],
+      "angles": [
+        {
+          "id": "kitchen-front",
+          "title": "Island seating",
+          "image": "kitchen-selected-products.jpg",
+          "sourceImage": "room-angle-sources/kitchen-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+          "items": [
+            "K02",
+            "K01"
+          ],
+          "tags": [
+            [
+              "K02",
+              47,
+              77,
+              "optional four stools"
+            ],
+            [
+              "K01",
+              90,
+              79,
+              "runner"
+            ]
+          ],
+          "caption": "Product-based furnishing proposal matched to the actual source view. Retailer photos establish the selected models; scale and clearances remain approximate."
+        },
+        {
+          "id": "kitchen-reverse",
+          "title": "Cooking aisle",
+          "image": "kitchen-reverse.jpg",
+          "sourceImage": "room-angle-sources/kitchen-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=365s",
+          "items": [
+            "K01"
+          ],
+          "tags": [],
+          "caption": "From the cooking side, along the working aisle with sink/island to the left and range/hood to the right. The view terminates toward the living room. Same proposed furnishings from the source camera; scale and clearances remain approximate."
+        }
       ]
     },
     {
@@ -187,7 +369,65 @@
           69
         ]
       ],
-      "selectedProductsVisual": true
+      "selectedProductsVisual": true,
+      "angles": [
+        {
+          "id": "sam-front",
+          "title": "Desk & visitor chairs",
+          "image": "sam-selected-products.jpg",
+          "sourceImage": "room-angle-sources/sam-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+          "items": [
+            "S01",
+            "S02",
+            "S03",
+            "S04"
+          ],
+          "tags": [
+            [
+              "S01",
+              23,
+              85
+            ],
+            [
+              "S02",
+              52,
+              92
+            ],
+            [
+              "S03",
+              50,
+              89
+            ],
+            [
+              "S04",
+              52,
+              59
+            ],
+            [
+              "KEEP",
+              50,
+              69
+            ]
+          ],
+          "caption": "Product-based furnishing proposal matched to the actual source view. Retailer photos establish the selected models; scale and clearances remain approximate."
+        },
+        {
+          "id": "sam-reverse",
+          "title": "Toward front windows",
+          "image": "sam-reverse.jpg",
+          "sourceImage": "room-angle-sources/sam-reverse.jpg",
+          "sourceUrl": "https://www.movoto.com/dallas-tx/5945-royal-crest-dr-dallas-tx-75230/pid_tjgrcat0nh/",
+          "items": [
+            "S01",
+            "S02",
+            "S03",
+            "S04"
+          ],
+          "tags": [],
+          "caption": "True reverse, toward the large front window. Smaller windows on both sides and the round pendant line up around it. Same proposed furnishings from the source camera; scale and clearances remain approximate."
+        }
+      ]
     },
     {
       "id": "primary",
@@ -197,7 +437,7 @@
       "dims": "MLS 19 × 15 ft · Zillow scan 18′6″ × 16′9″",
       "keep": "Gray upholstered bed, walnut bedside tables, teal bench.",
       "intent": "Warm layered bedding, a generous oatmeal rug and good bedside reading light. Add a dresser or reading seat only after testing wall and closet needs. Add remote-controlled retractable roller shades to the room’s fixed windows and patio-door glass.",
-      "open": "Primary room is matched to the walkthrough and listing photo 34. Retain the California king and teal bench. Measure bedside lamp clearance and rug orientation; reassess the new dresser after checking built-in closets. Motorized shade package is selected but unpriced pending measured openings, door-safe panel layout, power verification, fabric sample and installed quote.",
+      "open": "Primary room is matched to the walkthrough and listing photo 34. Retain the California king and teal bench. Measure bedside lamp clearance and rug orientation; reassess the new dresser after checking built-in closets. The $7,000 installed shade allowance awaits measured openings, door-safe panel layout, power verification, fabric sample and installed quote.",
       "concept": "primary-motorized-shades.jpg",
       "tags": [
         [
@@ -239,7 +479,79 @@
       ],
       "selectedProductsVisual": true,
       "shadeItem": "WSH01",
-      "conceptCaption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Warm-white opaque blackout target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. Shade packages are selected with installed quotes pending; no fixed price is implied."
+      "conceptCaption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Warm-white opaque blackout target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. The working budget includes $7,000 for this room pending an installed quote.",
+      "angles": [
+        {
+          "id": "primary-front",
+          "title": "Bed & patio glass",
+          "image": "primary-motorized-shades.jpg",
+          "sourceImage": "room-angle-sources/primary-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+          "items": [
+            "M01",
+            "M02",
+            "M03",
+            "M05",
+            "M06",
+            "WSH01"
+          ],
+          "tags": [
+            [
+              "M01",
+              85,
+              88
+            ],
+            [
+              "M02",
+              37,
+              66
+            ],
+            [
+              "M03",
+              49,
+              52
+            ],
+            [
+              "M05",
+              9,
+              76
+            ],
+            [
+              "M06",
+              6,
+              90
+            ],
+            [
+              "KEEP",
+              51,
+              82
+            ],
+            [
+              "WSH01",
+              54,
+              18,
+              "motorized shades"
+            ]
+          ],
+          "caption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Warm-white opaque blackout target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. The working budget includes $7,000 for this room pending an installed quote."
+        },
+        {
+          "id": "primary-reverse",
+          "title": "Dresser & patio view",
+          "image": "primary-reverse.jpg",
+          "sourceImage": "room-angle-sources/primary-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=607s",
+          "items": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "WSH01"
+          ],
+          "tags": [],
+          "caption": "A second three-quarter sightline from the bath side of the bedroom, across the bed to the patio doors and the facing dresser wall. Same proposed furnishings from the source camera; scale and clearances remain approximate."
+        }
+      ]
     },
     {
       "id": "guest",
@@ -278,7 +590,64 @@
           79
         ]
       ],
-      "selectedProductsVisual": true
+      "selectedProductsVisual": true,
+      "angles": [
+        {
+          "id": "guest-front",
+          "title": "Bed & front windows",
+          "image": "guest-selected-products.jpg",
+          "sourceImage": "room-angle-sources/guest-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+          "items": [
+            "G01",
+            "G02",
+            "G03",
+            "G04"
+          ],
+          "tags": [
+            [
+              "G01",
+              41,
+              90
+            ],
+            [
+              "G02",
+              77,
+              69
+            ],
+            [
+              "G03",
+              92,
+              56
+            ],
+            [
+              "G04",
+              28,
+              76
+            ],
+            [
+              "KEEP",
+              66,
+              79
+            ]
+          ],
+          "caption": "Product-based furnishing proposal matched to the actual source view. Retailer photos establish the selected models; scale and clearances remain approximate."
+        },
+        {
+          "id": "guest-reverse",
+          "title": "Doorways & bed side",
+          "image": "guest-reverse.jpg",
+          "sourceImage": "room-angle-sources/guest-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=240s",
+          "items": [
+            "G01",
+            "G02",
+            "G03"
+          ],
+          "tags": [],
+          "caption": "From the window/chair end across the headboard and foot of the guest bed toward the closet and entry hall. Same proposed furnishings from the source camera; scale and clearances remain approximate."
+        }
+      ]
     },
     {
       "id": "elliott",
@@ -342,7 +711,67 @@
           "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=826s"
         }
       ],
-      "conceptCaption": "Storage-focused reverse view edited from actual13:46 footage, facing the entry. Two KALLAX units are horizontal, about30in high;8 white DRÖNA bins have DIY paper animal labels. Two soft green floor bins hold oversized plush. Retained twin bed and window bench are behind camera, not removed. Storage, desk and door clearances are unmeasured; drawer details/scale are approximate, retailer photos govern."
+      "conceptCaption": "Storage-focused reverse view edited from actual13:46 footage, facing the entry. Two KALLAX units are horizontal, about30in high;8 white DRÖNA bins have DIY paper animal labels. Two soft green floor bins hold oversized plush. Retained twin bed and window bench are behind camera, not removed. Storage, desk and door clearances are unmeasured; drawer details/scale are approximate, retailer photos govern.",
+      "angles": [
+        {
+          "id": "elliott-front",
+          "title": "Stuffie storage & desk",
+          "image": "elliott-low-plush-storage-v2.jpg",
+          "sourceImage": "room-angle-sources/elliott-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=826s",
+          "items": [
+            "E08",
+            "E08B",
+            "E09",
+            "E03",
+            "E04"
+          ],
+          "tags": [
+            [
+              "E08",
+              24,
+              61,
+              "two low units"
+            ],
+            [
+              "E08B",
+              13,
+              79
+            ],
+            [
+              "E09",
+              52,
+              65,
+              "each"
+            ],
+            [
+              "E03",
+              86,
+              66
+            ],
+            [
+              "E04",
+              87,
+              79
+            ]
+          ],
+          "caption": "Storage-focused reverse view edited from actual13:46 footage, facing the entry. Two KALLAX units are horizontal, about30in high;8 white DRÖNA bins have DIY paper animal labels. Two soft green floor bins hold oversized plush. Retained twin bed and window bench are behind camera, not removed. Storage, desk and door clearances are unmeasured; drawer details/scale are approximate, retailer photos govern."
+        },
+        {
+          "id": "elliott-reverse",
+          "title": "Twin bed & window seat",
+          "image": "elliott-reverse.jpg",
+          "sourceImage": "room-angle-sources/elliott-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=785s",
+          "items": [
+            "E01",
+            "E02",
+            "E07"
+          ],
+          "tags": [],
+          "caption": "From the entry side, looking into the dormer/window-seat end and adjacent gray closet door. This is the bed-focused counterpart to the existing storage view. Same proposed furnishings from the source camera; scale and clearances remain approximate. E07 Avengers graphic is shown separately on the product board; the owned bed reference governs its exact headboard."
+        }
+      ]
     },
     {
       "id": "jessica",
@@ -398,6 +827,72 @@
           "image": "tour-hd/0890s.jpg",
           "title": "14:50 · actual room / ceiling reference",
           "url": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=890s"
+        }
+      ],
+      "angles": [
+        {
+          "id": "jessica-front",
+          "title": "Desk & bath side",
+          "image": "jessica-selected-products.jpg",
+          "sourceImage": "room-angle-sources/jessica-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=890s",
+          "items": [
+            "J01",
+            "J02",
+            "J03",
+            "J04",
+            "J05",
+            "J06"
+          ],
+          "tags": [
+            [
+              "J01",
+              60,
+              73
+            ],
+            [
+              "J02",
+              49,
+              60
+            ],
+            [
+              "J03",
+              39,
+              89
+            ],
+            [
+              "J04",
+              37,
+              63
+            ],
+            [
+              "J05",
+              93,
+              83
+            ],
+            [
+              "J06",
+              70,
+              52
+            ]
+          ],
+          "caption": "Product-based furnishing proposal matched to the actual source view. Retailer photos establish the selected models; scale and clearances remain approximate."
+        },
+        {
+          "id": "jessica-reverse",
+          "title": "Toward pool window",
+          "image": "jessica-reverse.jpg",
+          "sourceImage": "room-angle-sources/jessica-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=925s",
+          "items": [
+            "J01",
+            "J02",
+            "J03",
+            "J05",
+            "J06"
+          ],
+          "tags": [],
+          "caption": "True opposite from the ensuite side toward the paired window overlooking the pool, with projecting entry wall to the right of the picture. Same proposed furnishings from the source camera; scale and clearances remain approximate."
         }
       ]
     },
@@ -502,7 +997,97 @@
         ],
         "caption": "Actual16:22 architecture and original sofa/drums retained. The Nilo table replaces the round table. Both perspectives illustrate the same product selection; exact positions, chair/bin travel, rug boundaries and walkway widths need measured planning. No extra LEGO sets are budgeted."
       },
-      "conceptCaption": "Actual12:12 geometry retained from the corrected game-room view. Nilo48×32 build surface, proposed24-inch legs, four green plates, one rolling bin and two chairs added in the play area. Right-hand passage and stepped hall stay open. Toy models represent existing toys; fit, occupied circulation and scale remain provisional."
+      "conceptCaption": "Actual12:12 geometry retained from the corrected game-room view. Nilo48×32 build surface, proposed24-inch legs, four green plates, one rolling bin and two chairs added in the play area. Right-hand passage and stepped hall stay open. Toy models represent existing toys; fit, occupied circulation and scale remain provisional.",
+      "angles": [
+        {
+          "id": "game-front",
+          "title": "LEGO & storage wall",
+          "image": "game-lego-storage.jpg",
+          "sourceImage": "room-angle-sources/game-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=732s",
+          "items": [
+            "LG01",
+            "LG02",
+            "LG03",
+            "LG05",
+            "R02",
+            "R05"
+          ],
+          "tags": [
+            [
+              "LG01",
+              48,
+              70
+            ],
+            [
+              "LG02",
+              45,
+              78
+            ],
+            [
+              "LG03",
+              39,
+              90
+            ],
+            [
+              "LG05",
+              52,
+              65,
+              "pair"
+            ],
+            [
+              "R02",
+              20,
+              78
+            ],
+            [
+              "R05",
+              7,
+              91
+            ],
+            [
+              "TV KEEP",
+              23,
+              39
+            ]
+          ],
+          "caption": "Actual12:12 geometry retained from the corrected game-room view. Nilo48×32 build surface, proposed24-inch legs, four green plates, one rolling bin and two chairs added in the play area. Right-hand passage and stepped hall stay open. Toy models represent existing toys; fit, occupied circulation and scale remain provisional."
+        },
+        {
+          "id": "game-reverse",
+          "title": "Lounge, LEGO & music",
+          "image": "game-lego-storage-reverse.jpg",
+          "sourceImage": "room-angle-sources/game-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=982s",
+          "items": [
+            "LG01",
+            "LG02",
+            "LG03",
+            "LG04",
+            "LG05",
+            "R01",
+            "R06"
+          ],
+          "tags": [
+            [
+              "LG01",
+              54,
+              70
+            ],
+            [
+              "LG03",
+              45,
+              81
+            ],
+            [
+              "LG05",
+              56,
+              61
+            ]
+          ],
+          "caption": "Actual16:22 architecture and original sofa/drums retained. The Nilo table replaces the round table. Both perspectives illustrate the same product selection; exact positions, chair/bin travel, rug boundaries and walkway widths need measured planning. No extra LEGO sets are budgeted."
+        }
+      ]
     },
     {
       "id": "flexbed",
@@ -568,7 +1153,83 @@
         ],
         "tags": [],
         "caption": "Unaltered walkthrough bathroom reference. Reuse the finished vanity, mirror, lighting and shower; no renovation or extra bathroom furniture budgeted. Dedicated towels are priced separately."
-      }
+      },
+      "angles": [
+        {
+          "id": "flexbed-front",
+          "title": "Queen & window seat",
+          "image": "upstairs-guest-queen.jpg",
+          "sourceImage": "room-angle-sources/flexbed-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=840s",
+          "items": [
+            "UG01",
+            "UG02",
+            "UG10",
+            "UG04",
+            "UG06"
+          ],
+          "tags": [
+            [
+              "UG01",
+              77,
+              54
+            ],
+            [
+              "UG02",
+              92,
+              77,
+              "each"
+            ],
+            [
+              "UG10",
+              92,
+              56,
+              "each"
+            ],
+            [
+              "UG04",
+              33,
+              89
+            ],
+            [
+              "UG06",
+              58,
+              75
+            ]
+          ],
+          "caption": "Actual 13:56 room edited with proposed Queen guest furnishings. Original window seat, sconces and roof slopes retained. Bed/stand placement, bench access and headroom remain unmeasured; furniture imagery does not verify fit."
+        },
+        {
+          "id": "flexbed-reverse",
+          "title": "Bed foot & doorways",
+          "image": "flexbed-reverse.jpg",
+          "sourceImage": "room-angle-sources/flexbed-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=842s",
+          "items": [
+            "UG01",
+            "UG04",
+            "UG06",
+            "UG08",
+            "UG10"
+          ],
+          "tags": [],
+          "caption": "Reverse from the dormer toward the three distinct doors/openings, black fan above. Same proposed furnishings from the source camera; scale and clearances remain approximate."
+        },
+        {
+          "id": "flexbed-bath",
+          "title": "Attached guest bathroom",
+          "image": "tour-hd/0848s.jpg",
+          "sourceImage": "tour-hd/0848s.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=848s",
+          "items": [
+            "UG13",
+            "UG14",
+            "UG15"
+          ],
+          "tags": [],
+          "caption": "Unaltered walkthrough bathroom reference. Reuse the finished vanity, mirror, lighting and shower; no renovation or extra bathroom furniture budgeted. Dedicated towels are priced separately."
+        }
+      ]
     },
     {
       "id": "bonus",
@@ -580,7 +1241,7 @@
       "intent": "Dedicated family movie room with deep chaise sectional, storage ottoman, small drinks table and compact rear snack cabinet/fridge. Compare98-inch TV with120-inch projection.",
       "open": "Nominal room 12×17 ft remains provisional. Tape the 125-inch sofa,64-inch chaise and 43×27-inch ottoman, plus the clear display wall beyond gray side-door trim. A120-inch screen is about 104.6 in wide. Allow approximately 30 in for the deployed UST cabinet plus actual wall/service clearance. Across 144 in,64 in chaise and 30 in cabinet leave 50 in before gaps and circulation; this arithmetic does not establish an aisle. Place the ottoman at the 46 in-deep normal sofa seats. Check seated viewing preference and upstairs delivery paths.",
       "frame": "tour-hd/0961s.jpg",
-      "concept": "bonus-movie-tv.jpg",
+      "concept": "bonus-tv-surround.jpg",
       "diagram": false,
       "tags": [
         [
@@ -604,7 +1265,7 @@
           85
         ],
         [
-          "MVAV01",
+          "MVSR01",
           27,
           65
         ]
@@ -642,7 +1303,75 @@
           ]
         ],
         "caption": "Actual 16:07 return-wall view with Acorn 32-inch cabinet ($899) and separate solid-door Summit fridge ($1,399). Combined 46¾-inch body width before gaps, fridge 4 inches shorter. No spanning counter, desk, PC or touchscreen. Use existing household barware; food and drinks are consumables outside furniture budget. Verify door swings, outlets and clear passage."
-      }
+      },
+      "angles": [
+        {
+          "id": "bonus-front",
+          "title": "Screen & seating",
+          "image": "bonus-tv-surround.jpg",
+          "sourceImage": "room-angle-sources/bonus-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=961s",
+          "items": [
+            "MVTV01",
+            "MV01",
+            "MV02",
+            "B08",
+            "MVSR01"
+          ],
+          "tags": [
+            [
+              "MVTV01",
+              20,
+              39
+            ],
+            [
+              "MV01",
+              76,
+              66
+            ],
+            [
+              "MV02",
+              48,
+              80
+            ],
+            [
+              "B08",
+              80,
+              85
+            ],
+            [
+              "MVSR01",
+              27,
+              65
+            ]
+          ],
+          "caption": "Movie room · TV, deep sectional and Samsung physical surrounds. Speaker positions are provisional pending outlets, mounting and calibration. Existing fan and window retained. Mounting, ear height, AC and driver clearance need installer approval."
+        },
+        {
+          "id": "bonus-reverse",
+          "title": "Snack & drink station",
+          "image": "bonus-movie-snacks.jpg",
+          "sourceImage": "room-angle-sources/bonus-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=967s",
+          "items": [
+            "B04",
+            "B05"
+          ],
+          "tags": [
+            [
+              "B04",
+              27,
+              66
+            ],
+            [
+              "B05",
+              45,
+              67
+            ]
+          ],
+          "caption": "Actual 16:07 return-wall view with Acorn 32-inch cabinet ($899) and separate solid-door Summit fridge ($1,399). Combined 46¾-inch body width before gaps, fridge 4 inches shorter. No spanning counter, desk, PC or touchscreen. Use existing household barware; food and drinks are consumables outside furniture budget. Verify door swings, outlets and clear passage."
+        }
+      ]
     },
     {
       "id": "foyer",
@@ -671,6 +1400,52 @@
           25,
           88
         ]
+      ],
+      "angles": [
+        {
+          "id": "foyer-front",
+          "title": "Bench & stair",
+          "image": "foyer-selected-products.jpg",
+          "sourceImage": "room-angle-sources/foyer-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+          "items": [
+            "F07",
+            "F08",
+            "F06"
+          ],
+          "tags": [
+            [
+              "F07",
+              35,
+              62
+            ],
+            [
+              "F08",
+              37,
+              43
+            ],
+            [
+              "F06",
+              25,
+              88
+            ]
+          ],
+          "caption": "Product-based furnishing proposal matched to the actual source view. Retailer photos establish the selected models; scale and clearances remain approximate."
+        },
+        {
+          "id": "foyer-reverse",
+          "title": "Entry door & stair curve",
+          "image": "foyer-reverse.jpg",
+          "sourceImage": "room-angle-sources/foyer-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=161s",
+          "items": [
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "tags": [],
+          "caption": "Reverse three-quarter toward entry glazing, transom and front door, with the curved stair rising at right. Same proposed furnishings from the source camera; scale and clearances remain approximate."
+        }
       ]
     },
     {
@@ -715,7 +1490,70 @@
           66
         ]
       ],
-      "selectedProductsVisual": true
+      "selectedProductsVisual": true,
+      "angles": [
+        {
+          "id": "patio-front",
+          "title": "Dining & lounge",
+          "image": "patio-selected-products.jpg",
+          "sourceImage": "room-angle-sources/patio-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+          "items": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05"
+          ],
+          "tags": [
+            [
+              "P01",
+              29,
+              65
+            ],
+            [
+              "P02",
+              40,
+              75
+            ],
+            [
+              "P03",
+              78,
+              90
+            ],
+            [
+              "P04",
+              61,
+              61
+            ],
+            [
+              "P05",
+              29,
+              60
+            ],
+            [
+              "KEEP",
+              83,
+              66
+            ]
+          ],
+          "caption": "Product-based furnishing proposal matched to the actual source view. Retailer photos establish the selected models; scale and clearances remain approximate."
+        },
+        {
+          "id": "patio-reverse",
+          "title": "Dining & grill",
+          "image": "patio-reverse.jpg",
+          "sourceImage": "room-angle-sources/patio-reverse.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=1036s",
+          "items": [
+            "P01",
+            "P02",
+            "P05"
+          ],
+          "tags": [],
+          "caption": "Cross from the lounge toward the grill and dining end. Same proposed furnishings from the source camera; scale and clearances remain approximate."
+        }
+      ]
     },
     {
       "id": "pool",
@@ -749,7 +1587,59 @@
           55
         ]
       ],
-      "selectedProductsVisual": true
+      "selectedProductsVisual": true,
+      "angles": [
+        {
+          "id": "pool-front",
+          "title": "House & chaise lawn",
+          "image": "pool-selected-products.jpg",
+          "sourceImage": "room-angle-sources/pool-front.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU",
+          "items": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "tags": [
+            [
+              "O01",
+              25,
+              80
+            ],
+            [
+              "O02",
+              10,
+              87
+            ],
+            [
+              "O03",
+              25,
+              50
+            ],
+            [
+              "O04",
+              5,
+              55
+            ]
+          ],
+          "caption": "Product-based furnishing proposal matched to the actual source view. Retailer photos establish the selected models; scale and clearances remain approximate."
+        },
+        {
+          "id": "pool-reverse",
+          "title": "Spa & far chaise lawn",
+          "image": "pool-reverse.jpg",
+          "sourceImage": "room-angle-sources/pool-reverse.jpg",
+          "sourceUrl": "https://www.movoto.com/dallas-tx/5945-royal-crest-dr-dallas-tx-75230/pid_tjgrcat0nh/",
+          "items": [
+            "O01",
+            "O02",
+            "O03"
+          ],
+          "tags": [],
+          "caption": "Reverse pool-length sightline toward the rear fence and centered short end, with the spa at camera end and gridded black glazing at right. Same proposed furnishings from the source camera; scale and clearances remain approximate."
+        }
+      ]
     },
     {
       "id": "utility",
@@ -759,7 +1649,60 @@
       "dims": "Built-ins shown; small movable pieces only",
       "keep": "Existing cabinetry and fixed lighting; identify current hampers/stools for reuse.",
       "intent": "Finish with washable textiles, practical hampers and a few useful stools or storage pieces.",
-      "open": "This budget excludes renovations, appliances and cabinetry replacement."
+      "open": "This budget excludes renovations, appliances and cabinetry replacement.",
+      "concept": "utility-bath-vanity.jpg",
+      "tags": [],
+      "conceptCaption": "Primary bath outfitting proposal using the actual house. Existing fixtures and finishes remain; accessories are separately priced.",
+      "angles": [
+        {
+          "id": "utility-bath-vanity",
+          "title": "Primary bath · vanity",
+          "image": "utility-bath-vanity.jpg",
+          "sourceImage": "room-angle-sources/utility-bath-vanity.jpg",
+          "sourceUrl": "assets/room-angle-sources/utility-bath-vanity.jpg",
+          "items": [
+            "U01",
+            "U01H"
+          ],
+          "tags": [],
+          "caption": "Primary bath · existing vanity with coordinated white towel accessories. The hamper is visible separately in the laundry view. No renovation included."
+        },
+        {
+          "id": "utility-bath-shower",
+          "title": "Primary bath · shower / tub",
+          "image": "utility-bath-shower.jpg",
+          "sourceImage": "room-angle-sources/utility-bath-shower.jpg",
+          "sourceUrl": "assets/room-angle-sources/utility-bath-shower.jpg",
+          "items": [
+            "U01",
+            "U01H"
+          ],
+          "tags": [],
+          "caption": "Primary bath · opposing shower and tub view. Accessories illustrate the existing scope; no renovation included."
+        },
+        {
+          "id": "utility-laundry",
+          "title": "Separate laundry",
+          "image": "utility-laundry.jpg",
+          "sourceImage": "room-angle-sources/utility-laundry.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=545s",
+          "items": [
+            "U03"
+          ],
+          "tags": [],
+          "caption": "Downstairs laundry · separate space with a hamper. Accessories illustrate the existing scope; no renovation included."
+        },
+        {
+          "id": "utility-mudroom",
+          "title": "Separate mudroom · existing built-ins",
+          "image": "room-angle-sources/mudroom.jpg",
+          "sourceImage": "room-angle-sources/mudroom.jpg",
+          "sourceUrl": "https://www.youtube.com/watch?v=ATzEDSfQRIU&t=470s",
+          "items": [],
+          "tags": [],
+          "caption": "Unaltered actual mudroom reference. Use the existing enclosed cabinetry and open bench storage. No new mudroom furniture is proposed. This is a separate space from the bathroom and laundry."
+        }
+      ]
     }
   ],
   "items": [
@@ -2203,7 +3146,7 @@
       "category": "Installation",
       "basis": "Service estimate",
       "rendered": false,
-      "note": "Unquoted whole-house service estimate. Reuse owned screens; dedicated movie alternatives add separately priced TV or projector hardware. Obtain revised itemized AV/power/cable quotes for the chosen option; current reserve does not establish sufficiency.",
+      "note": "The $3,500 whole-house AV labor reserve includes planned display and surround mounting, power and cable routing, setup and calibration. Obtain a measured quote including any electrical work, wall preparation, and the projector alignment where selected. The reserve is not a vendor price or cap.",
       "retailer": "Quote required"
     },
     {
@@ -2954,32 +3897,53 @@
       "product": "products/MVPR01.jpg"
     },
     {
-      "id": "MVAV01",
+      "id": "MVSR01",
+      "name": "Samsung Q-Series 11.1.4-channel movie surround system with physical left and right rear speakers",
       "room": "bonus",
-      "category": "Media / AV",
-      "qty": 1,
-      "unit": 449.95,
+      "retailer": "Samsung US",
       "basis": "Retailer price",
-      "name": "JBL Bar 500MK2 5.1 soundbar with powered wireless subwoofer",
-      "retailer": "JBL",
-      "url": "https://www.jbl.com/JBLBAR500M2BLKAM.html",
-      "productUrl": "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd466b41a/LS_JBL_BAR_500MK2_HERO_BLACK_0205_x4.png?sh=1000&sw=1000",
-      "configuration": "Black main bar and wireless 10-inch sub, HDMI cable and L-shaped wall brackets included. Virtual surround without rear satellites.",
-      "sku": "JBLBAR500M2BLKAM",
-      "dimensions": "Bar 37 W × 2.0 H × 4.1 D in; sub 12.8 W × 15.7 H × 12.8 D in (requires AC).",
-      "priceEvidence": "JBL exact SKU refreshed PDP shows $449.95 per system, regular $649.95. Older indexed snippet $399.95 superseded by refreshed page.",
-      "priceCheckedOn": "2026-12-06",
-      "availability": "JBL product page marked in stock. Verify sale price and Dallas delivery at checkout.",
-      "note": "One common selectable upgrade for either cinema recipe. Use eARC. Wall-mount below TV; with UST, establish bar position outside the projected light cone and motorized cabinet travel; verify dialogue position, outlet and subwoofer circulation clearance. Either display has onboard sound if this is unchecked. TV render shows it; projector render omits it pending a location clear of the UST beam and motorized cabinet. Budget counts one system in either recipe.",
-      "sources": [
-        "https://www.jbl.com/JBLBAR500M2BLKAM.html",
-        "https://www.sweetwater.com/store/detail/Bar500mk2--jbl-bar-500mk2-5.1-soundbar-with-wireless-subwoofer"
-      ],
+      "qty": 1,
+      "unit": 1499.99,
+      "configuration": "HW-Q990H/ZA in black with front soundbar, two wireless-signal AC-powered surrounds, subwoofer, remote, power leads and main-bar wall-mount brackets.",
+      "dimensions": "Front bar 48.50 W × 2.80 H × 5.43 D in. Each rear 5.10 W × 7.93 H × 5.53 D in and 7.49 lb. Sub 9.80 W × 9.91 H × 9.80 D in.",
+      "url": "https://www.samsung.com/us/audio-devices/soundbar/q-series-soundbars-sku-hw-q990h-za/",
+      "productUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/hw-q990h-za/gallery/us-q-series-soundbar-hw-q990h-hw-q990h-za-551913296?wid=1000&fmt=jpg",
+      "priceEvidence": "Current US product structured Offer for exact SKU says USD 1499.99, crossed-out 1999.99, priceValidUntil 2026-12-07.",
+      "availability": "Manufacturer's structured offer says InStock; Dallas ZIP shipping date and stock must be checked at checkout.",
+      "category": "Media / AV",
       "optional": "movieaudio",
-      "rendered": true,
+      "rendered": false,
       "visualReference": true,
-      "fitStatus": "Measured wall span, screen height, door access, power and upstairs delivery must be verified.",
-      "product": "products/MVAV01.jpg"
+      "sku": "HW-Q990H/ZA",
+      "priceCheckedOn": "2026-12-06",
+      "product": "products/MVSR01.jpg",
+      "note": "One HDMI eARC system for either display. Both physical rears and subwoofer require outlets. Samsung-TV-only features such as Q-Symphony are excluded from setup. T01 is the existing installation reserve.",
+      "fitStatus": "Confirm AC at both rear speakers, mounting substrate, cable routing and geometry of the selected display before installation."
+    },
+    {
+      "id": "MVSR02",
+      "name": "SANUS universal rear speaker wall mounts, black pair",
+      "parentId": "MVSR01",
+      "room": "bonus",
+      "retailer": "SANUS",
+      "basis": "Retailer price",
+      "qty": 1,
+      "unit": 59.99,
+      "configuration": "WSWMU2, black, one pair. Tilt/swivel universal rear attachment for a ¼-20 threaded insert and a speaker up to 10 lb.",
+      "dimensions": "Samsung rear speaker 7.49 lb per side. Samsung manual calls for ¼-20 UNC, 18 mm standard screw length; wall must support at least 17.6 lb at each location. Installer must verify exact screw engagement, mounting surface and power-cord clearance.",
+      "url": "https://www.sanus.com/en_US/products/speaker-stands/wswmu2/",
+      "productUrl": "https://www.sanus.com/assets/products/wswmu2/images/large/WSWMU2_B2_18680175BEUCNA_AllAssets_MountTV_0.jpg",
+      "priceEvidence": "Manufacturer’s exact pair PDP shows $59.99 USD in Black.",
+      "availability": "Order/fulfillment depends on retailer stock and ZIP.",
+      "category": "Media / AV",
+      "optional": "movieaudio",
+      "rendered": false,
+      "visualReference": true,
+      "sku": "WSWMU2-B2",
+      "priceCheckedOn": "2026-12-06",
+      "product": "products/MVSR02.jpg",
+      "note": "Manufacturer ratings match the speaker weight and thread. Exact Samsung model is not named in the SANUS example list. Installer must check interface, required hardware length, power routing and clear rear/top/side driver paths. One pair covers both speakers; omit if suitable existing shelves are used.",
+      "fitStatus": "Confirm AC at both rear speakers, mounting substrate, cable routing and geometry of the selected display before installation."
     },
     {
       "id": "UG01",
@@ -3487,12 +4451,12 @@
       "id": "WSH01",
       "room": "primary",
       "name": "Motorized blackout roller shades for downstairs primary bedroom",
-      "basis": "Custom installed quote pending",
-      "unit": null,
+      "basis": "Provisional installed estimate",
+      "unit": 7000,
       "qty": 1,
       "quoteScopeQty": 1,
       "selection": "Included in requested scope",
-      "priceEvidence": "Site measurement and opening schedule required for an installed amount. No amount included in known-price total.",
+      "priceEvidence": "Planning estimate of $7,000 before tax. $5,700 for shades, fascia, compatible power and one grouped remote. $1,300 for measuring, delivery, installation and programming. Pricing assumes 6 roller sections pending field measurement. Replace the allowance with the measured installer quote.",
       "configuration": "Lutron Serena Smart Roller with white architectural metal fascia, regular roll, warm ivory/soft-white opaque Luna Blackout fabric target. Final sample and mounting detail pending. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.",
       "dimensions": "No opening widths, drops, installation recess depths or motor counts verified.",
       "url": "https://www.serenashades.com/design-your-shade/?style=roller",
@@ -3501,26 +4465,42 @@
       "survey": "Two narrow openings flank the headboard. Include the black-framed multi-panel patio-door glass as well as all fixed glazing in this room; measure sidelights, fixed glass, active door and handles separately.",
       "privacy": "Blackout describes transmission through the cloth. A standard roller admits light around its sides and hem. Have installer propose an overlapping outside mount where feasible or a compatible light-blocking channel solution if near-darkness is required; confirm hardware and actual-room sample before promising darkness.",
       "availability": "Made to order; confirm achievable configuration, local installation, tax, freight and lead time per opening.",
-      "purchaseUnit": "One measured room package, not one individual shade",
-      "quotePending": true,
+      "purchaseUnit": "One installed room package",
+      "quotePending": false,
       "category": "Window coverings",
       "optional": "targetedshades",
       "rendered": true,
       "visualReference": true,
       "priceCheckedOn": "2026-12-06",
       "product": "products/WSH01.jpg",
-      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire."
+      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire.",
+      "measuredQuotePending": true,
+      "allowanceBreakdown": {
+        "room": "primary",
+        "illustrativeRollers": 6,
+        "assumedGroups": "Two bedside windows and four patio-glass sections.",
+        "fabric": "Opaque blackout",
+        "hardwareAndControls": 5700,
+        "measureDeliveryInstallSetup": 1300,
+        "installedPretax": 7000
+      },
+      "sources": [
+        "https://www.serenashades.com/products/roller-shades/",
+        "https://capitoltechnologygroup.com/blog/item/lutron-motorized-shades-cost-austin-houston-tx",
+        "https://www.exoticshades.com/lutron-vs-crestron"
+      ],
+      "provisionalEstimate": true
     },
     {
       "id": "WSH02",
       "room": "living",
       "name": "Motorized light-filtering privacy roller shades for downstairs living room",
-      "basis": "Custom installed quote pending",
-      "unit": null,
+      "basis": "Provisional installed estimate",
+      "unit": 8000,
       "qty": 1,
       "quoteScopeQty": 1,
       "selection": "Included in requested scope",
-      "priceEvidence": "Site measurement and opening schedule required for an installed amount. No amount included in known-price total.",
+      "priceEvidence": "Planning estimate of $8,000 before tax. $6,500 for shades, fascia, compatible power and one grouped remote. $1,500 for measuring, delivery, installation and programming. Pricing assumes 6 roller sections pending field measurement. Replace the allowance with the measured installer quote.",
       "configuration": "Lutron Serena Smart Roller with white architectural metal fascia, regular roll, warm-white fine-textured translucent Luna target. Sample pale Luna colors and confirm nighttime silhouettes from outside. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.",
       "dimensions": "No opening widths, drops, installation recess depths or motor counts verified.",
       "url": "https://www.serenashades.com/design-your-shade/?style=roller",
@@ -3529,26 +4509,42 @@
       "survey": "Include the two windows around the fireplace and both fixed pool-facing glass and patio-door glazing. Identify operating leaves and traffic, measure each bank and mullion, and protect access to the patio.",
       "privacy": "Translucent cloth diffuses daylight and obscures a defined exterior view, while nearby people may still appear as silhouettes when the room is lit. Avoid open-weave/solar cloth as sole privacy solution; test the sample from outside after dark.",
       "availability": "Made to order; confirm achievable configuration, local installation, tax, freight and lead time per opening.",
-      "purchaseUnit": "One measured room package, not one individual shade",
-      "quotePending": true,
+      "purchaseUnit": "One installed room package",
+      "quotePending": false,
       "category": "Window coverings",
       "optional": "targetedshades",
       "rendered": true,
       "visualReference": true,
       "priceCheckedOn": "2026-12-06",
       "product": "products/WSH02.jpg",
-      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire."
+      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire.",
+      "measuredQuotePending": true,
+      "allowanceBreakdown": {
+        "room": "living",
+        "illustrativeRollers": 6,
+        "assumedGroups": "Two fireplace windows and four pool-facing sections.",
+        "fabric": "Translucent privacy",
+        "hardwareAndControls": 6500,
+        "measureDeliveryInstallSetup": 1500,
+        "installedPretax": 8000
+      },
+      "sources": [
+        "https://www.serenashades.com/products/roller-shades/",
+        "https://capitoltechnologygroup.com/blog/item/lutron-motorized-shades-cost-austin-houston-tx",
+        "https://www.exoticshades.com/lutron-vs-crestron"
+      ],
+      "provisionalEstimate": true
     },
     {
       "id": "WSH03",
       "room": "dining",
       "name": "Motorized light-filtering privacy roller shades for downstairs dining room",
-      "basis": "Custom installed quote pending",
-      "unit": null,
+      "basis": "Provisional installed estimate",
+      "unit": 7000,
       "qty": 1,
       "quoteScopeQty": 1,
       "selection": "Included in requested scope",
-      "priceEvidence": "Site measurement and opening schedule required for an installed amount. No amount included in known-price total.",
+      "priceEvidence": "Planning estimate of $7,000 before tax. $5,600 for shades, fascia, compatible power and one grouped remote. $1,400 for measuring, delivery, installation and programming. Pricing assumes 5 roller sections pending field measurement. Replace the allowance with the measured installer quote.",
       "configuration": "Lutron Serena Smart Roller with white architectural metal fascia, regular roll, same warm-white fine-textured translucent Luna target as living room. Final swatch and brackets pending. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.",
       "dimensions": "No opening widths, drops, installation recess depths or motor counts verified.",
       "url": "https://www.serenashades.com/design-your-shade/?style=roller",
@@ -3557,15 +4553,31 @@
       "survey": "Include fixed glazing in the panoramic bank and end window and every patio-door glazed section serving this room. Establish actual operating leaves and room boundaries on site; avoid counting a shared opening twice.",
       "privacy": "Match the living room’s daylight diffusion; test with dining lights on after dark before accepting privacy.",
       "availability": "Made to order; confirm achievable configuration, local installation, tax, freight and lead time per opening.",
-      "purchaseUnit": "One measured room package, not one individual shade",
-      "quotePending": true,
+      "purchaseUnit": "One installed room package",
+      "quotePending": false,
       "category": "Window coverings",
       "optional": "targetedshades",
       "rendered": true,
       "visualReference": true,
       "priceCheckedOn": "2026-12-06",
       "product": "products/WSH03.jpg",
-      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire."
+      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire.",
+      "measuredQuotePending": true,
+      "allowanceBreakdown": {
+        "room": "dining",
+        "illustrativeRollers": 5,
+        "assumedGroups": "Four panoramic sections and one end window.",
+        "fabric": "Translucent privacy",
+        "hardwareAndControls": 5600,
+        "measureDeliveryInstallSetup": 1400,
+        "installedPretax": 7000
+      },
+      "sources": [
+        "https://www.serenashades.com/products/roller-shades/",
+        "https://capitoltechnologygroup.com/blog/item/lutron-motorized-shades-cost-austin-houston-tx",
+        "https://www.exoticshades.com/lutron-vs-crestron"
+      ],
+      "provisionalEstimate": true
     }
   ],
   "taxRate": 0.0825,
@@ -3590,7 +4602,7 @@
     "Primary mattress California king, downstairs guest Queen and Elliott twin are retained. The new upstairs Queen guest suite explicitly includes its own new mattress, two sleeping pillows, protector, sheets and quilt.",
     "Stuffed animals and plush storage belong in Elliott’s bedroom. Other toys, LEGO, action figures, Hot Wheels and video games belong in the open upstairs game room. Clear mandatory passage to every bedroom takes priority over extra furniture.",
     "Prices are a checked retail snapshot, not guaranteed checkout offers. Exact variants govern; disclosed sale prices may change. No assumed trade discounts. Stock, shipping, regional availability and return terms need confirmation before ordering.",
-    "Remaining service lines are unquoted estimates: AV installation, delivery/receiving/assembly and optional hired design support. Whole-house window coverings remain an optional $40,000 placeholder, unchecked, with no measured schedule or vendor quote.",
+    "The three room-specific shade packages, AV installation, delivery/receiving/assembly and optional professional design support use unquoted estimates. The separate $40,000 whole-house window placeholder starts unchecked.",
     "Tax uses an 8.25% planning rate on selected merchandise and taxable services, excluding paid design fees from this provisional tax base. Actual invoices govern. Contingency is 10% of selected pretax costs.",
     "Retailer photos are the visual authority for models and finishes. AI room renderings approximate placement, scale and appearance. Room and furniture dimensions, delivery paths and clearances remain to be measured.",
     "The first-floor scan conflicts with MLS room dimensions, so both are preserved. Upstairs rooms are matched to the walkthrough by features; no measured upstairs floor plan was recovered. Bedroom 2 versus 3 dimensions remain unresolved.",
@@ -3599,7 +4611,7 @@
     "Bonus room is now exclusively a movie room.98-inch TV is the working budget;120-inch projection is separately selectable. One display, one shared seating/snack group. No dedicated computer is required.",
     "Existing-furniture moving/storage, renovations, appliances other than the specified drinks fridge, landscaping, pool and house-purchase costs are excluded. Owned TVs are retained elsewhere; the new movie-room display is separately priced.",
     "Large LEGO station replaces the optional adult-height game/craft table and the owned round table in this layout. LG05 is one two-chair package; G4 is one four-plate package. One rolling bin is included; the lift-out organizer starts off. Stuffies stay in the bedroom. Labels and depicted toys are existing household/DIY items, not unpriced new toys.",
-    "Motorized retractable roller shades are included as three selected room packages, not counted as individual shade units. Their prices are null/quote pending until measurement and installed proposals; current dollar totals exclude those unknown amounts and must be read as a subtotal plus shade quotes. Whole-house W01 stays off. Fixed windows and patio-door glass in these rooms are included; power uses compatible existing wiring or batteries, with room remotes."
+    "The budget includes $22,000 before tax for motorized shades in the downstairs primary ($7,000), living ($8,000) and dining ($7,000) rooms. It covers fixed windows and patio glass. The $18,000–$28,000 installed planning range assumes 17 illustrative roller sections. Final counts and prices await measurement. The separate $40,000 whole-house option starts off."
   ],
   "alternates": [
     {
@@ -3638,14 +4650,14 @@
     "Confirm Bedroom 2 and Bedroom 3 main wall spans and dormer recesses; verify Bedroom 4 as the likely 14 × 13-ft office.",
     "Measure the game-room circulation path and usable toy-storage walls. Separately measure Elliott’s bedroom walls and count oversized stuffies before confirming both KALLAX units.",
     "Review exact retailer product cards, room by room. Check or uncheck pieces, then copy a choices link for Jessica/family.",
-    "Confirm owned furniture dimensions, TV model numbers, foyer bench fit and delivery paths. Keep window treatments optional until separately measured and quoted."
+    "Confirm owned furniture dimensions, TV model numbers, foyer bench fit and delivery paths. Keep the whole-house placeholder off and replace the three selected room allowances after measurement."
   ],
   "sharing": {
     "requestedAudience": "Anyone with the link, view only",
     "hosting": "GitHub Pages",
     "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/"
   },
-  "catalogVersion": "selected-products-9",
+  "catalogVersion": "selected-products-10",
   "selectionSchemaVersion": 2,
   "optionGroups": [
     {
@@ -3689,8 +4701,8 @@
     },
     {
       "id": "movieaudio",
-      "name": "Cinema · JBL soundbar and subwoofer",
-      "note": "One system for either dedicated cinema display; UST placement to be resolved"
+      "name": "Cinema · Samsung 11.1.4 physical surround",
+      "note": "$1,499.99 system and $59.99 rear bracket pair, selected once with either display. Verify power and placement."
     },
     {
       "id": "moviebar",
@@ -3710,7 +4722,7 @@
     {
       "id": "targetedshades",
       "name": "Motorized shades · primary, living and dining only",
-      "note": "Included room scopes, installed quotes pending; remotes included in each room quote; $40,000 whole-house placeholder stays off"
+      "note": "$22,000 pretax installed estimate across three rooms, including one room remote each. Replace after measurement. $40,000 whole-house option stays off."
     }
   ],
   "dimensionAudit": {
@@ -5871,12 +6883,41 @@
       "dimensions": "20″ W × 21″ D × 31″ H each; 19″ seat height.",
       "retiredIn": "selected-products-8",
       "retirementReason": "Dedicated child-height LEGO station replaces the earlier optional adult-height craft table and chairs."
+    },
+    {
+      "id": "MVAV01",
+      "room": "bonus",
+      "category": "Media / AV",
+      "qty": 1,
+      "unit": 449.95,
+      "basis": "Retailer price",
+      "name": "JBL Bar 500MK2 5.1 soundbar with powered wireless subwoofer",
+      "retailer": "JBL",
+      "url": "https://www.jbl.com/JBLBAR500M2BLKAM.html",
+      "productUrl": "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd466b41a/LS_JBL_BAR_500MK2_HERO_BLACK_0205_x4.png?sh=1000&sw=1000",
+      "configuration": "Black main bar and wireless 10-inch sub, HDMI cable and L-shaped wall brackets included. Virtual surround without rear satellites.",
+      "sku": "JBLBAR500M2BLKAM",
+      "dimensions": "Bar 37 W × 2.0 H × 4.1 D in; sub 12.8 W × 15.7 H × 12.8 D in (requires AC).",
+      "priceEvidence": "JBL exact SKU refreshed PDP shows $449.95 per system, regular $649.95. Older indexed snippet $399.95 superseded by refreshed page.",
+      "priceCheckedOn": "2026-12-06",
+      "availability": "JBL product page marked in stock. Verify sale price and Dallas delivery at checkout.",
+      "note": "One common selectable upgrade for either cinema recipe. Use eARC. Wall-mount below TV; with UST, establish bar position outside the projected light cone and motorized cabinet travel; verify dialogue position, outlet and subwoofer circulation clearance. Either display has onboard sound if this is unchecked. TV render shows it; projector render omits it pending a location clear of the UST beam and motorized cabinet. Budget counts one system in either recipe.",
+      "sources": [
+        "https://www.jbl.com/JBLBAR500M2BLKAM.html",
+        "https://www.sweetwater.com/store/detail/Bar500mk2--jbl-bar-500mk2-5.1-soundbar-with-wireless-subwoofer"
+      ],
+      "optional": "movieaudio",
+      "rendered": true,
+      "visualReference": true,
+      "fitStatus": "Measured wall span, screen height, door access, power and upstairs delivery must be verified.",
+      "product": "products/MVAV01.jpg",
+      "retiredIn": "selected-products-10",
+      "retirementReason": "Replaced by the requested physical rear-speaker system. The earlier JBL virtual-surround package remains in catalog history."
     }
   ],
   "catalogAddedIds": [
-    "WSH01",
-    "WSH02",
-    "WSH03"
+    "MVSR01",
+    "MVSR02"
   ],
   "catalogIntroductions": [
     {
@@ -5949,6 +6990,13 @@
         "WSH02",
         "WSH03"
       ]
+    },
+    {
+      "version": 10,
+      "ids": [
+        "MVSR01",
+        "MVSR02"
+      ]
     }
   ],
   "cinema": {
@@ -5961,14 +7009,15 @@
       "B04",
       "B05",
       "B08",
-      "MVAV01"
+      "MVSR01",
+      "MVSR02"
     ],
     "defaultView": "tv",
     "options": [
       {
         "id": "tv",
         "title": "98-inch TV · everyday family viewing",
-        "image": "bonus-movie-tv.jpg",
+        "image": "bonus-tv-surround.jpg",
         "include": [
           "MV01",
           "MV02",
@@ -5977,7 +7026,8 @@
           "B04",
           "B05",
           "B08",
-          "MVAV01",
+          "MVSR01",
+          "MVSR02",
           "MVTV01",
           "MVTV02"
         ],
@@ -6003,13 +7053,13 @@
             85
           ],
           [
-            "MVAV01",
+            "MVSR01",
             27,
             65
           ]
         ],
         "description": "Deep Cement chaise sectional and matching storage ottoman, with a compact marble drinks table. A wall-mounted 98-inch TCL keeps the floor open. The best first choice for easy daytime use.",
-        "caption": "Product-based edit of actual 16:01 view. TV on long left wall, sectional opposite, chaise at window end. Original fan and end window retained. Side door is outside this camera view; measure its clear span before ordering.",
+        "caption": "Movie room · TV, deep sectional and Samsung physical surrounds. Speaker positions are provisional pending outlets, mounting and calibration. Existing fan and window retained. Mounting, ear height, AC and driver clearance need installer approval.",
         "tradeoff": "Google TV is included. No new console, streamer or PC. You can also reuse an owned TV for $0 by unchecking the new display; its mount compatibility must be checked."
       },
       {
@@ -6024,7 +7074,8 @@
           "B04",
           "B05",
           "B08",
-          "MVAV01",
+          "MVSR01",
+          "MVSR02",
           "MVPR01"
         ],
         "tags": [
@@ -6050,7 +7101,7 @@
           ]
         ],
         "description": "The same seating faces a larger fixed screen and an ultra-short-throw projector in its matching walnut motorized cabinet. No ceiling projector competes with the fan.",
-        "caption": "Alternative using the same actual-room furniture arrangement. Corrected render removes the soundbar/subwoofer pending installer placement; both remain separately priced if selected. Screen elevation, deployed drawer, beam path and scale remain illustrative.",
+        "caption": "The fixed 120-inch screen, seated layout and motorized cabinet illustrate the projection alternative. The selected surround system is priced separately within the same recipe. Its front-bar location awaits verification against the UST beam and full drawer travel. Screen elevation and scale are provisional.",
         "tradeoff": "Favor evening viewing. Strong side daylight from the end window needs control for dark scenes. No room-specific shade is specified or priced yet; the whole-house $40,000 window option stays off. Audio must clear the UST beam and cabinet movement."
       }
     ],
@@ -6079,7 +7130,7 @@
       "orientation": "At 961 facing the paired end window, display lies on the left long wall beyond the gray side door seen at 959. Sectional on the long right wall shown beside the window at 965. Preserve fan, paired window, real wall returns and offset opening shown in reverse at 967. No accurate sidewall lengths from video. Locate screen and cabinet only after measuring side-door-trim-to-window-wall span, screen height, open door leaf and any required access to controls. Protect the rear snack cabinet/fridge door swing and passage independently.",
       "viewing": "Mark seated eye position, not the opposite wall. Illustrative 8–10 ft eyes to screen: ~39–48 degrees horizontal at 98 inches; ~47–57 degrees at 120 inches. Tape both widths. Verify preference from ends of sectional, especially active movement/sports. TV for routine bright use; projection for immersive movie use in controlled light.",
       "seating": "Nominal width 144 in. Across from 64-in chaise, 144 − 64 − 28.35 ≈ 51.65 in ahead of chaise before all real-world offsets. With 30-in planning allowance, approximately 50 in. This is an opposing-pieces arithmetic illustration, not an available aisle. Align 28-in-deep ottoman with regular 46-in sectional body where practical; check the occupied route and viewing axis. Do not put the ottoman in the required entry or refrigerator opening path.",
-      "console": "Wall-mounted TV and JBL need no floor-standing console for technical use. If selected for looks/storage, separately buy a shallow ~90–96-inch console and re-check side door and passage. It is not shared with living room. Projector bundle already has a dedicated 86.61-inch cabinet. B04 snack cabinet/B05 fridge stay at rear as separate existing choices; no second charge.",
+      "console": "Wall-mounted TV and Samsung front bar need no floor-standing console for technical use. If selected for looks/storage, separately buy a shallow ~90–96-inch console and re-check side door and passage. It is not shared with living room. Projector bundle already has a dedicated 86.61-inch cabinet. B04 snack cabinet/B05 fridge stay at rear as separate existing choices; no second charge.",
       "prePurchase": "TV carton, cabinet and sectional each require separate entry/stair/landing path verification before delivery. Mounting labor, in-wall cable/outlet work, delivery/carry, Dallas tax, and mounting-site prep excluded from AV merchandise. "
     },
     "avSources": {
@@ -6111,10 +7162,51 @@
       "UG15"
     ],
     "fitNote": "Nominal room 12×17 ft remains provisional. Tape the 125-inch sofa,64-inch chaise and 43×27-inch ottoman, plus the clear display wall beyond gray side-door trim. A120-inch screen is about 104.6 in wide. Allow approximately 30 in for the deployed UST cabinet plus actual wall/service clearance. Across 144 in,64 in chaise and 30 in cabinet leave 50 in before gaps and circulation; this arithmetic does not establish an aisle. Place the ottoman at the 46 in-deep normal sofa seats. Check seated viewing preference and upstairs delivery paths.",
-    "installationNote": "Whole-house T01 AV installation and DEL receiving/delivery estimates remain selected; they are not vendor quotes. Display freight, stair carry, outlet work and projection setup need itemized quotes. Screen brightness in the render is illustrative. TV streaming is built in; projector bundle advertises a Fire Stick. No dedicated computer is required."
+    "installationNote": "T01 carries one $3,500 whole-house AV labor allowance including surround mounting, electrical/cable routing, calibration and display setup. Verify rear power and supports, delivery/stair carry and installer quote. Projection requires a fixed front-bar position clear of the UST beam and moving cabinet. TV streaming is built in. The AWOL bundle includes a Fire Stick.",
+    "viewingResearch": {
+      "recommendation": "Choose the 98-inch TCL for the mix of sports, family TV and films in this windowed room. Choose the larger projection image when evening cinema and scale take priority and the room can be darkened.",
+      "tv": "RTINGS tested the 75-inch QM6K and considers most findings applicable to the 98-inch. The 98-inch has a different matte anti-reflective finish. The tested set had deep blacks and good SDR brightness. HDR highlights were modest, some bright-on-dark scenes showed halos and off-axis performance falls away at the sectional ends.",
+      "projector": "The 120-inch image delivers about 50% more screen area than the 98-inch-class TV at the same aspect ratio. RTINGS found modest contrast, inaccurate factory color, difficult calibration and judder with several sources on the LTV-3000 Pro. The ALR screen can reduce ambient washout, but daytime room light still affects dark scenes. No shade for this bonus room is in the three-room motorized budget. ProjectorReviews was more positive about brightness and calibrated performance; its room and screen differed. A demo with dark scenes and panning motion is sensible before choosing this bundle.",
+      "sizeAndSeating": "Try both screen outlines at the actual seated eye distance from the center and ends of the sectional. At 8–10 feet, the nominal 98-inch spans roughly 39–48° horizontally and 120 inches roughly 47–57°. These examples do not establish the actual viewing distance.",
+      "surround": "One Samsung HW-Q990H 11.1.4 system with two physical rear speakers and one SANUS bracket pair serves either room layout. Check AC at both speaker positions and run room calibration after placement. The projector layout needs an approved beam- and drawer-clear front-bar installation.",
+      "sources": [
+        {
+          "label": "RTINGS tested TCL QM6K",
+          "url": "https://www.rtings.com/tv/reviews/tcl/qm6k"
+        },
+        {
+          "label": "RTINGS tested AWOL LTV-3000 Pro",
+          "url": "https://www.rtings.com/projector/reviews/awol-vision/ltv-3000-pro"
+        },
+        {
+          "label": "ProjectorReviews firsthand AWOL review",
+          "url": "https://www.projectorreviews.com/awol-vision/awol-vision-ltv-3000-pro-4k-ust-projector-review/"
+        },
+        {
+          "label": "RTINGS tested Samsung HW-Q990H",
+          "url": "https://www.rtings.com/soundbar/reviews/samsung/hw-q990h"
+        },
+        {
+          "label": "TCL 98QM6K specifications",
+          "url": "https://us.tcl.com/products/qm6k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv?variant=43949519011905"
+        },
+        {
+          "label": "AWOL 120-inch bundle",
+          "url": "https://awolvision.com/products/ltv-3000-pro-100-120-wall-mount-cinematic-alr-screen-bundle?variant=43585364230192"
+        },
+        {
+          "label": "Samsung HW-Q990H",
+          "url": "https://www.samsung.com/us/audio-devices/soundbar/q-series-soundbars-sku-hw-q990h-za/"
+        },
+        {
+          "label": "SANUS rear bracket pair",
+          "url": "https://www.sanus.com/en_US/products/speaker-stands/wswmu2/"
+        }
+      ]
+    }
   },
   "windowPlan": {
-    "summary": "The $40,000 whole-house window placeholder remains excluded; it is not a measured estimate or vendor quote. Separately, motorized retractable shades are included for only the downstairs primary bedroom, living room and dining room, including patio-door glass. These three room packages await measurements and installed quotes.",
+    "summary": "The budget includes $22,000 before tax for motorized shades in the downstairs primary ($7,000), living ($8,000) and dining ($7,000) rooms. It covers fixed windows and patio glass. The $18,000–$28,000 installed planning range assumes 17 illustrative roller sections. Final counts and prices await measurement. The separate $40,000 whole-house option starts off.",
     "purposes": [
       {
         "title": "Primary bedroom",
@@ -6266,7 +7358,7 @@
       "measure": "Measure each individual opening at head, middle and sill, drop, recess depth, diagonals, trim, cranks, handling clearance, overhead service access and head structure. Mark fixed glazing, active door leaves, handles and desired room group, plus available power. Proposed number of motors and panels requires that survey."
     },
     "priceBenchmark": {
-      "serenaExample": "Manufacturer quotes a starting $822 for a 48 × 72 inch Serena roller with fascia. Reference for a specific example only; excluded from budget. It is neither a quote for custom fabrics, motors or labor on this house nor a room unit rate.",
+      "serenaExample": "Lutron lists $822 as the starting price for a 48 × 72-inch Serena roller with fascia. This example helps benchmark the estimate. Actual openings, fabric and labor require a measured quote.",
       "source": "https://www.serenashades.com/products/roller-shades/",
       "smartWingsSample": {
         "name": "SmartWings Motorized Roller Shades 100% Blackout Linen, example only",
@@ -6293,7 +7385,7 @@
       "pricingRemotes": "https://www.serenashades.com/select-accessories/"
     },
     "selection": "Motorized retractable rollers with white metal fascias. Primary: warm-white opaque blackout fabric target. Living/dining: coordinated warm-white translucent light-filtering fabric target. Final fabric and shade count pending measured schedule.",
-    "quoteIncludes": "Each room quote should itemize shade assemblies/motors, fascias, compatible power hardware or battery supplies, one grouped physical remote, measuring, installation and programming as a pretax subtotal, with tax, freight and lead time separately stated. Remotes are included in that room package; no extra remote charge added.",
+    "quoteIncludes": "The room estimate includes motors, fascia, power, grouped remote, survey, delivery, installation and programming. Obtain an itemized installed proposal and identify separately billed freight and tax to reconcile before replacement.",
     "fit": "Measure clear widths/drops/recess depths and identify fixed glass versus operating door leaves. Keep handles, hinges/tracks, door swings, passage and access for battery service clear. Split the broad/tall banks into manufacturer-compliant panels; render divisions do not establish a fabrication schedule.",
     "privacy": "Primary blackout fabric does not eliminate edge gaps; have installer detail light leakage. Living/dining translucent material can show silhouettes when lit inside; verify an actual sample after dark. Open solar-screen cloth is not the specified privacy fabric.",
     "roomSurvey": {
@@ -6301,7 +7393,101 @@
       "living": "Both fireplace-flanking windows plus pool-facing glazing/door bank.",
       "dining": "Panoramic pool-facing bank plus narrow end window, and any operating glazing in this room."
     },
-    "budgetPolicy": "Three selected room scopes have null prices, not $0 prices. Budget totals show the existing subtotal plus pending shade quotes. W01 remains excluded. Do not substitute a manufacturer starting price for the unmeasured house.",
-    "costEntryPolicy": "Record the agreed pretax room amount once when a quote is available. Check freight/receiving against DEL, and remote/power/install inclusions against the scope, to avoid duplicate costs. Never substitute retail starting prices or illustrative sizes for actual measured units."
+    "budgetPolicy": "The budget includes $22,000 before tax for motorized shades in the downstairs primary ($7,000), living ($8,000) and dining ($7,000) rooms. It covers fixed windows and patio glass. The $18,000–$28,000 installed planning range assumes 17 illustrative roller sections. Final counts and prices await measurement. The separate $40,000 whole-house option starts off.",
+    "costEntryPolicy": "Replace each pretax room allowance with its measured installed quote. Reconcile freight against DEL and avoid charging again for included remotes, batteries, installation, tax or contingency.",
+    "allowanceReview": {
+      "decision": "Carry $22,000 USD for the three requested rooms, installed and before project tax and contingency. Replace each room allowance when an itemized measured quote arrives.",
+      "currency": "USD",
+      "roomAllowances": [
+        {
+          "room": "primary",
+          "illustrativeRollers": 6,
+          "assumedGroups": "Two bedside windows and four patio-glass sections.",
+          "fabric": "Opaque blackout",
+          "hardwareAndControls": 5700,
+          "measureDeliveryInstallSetup": 1300,
+          "installedPretax": 7000
+        },
+        {
+          "room": "living",
+          "illustrativeRollers": 6,
+          "assumedGroups": "Two fireplace windows and four pool-facing sections.",
+          "fabric": "Translucent privacy",
+          "hardwareAndControls": 6500,
+          "measureDeliveryInstallSetup": 1500,
+          "installedPretax": 8000
+        },
+        {
+          "room": "dining",
+          "illustrativeRollers": 5,
+          "assumedGroups": "Four panoramic sections and one end window.",
+          "fabric": "Translucent privacy",
+          "hardwareAndControls": 5600,
+          "measureDeliveryInstallSetup": 1400,
+          "installedPretax": 7000
+        }
+      ],
+      "assumptions": {
+        "installedPackage": "One motorized single-layer shade per illustrative section. Hardware includes fabric, motor, brackets, white fascia, compatible power hardware or initial batteries and one grouped Pico per room. No separate remote purchase. Survey includes all fixed and patio-door glass in these rooms. Identify operating leaves, handle clearance, accessible raised position and any independent controls at survey.",
+        "power": "Use existing low-voltage wiring only where validated for the selected motor; otherwise budget battery motors. No smart hub, new whole-house wiring, ceiling pockets or construction assumed.",
+        "differenceBetweenRooms": "Living and dining carry higher average hardware costs per roller for the tall glazed banks. Primary includes two assumed smaller units. Actual dimensions, quantities, fabric grade, room boundaries and labor are unverified. These room component splits are judgmental cost allocations, not retailer unit prices.",
+        "includedCosts": "Delivery, measuring, installation, grouping and commissioning are included in the service allowance. No separate installation or freight on top for these rooms unless the measured proposal identifies a difference.",
+        "measurementRisk": "Size limits may require different divisions, a dealer-level WIDR model, or another custom treatment. Special access, separate active-door controls and any requested blackout channels require explicit quote lines. Outside-range bids remain possible.",
+        "excludedCosts": "Project tax and general contingency are calculated by the existing project model. Neither is embedded here. The optional whole-house window-treatment line remains off; exclude these scopes from any future overlapping package."
+      },
+      "scenarios": [
+        {
+          "scenario": "Lower planning case",
+          "hardwareAndControls": 14500,
+          "measureDeliveryInstallSetup": 3500,
+          "installedPretax": 18000
+        },
+        {
+          "scenario": "Budgeted case",
+          "hardwareAndControls": 17800,
+          "measureDeliveryInstallSetup": 4200,
+          "installedPretax": 22000
+        },
+        {
+          "scenario": "Higher planning case",
+          "hardwareAndControls": 22200,
+          "measureDeliveryInstallSetup": 5800,
+          "installedPretax": 28000
+        }
+      ],
+      "benchmarkComparison": "At 17 illustrative rollers, the center estimate averages $1,294 installed. Extending the manufacturer's single 48 × 72 starting example to 17 units yields $13,974 before any adjustment for actual dimensions, fabric, installation, or controls. It is a scale check only. The assumed hardware and control package is $3,826 above this comparison. The estimated $4,200 of services is consistent with the Texas installer's broader 15-to-20-window project range.",
+      "sources": [
+        {
+          "publisher": "Lutron Serena",
+          "url": "https://www.serenashades.com/products/roller-shades/",
+          "evidence": "US comparison lists starting $822 for a 4 × 6 foot Serena roller with fascia. Standard online maximum width 96 inches, maximum height 120 inches; wider units go through a professional."
+        },
+        {
+          "publisher": "Capitol Technology Group",
+          "url": "https://capitoltechnologygroup.com/blog/item/lutron-motorized-shades-cost-austin-houston-tx",
+          "evidence": "Austin/Houston installer publishes $13,200–27,500 for hardware, fabric and power panels and $3,300–6,500 for installation, commissioning and scenes on a broader 15–20-window project. Includes integration and mixed wireless or wired configurations; regional comparison only, not a Dallas bid."
+        },
+        {
+          "publisher": "Exotic Shades & Draperies",
+          "url": "https://www.exoticshades.com/lutron-vs-crestron",
+          "evidence": "Installer's pre-tax installed/programmed USD examples for Triathlon battery shades are approximately $1,293 for 72 × 84 inches and $1,475 for 96 × 108 inches. Their E Screen 3% fabric, remotes, hub and delivery assumptions differ from this project's Luna target and grouped remotes; no hardware substitution inferred."
+        }
+      ]
+    }
+  },
+  "requestedAudioAdditions": {
+    "version": 10,
+    "ids": [
+      "MVSR01",
+      "MVSR02"
+    ],
+    "replaces": "MVAV01"
+  },
+  "roomAnglePlan": {
+    "type": "Source-matched multi-angle galleries",
+    "roomPages": 15,
+    "views": 33,
+    "limits": "No measured upstairs floor plan or registered panoramic scan exists. Views use real source cameras and illustrate proposed furniture; they are not a continuous 360 panorama, a measured 3D model or a confirmed furniture fit. Utility and attached-bath views are explicitly separate subspaces.",
+    "sourceManifest": "room-angle-source-manifest.json"
   }
 }

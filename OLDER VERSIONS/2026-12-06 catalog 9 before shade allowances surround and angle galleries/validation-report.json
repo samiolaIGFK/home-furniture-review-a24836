@@ -1,0 +1,29 @@
+{
+  "status": "passed locally and on published site anonymously",
+  "catalog": "selected-products-9",
+  "purchaseScopeLines": 124,
+  "retailerPhotosDecoded": 117,
+  "physicalRoomsDecoded": 15,
+  "unpricedShadePackages": 3,
+  "pricedSubtotal": 101348.055325,
+  "pricePresentation": "Budgeted dollar subtotal PLUS pending room shade quotes; no$0 shade prices or fabricated unit counts.",
+  "checks": [
+    "Targeted scope in primary/living/dining only",
+    "Fixed windows and patio glass included",
+    "Compatible existing power or battery fallback; grouped room remotes",
+    "All121 prior active dollar prices/quantities retained",
+    "Three selected null-price room packages",
+    "Scope toggle adjusts pending count without pretending known cost",
+    "No zero-dollar quote rows/detail",
+    "Whole-house allowance off",
+    "Shared selections preserve pending scope",
+    "Existing movie/child-storage selections and migrations",
+    "15 rooms and117 product references",
+    "26 printable labels",
+    "Mobile widths passed"
+  ],
+  "dataSHA256": "34a954d6e3386d9f833caa1a560a90b32b8fbc2d12c661ff5dc1354308af10d6",
+  "verified_content_commit": "54341cf484abff5fb12920b7d465b36affa70dbf",
+  "verified_on": "2026-12-06T08:55:03.122879-06:00",
+  "publicDataMatchesLocalBytes": true
+}

@@ -1,3 +1,5 @@
+Catalog10 budget update: shade scope is now priced with $22,000 in provisional installed allowances; see motorized-shade-scope.json. The prompts below preserve the earlier rendering instructions.
+
 Built-in image generation; edits of the existing selected-product room concepts using official Lutron roller/Pico visual references. Fabric color and subdivision layout are proposals, not finalized swatches, measured panel quantities or installation drawings. Fixed windows and patio-door glass are included at the user's request. White fascias, blackout target in primary, translucent/light-filtering target in living/dining. Existing compatible shade wiring or batteries; no new whole-house wiring. Remotes are included in pending room quotes.
 
 PRIMARY BEDROOM:
