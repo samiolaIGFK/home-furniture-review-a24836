@@ -71,7 +71,8 @@
     "room": "flexbed",
     "image": "flexbed-selected-products.jpg",
     "tool": "Built-in image generation",
-    "prompt": "Use case: precise-object-edit. Create a photoreal optional yoga/flex-bedroom furnishing preview from Image1, actual small walkthrough frame. Preserve camera at doorway, the dormerwindow and DARKTEAL built-in window seat, whitewalls and sloped dormercheeks, blackceilingfanandoakfloor. Do not alter openings/window or claim extraheight. Use actualproductsONLY: Image2 IKEA HOVETthin oak-effect brown floorlength mirror,30.75W77.1H, securedverticallyonRIGHTwallwherefullheightpermits. Image3 MandukaPRO6mm71x26inchBlackSagegreenmat, place centered lengthwiseonopenfloor. Add two naturalcorkyogablocks and rollednaturalLinenstrapbesidemat. Image4 ArticleSeno48Walnutsideboard withtwoslidingflatdoorsandslimtaperedlegs, againstsolidRIGHTwalltowardfarend, clearofwindowseat/door. Image5 Quince55inchIvorybouclestoragebenchwithtwobroadnaturaloakcylindricalfeet; itisanalternateandNOTSHOWNinthisroomviewbecauseexistingwindowbenchalreadyprovidesseating. DONOTaddthissecondbench. No other furniture, decor,art,plants,towelsorpeople. Natural daylight,calmrefinedspace. Photo reconstruction and placementprovisional, exactretailerphotosgovernproductappearance. No text/labels.\n"
+    "prompt": "Use case: precise-object-edit. Create a photoreal optional yoga/flex-bedroom furnishing preview from Image1, actual small walkthrough frame. Preserve camera at doorway, the dormerwindow and DARKTEAL built-in window seat, whitewalls and sloped dormercheeks, blackceilingfanandoakfloor. Do not alter openings/window or claim extraheight. Use actualproductsONLY: Image2 IKEA HOVETthin oak-effect brown floorlength mirror,30.75W77.1H, securedverticallyonRIGHTwallwherefullheightpermits. Image3 MandukaPRO6mm71x26inchBlackSagegreenmat, place centered lengthwiseonopenfloor. Add two naturalcorkyogablocks and rollednaturalLinenstrapbesidemat. Image4 ArticleSeno48Walnutsideboard withtwoslidingflatdoorsandslimtaperedlegs, againstsolidRIGHTwalltowardfarend, clearofwindowseat/door. Image5 Quince55inchIvorybouclestoragebenchwithtwobroadnaturaloakcylindricalfeet; itisanalternateandNOTSHOWNinthisroomviewbecauseexistingwindowbenchalreadyprovidesseating. DONOTaddthissecondbench. No other furniture, decor,art,plants,towelsorpeople. Natural daylight,calmrefinedspace. Photo reconstruction and placementprovisional, exactretailerphotosgovernproductappearance. No text/labels.\n",
+    "status": "Historical yoga alternative; replaced by upstairs-guest-queen.jpg"
   },
   {
     "room": "elliott",
@@ -168,5 +169,64 @@
       "SG06T"
     ],
     "limitations": "Both studies use the actual 16:07 reverse view, looking toward the rear return; the golf screen is behind the camera. They remove the B04 cabinet and keep the B05 solid-door fridge and SG06T display. Neither proves a safe occupied position during live golf. Both seated people, swivel/pull-out, end access, the open route, door/fridge operation and both actual 3-wood swings need a measured integrated design. Until approved, keep spectators outside the room during swings. 69¾ inches of body widths in a straight row: 2 × 20½-inch stools + 14-inch table + 14¾-inch fridge, before gaps and swivel/entry clearance. Removing the counter reduces front-to-back bulk, but this side-by-side arrangement needs more wall width. The worksheet tests a 36-inch occupied envelope: 19½-inch stool depth plus an illustrative 16½ inches for knees/feet. It is only a tape-out assumption, not a clearance standard. Test occupied rotation and table reach too."
+  },
+  {
+    "room": "bonus",
+    "image": "bonus-movie-tv.jpg",
+    "tool": "Built-in image generation",
+    "references": [
+      "tour-hd/0961s.jpg",
+      "products/MV01.jpg",
+      "products/MV02.jpg",
+      "products/MVTV01.jpg",
+      "products/MVAV01.jpg"
+    ],
+    "promptFile": "movie-guest-render-prompts.txt",
+    "status": "Current alternative",
+    "limitations": "TV mode. Actual window/fan retained. Gray side door is outside source view and must remain accessible.",
+    "review": "Astra6.2 compared architecture and exact retailer references; dimensions remain unmeasured. Projection soundbar conflict corrected after review."
+  },
+  {
+    "room": "bonus",
+    "image": "bonus-movie-projector-v2.jpg",
+    "tool": "Built-in image generation",
+    "references": [
+      "bonus-movie-tv.jpg",
+      "products/MVPR01.jpg"
+    ],
+    "promptFile": "movie-guest-render-prompts.txt",
+    "status": "Current alternative",
+    "limitations": "Corrected projection alternative. Soundbar/subwoofer omitted pending placement clear of projector beam and cabinet movement. Brightness and screen height illustrative.",
+    "review": "Astra6.2 compared architecture and exact retailer references; dimensions remain unmeasured. Projection soundbar conflict corrected after review."
+  },
+  {
+    "room": "bonus",
+    "image": "bonus-movie-snacks.jpg",
+    "tool": "Built-in image generation",
+    "references": [
+      "tour-hd/0967s.jpg",
+      "products/B04.jpg",
+      "products/B05.jpg"
+    ],
+    "promptFile": "movie-guest-render-prompts.txt",
+    "status": "Current alternative",
+    "limitations": "Existing cabinet/fridge are counted once in any bonus-room recipe. No monitor, PC or extra counter.",
+    "review": "Astra6.2 compared architecture and exact retailer references; dimensions remain unmeasured. Projection soundbar conflict corrected after review."
+  },
+  {
+    "room": "flexbed",
+    "image": "upstairs-guest-queen.jpg",
+    "tool": "Built-in image generation",
+    "references": [
+      "tour-hd/0836s.jpg",
+      "products/UG01.jpg",
+      "products/UG02.jpg",
+      "products/UG10.jpg",
+      "products/UG04.jpg"
+    ],
+    "promptFile": "movie-guest-render-prompts.txt",
+    "status": "Current guest-suite concept",
+    "limitations": "Queen guest proposal; verify103-inch bed/stand run,45-inch headboard/slope, seated headroom and bench/bath access.",
+    "review": "Astra6.2 compared architecture and exact retailer references; dimensions remain unmeasured. Projection soundbar conflict corrected after review."
   }
 ]
