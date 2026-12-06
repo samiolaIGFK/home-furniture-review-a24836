@@ -30,3 +30,14 @@ Four-door KALLAX correction applied. No Word twin or War Room receipt applies.
 | --- | --- | --- | --- | --- |
 | Catalog7 data/UI/readme/price/visual/dimension sources | OLDER VERSIONS/2026-12-06 catalog 7 before movie-only and child storage/ | SHA256 before=after in archive README | README, app, budget, visuals, change record | No Word twin |
 |17 abandoned purchase lines | retiredItems plus catalog7 snapshot | All original fields retained | Active catalog8 removes the old IDs | Not applicable |
+
+
+2026-12-06: Catalog9 adds three requested motorized shade room packages, including
+fixed windows/patio glass, compatible existing power or batteries and room remotes.
+All121 prior active lines/prices retained; W01 stays off. Null-price scopes are
+explicitly additional to subtotal. Three visuals updated and reviewed. No vendor
+contact/order. Original before/after hashes in archive README. No Word twin.
+
+| Retired snapshot | Destination | Comparison | Current pointers | Twin |
+| --- | --- | --- | --- | --- |
+| Catalog8 model/UI/readme/price/visual/cost/receipt | OLDER VERSIONS/2026-12-06 catalog 8 before three-room motorized shades/ | SHA256 before=after; all121 lines retained | README/model/app/visuals/scope/register/receipts | None |

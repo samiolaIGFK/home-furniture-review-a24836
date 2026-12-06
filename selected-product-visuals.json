@@ -47,19 +47,22 @@
     "room": "dining",
     "image": "dining-selected-products.jpg",
     "tool": "Built-in image generation",
-    "prompt": "Use case: precise-object-edit. Photoreal dining furnishing edit. Image1 EDIT TARGET existing proposed dining room; preserve exact architecture, oak floor, room camera, windows, rear door, light and fixed chandelier. Image2 is actual Article Seno walnut extension table,71-110in long, softly rectangular walnut top, angled slim legs. Image3 actual Article Nosh walnut/Hemlock Green chair with slim walnut legs/frame, green FULLY UPHOLSTERED backrest and green upholstered seat. Keep EIGHT of these chairs visibly around table:3eachlongside+1eachend; 2extra purchased chairs are stored and not visible. Replace entire old generic rug with exact traditional rug fromImage4: Crate&Barrel TaviraPerformanceTraditionalBLUE10x14, dark faded indigo-blue/charcoal field with warm ochre/tan traditional medallion/floral and thin dark border, matchreferencepatternandcolor. Center the actual Crate&Barrel Calistoga shallow wooden bowl with integral small handle on table as only accessory; no branches/vases/flowers/napkins. No added art/plants/decor. OptionalSeno71sideboardisnotinthiscamera. Products are authoritative refs; arrangement and scale approximate until measured. Warm natural daylight, no text/labels/people.\n"
+    "prompt": "Use case: precise-object-edit. Photoreal dining furnishing edit. Image1 EDIT TARGET existing proposed dining room; preserve exact architecture, oak floor, room camera, windows, rear door, light and fixed chandelier. Image2 is actual Article Seno walnut extension table,71-110in long, softly rectangular walnut top, angled slim legs. Image3 actual Article Nosh walnut/Hemlock Green chair with slim walnut legs/frame, green FULLY UPHOLSTERED backrest and green upholstered seat. Keep EIGHT of these chairs visibly around table:3eachlongside+1eachend; 2extra purchased chairs are stored and not visible. Replace entire old generic rug with exact traditional rug fromImage4: Crate&Barrel TaviraPerformanceTraditionalBLUE10x14, dark faded indigo-blue/charcoal field with warm ochre/tan traditional medallion/floral and thin dark border, matchreferencepatternandcolor. Center the actual Crate&Barrel Calistoga shallow wooden bowl with integral small handle on table as only accessory; no branches/vases/flowers/napkins. No added art/plants/decor. OptionalSeno71sideboardisnotinthiscamera. Products are authoritative refs; arrangement and scale approximate until measured. Warm natural daylight, no text/labels/people.\n",
+    "status": "Historical pre-shade concept"
   },
   {
     "room": "living",
     "image": "living-selected-products.jpg",
     "tool": "Built-in image generation",
-    "prompt": "Use case: precise-object-edit. Photoreal interior edit. Image1 EDIT TARGET is the existing proposed living-room scene. Preserve exact fireplace/chimney, windows, beams, chandelier, camera, wood floor, room shape and TV location on RIGHT wall. Keep BOTH owned gray sofas and owned chunky wood-and-black-metal coffee table exactly as target, and owned TV. Replace old generic media cabinet with Article Leif80-inch Smoked Oak in Image2: broad low plinth cabinet with THREE open square cubbies across its upper half and THREE solid oak drawer fronts in lower half,80W18.5D21.5H; don't turn it into closed door sideboard. Replace the entire traditional old rug with Crate&Barrel Orly Ivory10x14fromImage3: plain ivory heathered chunky looped wool texture, no traditional pattern or colored border. Replace all mustard/olive decorative pillows with FOUR square Quince sage linen pillows with deep pine edge piping fromImage4. Replace the old dot relief over fireplace with exactly the Verdant abstract framed art fromImage5, black slender rectangular frame, mottled deep forest green/olive/taupe/blush textured gestural abstract, vertical portrait30Wx40H. One small cream wide shallow Carmel ceramic ridged serving bowl stays on coffee table, actual49.95bowl not vase. No new plants, vases, blankets, books or other accessories. Side tables/lamps are purchased as separate optional product-board choices, do not add in this view. Exact product references are visual authority, render approximates scale/fit. Warm natural daylight, no people, no labels/text.\n"
+    "prompt": "Use case: precise-object-edit. Photoreal interior edit. Image1 EDIT TARGET is the existing proposed living-room scene. Preserve exact fireplace/chimney, windows, beams, chandelier, camera, wood floor, room shape and TV location on RIGHT wall. Keep BOTH owned gray sofas and owned chunky wood-and-black-metal coffee table exactly as target, and owned TV. Replace old generic media cabinet with Article Leif80-inch Smoked Oak in Image2: broad low plinth cabinet with THREE open square cubbies across its upper half and THREE solid oak drawer fronts in lower half,80W18.5D21.5H; don't turn it into closed door sideboard. Replace the entire traditional old rug with Crate&Barrel Orly Ivory10x14fromImage3: plain ivory heathered chunky looped wool texture, no traditional pattern or colored border. Replace all mustard/olive decorative pillows with FOUR square Quince sage linen pillows with deep pine edge piping fromImage4. Replace the old dot relief over fireplace with exactly the Verdant abstract framed art fromImage5, black slender rectangular frame, mottled deep forest green/olive/taupe/blush textured gestural abstract, vertical portrait30Wx40H. One small cream wide shallow Carmel ceramic ridged serving bowl stays on coffee table, actual49.95bowl not vase. No new plants, vases, blankets, books or other accessories. Side tables/lamps are purchased as separate optional product-board choices, do not add in this view. Exact product references are visual authority, render approximates scale/fit. Warm natural daylight, no people, no labels/text.\n",
+    "status": "Historical pre-shade concept"
   },
   {
     "room": "primary",
     "image": "primary-selected-products.jpg",
     "tool": "Built-in image generation",
-    "prompt": "Use case: precise-object-edit. Photoreal primary bedroom. Image1 is EDIT TARGET; preserve exact architecture, camera, windows, large black glazed patio doors, oak floors and fixed chandelier. Keep owned upholstered gray California king bed, TWO owned walnut bedside drawer chests, teal ottoman/bench exactly as target. Replace rounded cream chair at bottomLEFT with ONE Article Otio walnut/Welsh Taupe lounge chair fromImage2, exposed angular walnut frame/arms and taupe seat/back cushions (not rounded boucle). Replace both lamps with TWO Crate&Barrel Eino Ivory26.5-inch table lamps fromImage3: cylindrical ivory textured ceramic base with blocky raised tile-like relief, tall cylindrical ivory linen shade, not round ribbed vase bases or conical shades. Replace all patterned/green bedding and decorative pillows with Quince white cotton stripe-stitch quilt set fromImage4 and white sheets; subtle horizontal quilt stitches, two king white shams and existing sleeping pillows, no green throw/pillows. Replace old rug with C&BOrly Ivory9x12 fromImage5, plain chunky heathered looped ivory wool texture, no border pattern. Replace small side table near chair with Quince natural oak18-inch round accent table, round thick top and THREE wide solid plank legs, remove flowers and vase. No added artwork, decor or plants. Dresser is a separate product-board option not shown here. Warm refined quiet bedroom with daylight, product look exact as refs, fit provisional, no labels or people.\n"
+    "prompt": "Use case: precise-object-edit. Photoreal primary bedroom. Image1 is EDIT TARGET; preserve exact architecture, camera, windows, large black glazed patio doors, oak floors and fixed chandelier. Keep owned upholstered gray California king bed, TWO owned walnut bedside drawer chests, teal ottoman/bench exactly as target. Replace rounded cream chair at bottomLEFT with ONE Article Otio walnut/Welsh Taupe lounge chair fromImage2, exposed angular walnut frame/arms and taupe seat/back cushions (not rounded boucle). Replace both lamps with TWO Crate&Barrel Eino Ivory26.5-inch table lamps fromImage3: cylindrical ivory textured ceramic base with blocky raised tile-like relief, tall cylindrical ivory linen shade, not round ribbed vase bases or conical shades. Replace all patterned/green bedding and decorative pillows with Quince white cotton stripe-stitch quilt set fromImage4 and white sheets; subtle horizontal quilt stitches, two king white shams and existing sleeping pillows, no green throw/pillows. Replace old rug with C&BOrly Ivory9x12 fromImage5, plain chunky heathered looped ivory wool texture, no border pattern. Replace small side table near chair with Quince natural oak18-inch round accent table, round thick top and THREE wide solid plank legs, remove flowers and vase. No added artwork, decor or plants. Dresser is a separate product-board option not shown here. Warm refined quiet bedroom with daylight, product look exact as refs, fit provisional, no labels or people.\n",
+    "status": "Historical pre-shade concept"
   },
   {
     "room": "guest",
@@ -280,5 +283,47 @@
       "products/E04.jpg"
     ],
     "limitations": "Storage-focused reverse view; bed remains behind camera. Four-door correction applied. Picture labels are DIY. Desk details/room scale approximate. Check115¼-inch wall run and door clearance."
+  },
+  {
+    "room": "primary",
+    "image": "primary-motorized-shades.jpg",
+    "status": "Current",
+    "tool": "Built-in image generation",
+    "promptFile": "motorized-shade-render-prompts.txt",
+    "references": [
+      "primary-selected-products.jpg",
+      "products/SHADE-blackout.jpg",
+      "products/SHADE-remote.jpg"
+    ],
+    "limitations": "Warm-white fabric target; final swatches pending. Panel counts, widths, drop, power and door operating clearances unmeasured. No fabrication approval.",
+    "review": "Astra6.2 visual QC: openings and furniture retained; no material issue."
+  },
+  {
+    "room": "living",
+    "image": "living-motorized-shades.jpg",
+    "status": "Current",
+    "tool": "Built-in image generation",
+    "promptFile": "motorized-shade-render-prompts.txt",
+    "references": [
+      "living-selected-products.jpg",
+      "products/SHADE-lightfilter.jpg",
+      "products/SHADE-remote.jpg"
+    ],
+    "limitations": "Warm-white fabric target; final swatches pending. Panel counts, widths, drop, power and door operating clearances unmeasured. No fabrication approval.",
+    "review": "Astra6.2 visual QC: openings and furniture retained; no material issue."
+  },
+  {
+    "room": "dining",
+    "image": "dining-motorized-shades.jpg",
+    "status": "Current",
+    "tool": "Built-in image generation",
+    "promptFile": "motorized-shade-render-prompts.txt",
+    "references": [
+      "dining-selected-products.jpg",
+      "products/SHADE-lightfilter.jpg",
+      "products/SHADE-remote.jpg"
+    ],
+    "limitations": "Warm-white fabric target; final swatches pending. Panel counts, widths, drop, power and door operating clearances unmeasured. No fabrication approval.",
+    "review": "Astra6.2 visual QC: openings and furniture retained; no material issue."
   }
 ]

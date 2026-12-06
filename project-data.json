@@ -28,11 +28,11 @@
       "name": "Living room",
       "level": "Downstairs",
       "photo": 9,
-      "concept": "living-selected-products.jpg",
+      "concept": "living-motorized-shades.jpg",
       "dims": "MLS 24 × 21 ft · Zillow scan 25′7″ × 22′8″",
       "keep": "Two gray sofas, gray armchair, wood/metal coffee table; existing TV.",
-      "intent": "Retain both gray sofas in an L around the existing coffee table. Put the owned TV on the broad solid wall perpendicular to the fireplace, with a low cabinet; check pool-window glare.",
-      "open": "TV placement follows the adjacent solid wall seen in the walkthrough. Confirm the owned approximately 80-inch TV, two sofa footprints, 80-inch console and daylight glare before final placement. Product photos establish the selected pieces.",
+      "intent": "Retain both gray sofas in an L around the existing coffee table. Put the owned TV on the broad solid wall perpendicular to the fireplace, with a low cabinet; check pool-window glare. Add remote-controlled retractable roller shades to the room’s fixed windows and patio-door glass.",
+      "open": "TV placement follows the adjacent solid wall seen in the walkthrough. Confirm the owned approximately 80-inch TV, two sofa footprints, 80-inch console and daylight glare before final placement. Product photos establish the selected pieces. Motorized shade package is selected but unpriced pending measured openings, door-safe panel layout, power verification, fabric sample and installed quote.",
       "tags": [
         [
           "L01",
@@ -68,22 +68,30 @@
           "L07",
           47,
           35
+        ],
+        [
+          "WSH02",
+          54,
+          18,
+          "motorized shades"
         ]
       ],
       "frame": "0310s-living-alternate-tv-wall.jpg",
       "tour": 310,
-      "selectedProductsVisual": true
+      "selectedProductsVisual": true,
+      "shadeItem": "WSH02",
+      "conceptCaption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Coordinated warm-white translucent/light-filtering target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. Shade packages are selected with installed quotes pending; no fixed price is implied."
     },
     {
       "id": "dining",
       "name": "Dining room",
       "level": "Downstairs",
       "photo": 18,
-      "concept": "dining-selected-products.jpg",
+      "concept": "dining-motorized-shades.jpg",
       "dims": "MLS 21 × 15 ft · Zillow scan 21 × 14 ft",
       "keep": "Existing ceiling chandelier; movable furniture in the listing is staging.",
-      "intent": "A warm walnut extension table and green upholstered chairs. Eight chairs are shown; budget ten, with two stored for gatherings. Use the patio and island for additional party seating.",
-      "open": "This first render tests a value-oriented Article set. A more substantial table and more generous chairs can be compared next. Confirm sideboard depth and chair pull-out clearance; a large party need not sit at one permanent table.",
+      "intent": "A warm walnut extension table and green upholstered chairs. Eight chairs are shown; budget ten, with two stored for gatherings. Use the patio and island for additional party seating. Add remote-controlled retractable roller shades to the room’s fixed windows and patio-door glass.",
+      "open": "This first render tests a value-oriented Article set. A more substantial table and more generous chairs can be compared next. Confirm sideboard depth and chair pull-out clearance; a large party need not sit at one permanent table. Motorized shade package is selected but unpriced pending measured openings, door-safe panel layout, power verification, fabric sample and installed quote.",
       "tags": [
         [
           "D01",
@@ -104,9 +112,17 @@
           "D04",
           52,
           56
+        ],
+        [
+          "WSH03",
+          54,
+          18,
+          "motorized shades"
         ]
       ],
-      "selectedProductsVisual": true
+      "selectedProductsVisual": true,
+      "shadeItem": "WSH03",
+      "conceptCaption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Coordinated warm-white translucent/light-filtering target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. Shade packages are selected with installed quotes pending; no fixed price is implied."
     },
     {
       "id": "kitchen",
@@ -180,9 +196,9 @@
       "photo": 34,
       "dims": "MLS 19 × 15 ft · Zillow scan 18′6″ × 16′9″",
       "keep": "Gray upholstered bed, walnut bedside tables, teal bench.",
-      "intent": "Warm layered bedding, a generous oatmeal rug and good bedside reading light. Add a dresser or reading seat only after testing wall and closet needs.",
-      "open": "Primary room is matched to the walkthrough and listing photo 34. Retain the California king and teal bench. Measure bedside lamp clearance and rug orientation; reassess the new dresser after checking built-in closets.",
-      "concept": "primary-selected-products.jpg",
+      "intent": "Warm layered bedding, a generous oatmeal rug and good bedside reading light. Add a dresser or reading seat only after testing wall and closet needs. Add remote-controlled retractable roller shades to the room’s fixed windows and patio-door glass.",
+      "open": "Primary room is matched to the walkthrough and listing photo 34. Retain the California king and teal bench. Measure bedside lamp clearance and rug orientation; reassess the new dresser after checking built-in closets. Motorized shade package is selected but unpriced pending measured openings, door-safe panel layout, power verification, fabric sample and installed quote.",
+      "concept": "primary-motorized-shades.jpg",
       "tags": [
         [
           "M01",
@@ -213,9 +229,17 @@
           "KEEP",
           51,
           82
+        ],
+        [
+          "WSH01",
+          54,
+          18,
+          "motorized shades"
         ]
       ],
-      "selectedProductsVisual": true
+      "selectedProductsVisual": true,
+      "shadeItem": "WSH01",
+      "conceptCaption": "Updated product-based room concept with proposed remote-controlled retractable roller shades on fixed windows and patio glass. Warm-white opaque blackout target. White metal fascias and a room remote shown. Fabric swatches, roller divisions, power, operating-door clearances and dimensions remain to be verified. Shade packages are selected with installed quotes pending; no fixed price is implied."
     },
     {
       "id": "guest",
@@ -2141,7 +2165,7 @@
       "category": "Finishing",
       "basis": "Service estimate",
       "rendered": false,
-      "note": "Unselected $40,000 planning placeholder, not a measured estimate, chosen product package or vendor quote. Intended purposes: bedroom/bathroom privacy, darker bedrooms for sleep, TV/projector glare control and optional decorative curtains. Inspect what is included with the house, then quote priority windows individually. No motorization or particular fabric is specified; do not duplicate a future room-specific shade in this whole-house line.",
+      "note": "Unselected $40,000 planning placeholder, not a measured estimate, chosen product package or vendor quote. Intended purposes: bedroom/bathroom privacy, darker bedrooms for sleep, TV/projector glare control and optional decorative curtains. Inspect what is included with the house, then quote priority windows individually. No motorization or particular fabric is specified; do not duplicate a future room-specific shade in this whole-house line. User keeps this whole-house placeholder excluded. WSH01/02/03 now separately define the requested three-room motorized scope. Do not add both scopes for the same openings.",
       "optional": "windows",
       "retailer": "Quote required"
     },
@@ -3458,6 +3482,90 @@
       "note": "Large plush animals stay in open floor bins Elliott can reach without a high shelf or lid. Non-personalized version; manufacturer photo illustrates optional embroidery, which is excluded. DIY animal picture labels may be added on paper. Capacity depends on actual stuffie sizes. Spot-clean per maker.",
       "fitStatus": "Keep bins off the entry/bath/bench routes; fold cuff for easier reach. Confirm actual bin size.",
       "rendered": true
+    },
+    {
+      "id": "WSH01",
+      "room": "primary",
+      "name": "Motorized blackout roller shades for downstairs primary bedroom",
+      "basis": "Custom installed quote pending",
+      "unit": null,
+      "qty": 1,
+      "quoteScopeQty": 1,
+      "selection": "Included in requested scope",
+      "priceEvidence": "Site measurement and opening schedule required for an installed amount. No amount included in known-price total.",
+      "configuration": "Lutron Serena Smart Roller with white architectural metal fascia, regular roll, warm ivory/soft-white opaque Luna Blackout fabric target. Final sample and mounting detail pending. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.",
+      "dimensions": "No opening widths, drops, installation recess depths or motor counts verified.",
+      "url": "https://www.serenashades.com/design-your-shade/?style=roller",
+      "retailer": "Lutron Serena / qualified window-treatment dealer",
+      "productUrl": "https://www.serenashades.com/media/wysiwyg/product-pages-2024/lutron_SerenaSmartRollerShades_RollerShades4.jpg",
+      "survey": "Two narrow openings flank the headboard. Include the black-framed multi-panel patio-door glass as well as all fixed glazing in this room; measure sidelights, fixed glass, active door and handles separately.",
+      "privacy": "Blackout describes transmission through the cloth. A standard roller admits light around its sides and hem. Have installer propose an overlapping outside mount where feasible or a compatible light-blocking channel solution if near-darkness is required; confirm hardware and actual-room sample before promising darkness.",
+      "availability": "Made to order; confirm achievable configuration, local installation, tax, freight and lead time per opening.",
+      "purchaseUnit": "One measured room package, not one individual shade",
+      "quotePending": true,
+      "category": "Window coverings",
+      "optional": "targetedshades",
+      "rendered": true,
+      "visualReference": true,
+      "priceCheckedOn": "2026-12-06",
+      "product": "products/WSH01.jpg",
+      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire."
+    },
+    {
+      "id": "WSH02",
+      "room": "living",
+      "name": "Motorized light-filtering privacy roller shades for downstairs living room",
+      "basis": "Custom installed quote pending",
+      "unit": null,
+      "qty": 1,
+      "quoteScopeQty": 1,
+      "selection": "Included in requested scope",
+      "priceEvidence": "Site measurement and opening schedule required for an installed amount. No amount included in known-price total.",
+      "configuration": "Lutron Serena Smart Roller with white architectural metal fascia, regular roll, warm-white fine-textured translucent Luna target. Sample pale Luna colors and confirm nighttime silhouettes from outside. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.",
+      "dimensions": "No opening widths, drops, installation recess depths or motor counts verified.",
+      "url": "https://www.serenashades.com/design-your-shade/?style=roller",
+      "retailer": "Lutron Serena / qualified window-treatment dealer",
+      "productUrl": "https://www.serenashades.com/media/wysiwyg/product-pages-2024/lutron_SerenaSmartRollerShades_RollerShades3.jpg",
+      "survey": "Include the two windows around the fireplace and both fixed pool-facing glass and patio-door glazing. Identify operating leaves and traffic, measure each bank and mullion, and protect access to the patio.",
+      "privacy": "Translucent cloth diffuses daylight and obscures a defined exterior view, while nearby people may still appear as silhouettes when the room is lit. Avoid open-weave/solar cloth as sole privacy solution; test the sample from outside after dark.",
+      "availability": "Made to order; confirm achievable configuration, local installation, tax, freight and lead time per opening.",
+      "purchaseUnit": "One measured room package, not one individual shade",
+      "quotePending": true,
+      "category": "Window coverings",
+      "optional": "targetedshades",
+      "rendered": true,
+      "visualReference": true,
+      "priceCheckedOn": "2026-12-06",
+      "product": "products/WSH02.jpg",
+      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire."
+    },
+    {
+      "id": "WSH03",
+      "room": "dining",
+      "name": "Motorized light-filtering privacy roller shades for downstairs dining room",
+      "basis": "Custom installed quote pending",
+      "unit": null,
+      "qty": 1,
+      "quoteScopeQty": 1,
+      "selection": "Included in requested scope",
+      "priceEvidence": "Site measurement and opening schedule required for an installed amount. No amount included in known-price total.",
+      "configuration": "Lutron Serena Smart Roller with white architectural metal fascia, regular roll, same warm-white fine-textured translucent Luna target as living room. Final swatch and brackets pending. Use Serena only where measured size/fabric limits permit; assess compatible large-format Lutron roller family for oversized openings. All shades need remote operation.",
+      "dimensions": "No opening widths, drops, installation recess depths or motor counts verified.",
+      "url": "https://www.serenashades.com/design-your-shade/?style=roller",
+      "retailer": "Lutron Serena / qualified window-treatment dealer",
+      "productUrl": "https://www.serenashades.com/media/wysiwyg/product-pages-2024/lutron_SerenaSmartRollerShades_RollerShades3.jpg",
+      "survey": "Include fixed glazing in the panoramic bank and end window and every patio-door glazed section serving this room. Establish actual operating leaves and room boundaries on site; avoid counting a shared opening twice.",
+      "privacy": "Match the living room’s daylight diffusion; test with dining lights on after dark before accepting privacy.",
+      "availability": "Made to order; confirm achievable configuration, local installation, tax, freight and lead time per opening.",
+      "purchaseUnit": "One measured room package, not one individual shade",
+      "quotePending": true,
+      "category": "Window coverings",
+      "optional": "targetedshades",
+      "rendered": true,
+      "visualReference": true,
+      "priceCheckedOn": "2026-12-06",
+      "product": "products/WSH03.jpg",
+      "note": "Quote includes fixed windows and all patio-door glass in the room, motorized shade sections, fascia, applicable power hardware/batteries, one room-group physical Pico, measuring, installation and setup. Design door leaves/splits, operating handles, open heights and independent controls as needed for ordinary passage; one continuous roller covering a frequently used door is not an approved layout. Avoid overlap with W01 or another room. User includes patio-door glass AND fixed windows in this room. Survey and specify separate retractable panels with clear door handles, opening path and access; no new whole-house prewire."
     }
   ],
   "taxRate": 0.0825,
@@ -3474,7 +3582,8 @@
     "movieaudio": true,
     "moviebar": true,
     "lego": true,
-    "legosorter": false
+    "legosorter": false,
+    "targetedshades": true
   },
   "notes": [
     "Furniture and equipment lines identify actual products, selected configurations, quantities, checked retailer prices and links. No purchases or vendor commitments have been made.",
@@ -3489,7 +3598,8 @@
     "Additional furniture that is not visible in a room rendering appears on the actual-product board. Pads, inserts, sheets and other components are separately priced; unchecking a parent initially removes its linked components unless individually overridden.",
     "Bonus room is now exclusively a movie room.98-inch TV is the working budget;120-inch projection is separately selectable. One display, one shared seating/snack group. No dedicated computer is required.",
     "Existing-furniture moving/storage, renovations, appliances other than the specified drinks fridge, landscaping, pool and house-purchase costs are excluded. Owned TVs are retained elsewhere; the new movie-room display is separately priced.",
-    "Large LEGO station replaces the optional adult-height game/craft table and the owned round table in this layout. LG05 is one two-chair package; G4 is one four-plate package. One rolling bin is included; the lift-out organizer starts off. Stuffies stay in the bedroom. Labels and depicted toys are existing household/DIY items, not unpriced new toys."
+    "Large LEGO station replaces the optional adult-height game/craft table and the owned round table in this layout. LG05 is one two-chair package; G4 is one four-plate package. One rolling bin is included; the lift-out organizer starts off. Stuffies stay in the bedroom. Labels and depicted toys are existing household/DIY items, not unpriced new toys.",
+    "Motorized retractable roller shades are included as three selected room packages, not counted as individual shade units. Their prices are null/quote pending until measurement and installed proposals; current dollar totals exclude those unknown amounts and must be read as a subtotal plus shade quotes. Whole-house W01 stays off. Fixed windows and patio-door glass in these rooms are included; power uses compatible existing wiring or batteries, with room remotes."
   ],
   "alternates": [
     {
@@ -3519,10 +3629,11 @@
     }
   ],
   "nextDecisions": [
+    "Measure downstairs primary/living/dining fixed windows and patio glazing, including clear width/drop, recess depth, hardware and access. Verify visible wiring type, voltage and appropriate supply before selecting wired motors; battery fallback elsewhere.",
+    "Obtain itemized installed motorized roller quotes for the three-room scope, including room remotes. Confirm shade-family size limits, blackout edge detail, translucent sample privacy and panel divisions. Keep the $40,000 whole-house allowance excluded.",
     "Tape the LEGO table, chair pull-outs and open rolling bin in the game room. Confirm preferred height, complete Nilo backorder timing and what existing chairs/table should be repurposed.",
     "Count oversized stuffies and measure the115¼-inch low storage run, or choose separate free walls. Keep the bed, desk, bathroom and window bench accessible.",
     "Choose between the98-inch TV and120-inch projector. Measure the clear display wall after the gray door trim, seating aisle, screen elevation and upstairs delivery path.",
-    "Inspect included window coverings, identify bedroom/bathroom privacy gaps, and assess movie-room glare. Obtain separate measured quotes for priority windows before deciding on a whole-house package.",
     "Measure the upstairs guest suite’s right knee wall, slope at the45-inch headboard,103-inch bed/stand run and window-seat/bath/closet access before ordering.",
     "Confirm Bedroom 2 and Bedroom 3 main wall spans and dormer recesses; verify Bedroom 4 as the likely 14 × 13-ft office.",
     "Measure the game-room circulation path and usable toy-storage walls. Separately measure Elliott’s bedroom walls and count oversized stuffies before confirming both KALLAX units.",
@@ -3534,7 +3645,7 @@
     "hosting": "GitHub Pages",
     "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/"
   },
-  "catalogVersion": "selected-products-8",
+  "catalogVersion": "selected-products-9",
   "selectionSchemaVersion": 2,
   "optionGroups": [
     {
@@ -3595,6 +3706,11 @@
       "id": "legosorter",
       "name": "Optional lift-out LEGO sorting insert",
       "note": "$39.95, initially excluded; start with the open four-compartment rolling bin"
+    },
+    {
+      "id": "targetedshades",
+      "name": "Motorized shades · primary, living and dining only",
+      "note": "Included room scopes, installed quotes pending; remotes included in each room quote; $40,000 whole-house placeholder stays off"
     }
   ],
   "dimensionAudit": {
@@ -5758,13 +5874,9 @@
     }
   ],
   "catalogAddedIds": [
-    "LG01",
-    "LG02",
-    "LG03",
-    "LG04",
-    "LG05",
-    "LG06",
-    "E09"
+    "WSH01",
+    "WSH02",
+    "WSH03"
   ],
   "catalogIntroductions": [
     {
@@ -5828,6 +5940,14 @@
         "LG05",
         "LG06",
         "E09"
+      ]
+    },
+    {
+      "version": 9,
+      "ids": [
+        "WSH01",
+        "WSH02",
+        "WSH03"
       ]
     }
   ],
@@ -5994,26 +6114,22 @@
     "installationNote": "Whole-house T01 AV installation and DEL receiving/delivery estimates remain selected; they are not vendor quotes. Display freight, stair carry, outlet work and projection setup need itemized quotes. Screen brightness in the render is illustrative. TV streaming is built in; projector bundle advertises a Fire Stick. No dedicated computer is required."
   },
   "windowPlan": {
-    "summary": "The $40,000 whole-house line is an excluded placeholder I added during early budgeting. It is not a measured estimate, selected package or vendor quote. It covers potential blinds, shades, curtains, hardware and installation across the house.",
+    "summary": "The $40,000 whole-house window placeholder remains excluded; it is not a measured estimate or vendor quote. Separately, motorized retractable shades are included for only the downstairs primary bedroom, living room and dining room, including patio-door glass. These three room packages await measurements and installed quotes.",
     "purposes": [
       {
-        "title": "Privacy",
-        "detail": "Bedroom and bathroom windows where people could see in."
+        "title": "Primary bedroom",
+        "detail": "Opaque blackout target on fixed windows and patio glass; installer must detail edge gaps if near-darkness is wanted."
       },
       {
-        "title": "Sleep",
-        "detail": "Room-darkening or blackout options where morning/street light interferes with sleep."
+        "title": "Living and dining",
+        "detail": "Coordinated light-filtering rollers for softer daylight and screen glare control; confirm nighttime privacy with actual fabric samples."
       },
       {
-        "title": "Movie and TV glare",
-        "detail": "Control daylight on screens. Projection benefits most from a darker room; assess the actual window and viewing hours."
-      },
-      {
-        "title": "Appearance",
-        "detail": "Optional curtains or shades can add softness and finish the rooms."
+        "title": "Remote operation",
+        "detail": "A grouped room remote, with compatible existing shade wiring where available and battery motors elsewhere."
       }
     ],
-    "priorities": "First inspect what comes with the house. Quote privacy needs in bedrooms/bathrooms and light control at the movie-room window separately; assess decorative treatments elsewhere later. No new amount has been added.",
+    "priorities": "Use suitable existing shade wiring only after the installer confirms the conductors and correct power supply. Use battery motors elsewhere. Include one remote per room and final installed pricing in the three-room quote; no new whole-house prewire or mandatory smart hub. Avoid overlap with the excluded whole-house placeholder.",
     "sources": [
       {
         "label": "Light control and privacy — Hunter Douglas",
@@ -6113,5 +6229,79 @@
       "routine": "Choose a small bedtime team; everyone else returns to a cubby or green floor basket. Keep LEGO and other toys in the game room. Labels work with pictures before reading is fluent.",
       "fit": "Two57⅝-inch units need115¼in continuous wall before gaps. Split the low runs if needed; do not stack. Anchor per maker instructions. Measure exact floor-bin size and keep all doorway/bath/bench access clear."
     }
+  },
+  "requestedShadeAdditions": {
+    "version": 9,
+    "ids": [
+      "WSH01",
+      "WSH02",
+      "WSH03"
+    ]
+  },
+  "shadePlan": {
+    "selectedRooms": [
+      "primary",
+      "living",
+      "dining"
+    ],
+    "includedIds": [
+      "WSH01",
+      "WSH02",
+      "WSH03"
+    ],
+    "coverage": "Fixed windows AND patio-door glass in these three downstairs rooms, confirmed by user. No other rooms added.",
+    "power": "For each opening, use existing wiring only if an installer verifies suitable low-voltage conductors, topology and a listed compatible power supply for the ordered model. Covered Serena wired motors use 12V DC; control remains wireless. Otherwise choose the battery model specified at order, typically replaceable 1.5V alkaline D cells in the covered roller; confirm battery type/count on actual order. Preserve access for battery replacement at tall glazing. No new whole-house prewire or mandatory smart hub.",
+    "controls": {
+      "model": "PJ2-3BRL-GWH-S01 white Pico 3-button shade remote with raise/lower and favorite",
+      "perRoom": "Propose one physical remote per room group. Multiple assigned shades move together. Verify whether door sections need a separate group/control for hands-on access and quote appropriately.",
+      "retailReferenceUnit": 32.4,
+      "retailEvidence": "Exact SKU on Serena standalone accessories selection page shows USD $32.40, quantity selection and Add to Cart for selected accessories. Reference only. Include the remotes within room installer quotes; no separate $97.20 added to project.",
+      "url": "https://www.serenashades.com/select-accessories/",
+      "optionalHub": "Direct pairing to compatible Serena shades works without a hub. Caséta Smart Hub is optional for compatible app/voice/schedules; none budgeted or required for physical controls.",
+      "pairingSource": "https://www.serenashades.com/media/pdfs/045425_Serena-Wired-Roller-Shade.pdf"
+    },
+    "sizing": {
+      "standard": "Serena US comparison lists 19⅞-inch minimum width, standard ordering to 96 inches wide, and 120 inches maximum height. It explicitly directs widths exceeding 96 inches to professionals. Lutron’s separate product portfolio lists Serena metal-fascia shades up to 9 feet wide. These are family envelopes, not confirmation for a particular fabric, drop or mounting geometry.",
+      "alternate": "Dealer can evaluate Lutron Triathlon WIDR with battery power for larger spans; Lutron describes a 144 × 144 inch family envelope, subject to fabric, aspect ratio and configuration. For openings beyond that, quote appropriate Sivoia QS only where compatible power already exists or an acceptable wire-free alternative is confirmed. An unresolved opening remains outside the firm design; preserve confirmed door access and avoid spanning an active door indiscriminately.",
+      "measure": "Measure each individual opening at head, middle and sill, drop, recess depth, diagonals, trim, cranks, handling clearance, overhead service access and head structure. Mark fixed glazing, active door leaves, handles and desired room group, plus available power. Proposed number of motors and panels requires that survey."
+    },
+    "priceBenchmark": {
+      "serenaExample": "Manufacturer quotes a starting $822 for a 48 × 72 inch Serena roller with fascia. Reference for a specific example only; excluded from budget. It is neither a quote for custom fabrics, motors or labor on this house nor a room unit rate.",
+      "source": "https://www.serenashades.com/products/roller-shades/",
+      "smartWingsSample": {
+        "name": "SmartWings Motorized Roller Shades 100% Blackout Linen, example only",
+        "sku": "Made-to-order size/configuration",
+        "url": "https://www.smartwingshome.com/products/smartwings-motorized-roller-shades-100-blackout-linen",
+        "unit": 339.97,
+        "qty": 1,
+        "configuration": "One 48 × 72 inch inside-mount opening, white Linen blackout cloth, rechargeable battery Standard Motor on right, white square valance, standard bottom bar, standard roll, five-channel physical remote, no solar panel or light blockers.",
+        "priceEvidence": "Live U.S. product configurator displayed $339.97 with all 11 compatible options checked. Base 179.99 + width 56 + height 68 + white square valance 19.99 + 5-channel remote 15.99. Retail merchandise only; no house opening, custom quote, tax or installation.",
+        "scope": "Comparison only. Separate manufacturer ecosystem and rechargeable motor. Not substituted for Lutron, not applied to room count or added to project total. Serena published $822 for 4×6 is a starting-price benchmark, not the same configured package."
+      }
+    },
+    "sources": {
+      "specificator": "https://www.serenashades.com/design-your-shade/?style=roller",
+      "productPage": "https://www.serenashades.com/products/roller-shades/",
+      "sampleOrder": "https://www.serenashades.com/browse-colors/",
+      "serenaPowerOrdering": "https://www.serenashades.com/faq/serena-shades/",
+      "batteryService": "https://support.lutron.com/us/en/product/shades/article/troubleshooting/How-to-Change-the-Batteries-in-your-Serena-and-Triathlon-Roller-Shade",
+      "privacyGuide": "https://assets.lutron.com/a/documents/368-5589_Lutron_roller_shade_fabric_reference_guide.pdf",
+      "translucentApplication": "https://www.serenashades.com/ideagallery/bathroom-with-roller-shades-in-luna-translucent-sunglow/",
+      "sizingSerena": "https://www.lutron.com/us/en/window-treatments/shades/roller-shades",
+      "sizingWidr": "https://support.lutron.com/us/en/product/shades/component/roller-shades/faqs/general",
+      "productFamilyPower": "https://support.lutron.com/us/en/product/shades/article/product-selection-design/Residential-Shading-Product-Offerings",
+      "pricingRemotes": "https://www.serenashades.com/select-accessories/"
+    },
+    "selection": "Motorized retractable rollers with white metal fascias. Primary: warm-white opaque blackout fabric target. Living/dining: coordinated warm-white translucent light-filtering fabric target. Final fabric and shade count pending measured schedule.",
+    "quoteIncludes": "Each room quote should itemize shade assemblies/motors, fascias, compatible power hardware or battery supplies, one grouped physical remote, measuring, installation and programming as a pretax subtotal, with tax, freight and lead time separately stated. Remotes are included in that room package; no extra remote charge added.",
+    "fit": "Measure clear widths/drops/recess depths and identify fixed glass versus operating door leaves. Keep handles, hinges/tracks, door swings, passage and access for battery service clear. Split the broad/tall banks into manufacturer-compliant panels; render divisions do not establish a fabrication schedule.",
+    "privacy": "Primary blackout fabric does not eliminate edge gaps; have installer detail light leakage. Living/dining translucent material can show silhouettes when lit inside; verify an actual sample after dark. Open solar-screen cloth is not the specified privacy fabric.",
+    "roomSurvey": {
+      "primary": "Two narrow windows beside headboard plus the large black-framed patio-door bank.",
+      "living": "Both fireplace-flanking windows plus pool-facing glazing/door bank.",
+      "dining": "Panoramic pool-facing bank plus narrow end window, and any operating glazing in this room."
+    },
+    "budgetPolicy": "Three selected room scopes have null prices, not $0 prices. Budget totals show the existing subtotal plus pending shade quotes. W01 remains excluded. Do not substitute a manufacturer starting price for the unmeasured house.",
+    "costEntryPolicy": "Record the agreed pretax room amount once when a quote is available. Check freight/receiving against DEL, and remote/power/install inclusions against the scope, to avoid duplicate costs. Never substitute retail starting prices or illustrative sizes for actual measured units."
   }
 }

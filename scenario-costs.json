@@ -4,6 +4,13 @@
     "tax": 6149.864325,
     "cont": 8654.381,
     "total": 101348.055325,
+    "pending": 3,
+    "pendingIds": [
+      "WSH01",
+      "WSH02",
+      "WSH03"
+    ],
+    "totalBasis": "Budgeted subtotal plus pending shade quotes",
     "furn": 57428.45,
     "priced": 63043.81
   },
@@ -12,6 +19,13 @@
     "tax": 5338.169925,
     "cont": 7670.509,
     "total": 89713.768925,
+    "pending": 3,
+    "pendingIds": [
+      "WSH01",
+      "WSH02",
+      "WSH03"
+    ],
+    "totalBasis": "Budgeted subtotal plus pending shade quotes",
     "furn": 50489.66,
     "priced": 53205.09
   },
@@ -20,6 +34,9 @@
     "tax": 318.325425,
     "cont": 385.849,
     "total": 4562.664425,
+    "pending": 0,
+    "pendingIds": [],
+    "totalBasis": "Budgeted subtotal",
     "furn": 3858.49,
     "priced": 3858.49
   },
@@ -28,6 +45,9 @@
     "tax": 65.9076,
     "cont": 79.888,
     "total": 944.6756,
+    "pending": 0,
+    "pendingIds": [],
+    "totalBasis": "Budgeted subtotal",
     "furn": 798.88,
     "priced": 798.88
   },
@@ -36,6 +56,9 @@
     "tax": 4.94505,
     "cont": 5.994,
     "total": 70.87905,
+    "pending": 0,
+    "pendingIds": [],
+    "totalBasis": "Budgeted subtotal",
     "furn": 59.94,
     "priced": 59.94
   },
@@ -44,6 +67,9 @@
     "tax": 28.0368,
     "cont": 33.984,
     "total": 401.8608,
+    "pending": 0,
+    "pendingIds": [],
+    "totalBasis": "Budgeted subtotal",
     "furn": 339.84,
     "priced": 339.84
   },
@@ -52,6 +78,13 @@
     "tax": 6149.864325,
     "cont": 8654.381,
     "total": 101348.055325,
+    "pending": 3,
+    "pendingIds": [
+      "WSH01",
+      "WSH02",
+      "WSH03"
+    ],
+    "totalBasis": "Budgeted subtotal plus pending shade quotes",
     "furn": 57428.45,
     "priced": 63043.81
   },
@@ -60,6 +93,9 @@
     "tax": 811.6944,
     "cont": 983.872,
     "total": 11634.2864,
+    "pending": 0,
+    "pendingIds": [],
+    "totalBasis": "Budgeted subtotal",
     "furn": 6938.79,
     "priced": 9838.72
   },
@@ -68,6 +104,13 @@
     "tax": 6318.908475,
     "cont": 8859.283,
     "total": 103771.021475,
+    "pending": 3,
+    "pendingIds": [
+      "WSH01",
+      "WSH02",
+      "WSH03"
+    ],
+    "totalBasis": "Budgeted subtotal plus pending shade quotes",
     "furn": 57428.45,
     "priced": 65092.83
   },
@@ -76,6 +119,9 @@
     "tax": 980.73855,
     "cont": 1188.774,
     "total": 14057.25255,
+    "pending": 0,
+    "pendingIds": [],
+    "totalBasis": "Budgeted subtotal",
     "furn": 6938.79,
     "priced": 11887.74
   }

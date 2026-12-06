@@ -1,0 +1,106 @@
+{
+  "status": "passed locally and on published site anonymously",
+  "catalog": "selected-products-8",
+  "purchaseLines": 121,
+  "retailerPhotosDecoded": 117,
+  "physicalRoomsDecoded": 15,
+  "checks": [
+    "No active golf equipment, purchase controls or visible scope",
+    "Movie default and exclusive display recipes",
+    "Exact Decimal cost reconciliation",
+    "One table/four-plate pack/bin/leg kit/two-chair pack",
+    "New local additions and old local plan migration",
+    "Existing projection and other-room exclusions preserved",
+    "Old shared links do not auto-buy new purchases",
+    "New family choices link",
+    "15 room photos and117 retailer photos",
+    "26 editable printable picture labels",
+    "Mobile widths passed"
+  ],
+  "scenarioCosts": {
+    "default": {
+      "pre": 86543.81,
+      "tax": 6149.864325,
+      "cont": 8654.381,
+      "total": 101348.055325,
+      "furn": 57428.45,
+      "priced": 63043.81
+    },
+    "outside_movie_room": {
+      "pre": 76705.09,
+      "tax": 5338.169925,
+      "cont": 7670.509,
+      "total": 89713.768925,
+      "furn": 50489.66,
+      "priced": 53205.09
+    },
+    "upstairs_guest": {
+      "pre": 3858.49,
+      "tax": 318.325425,
+      "cont": 385.849,
+      "total": 4562.664425,
+      "furn": 3858.49,
+      "priced": 3858.49
+    },
+    "lego_station": {
+      "pre": 798.88,
+      "tax": 65.9076,
+      "cont": 79.888,
+      "total": 944.6756,
+      "furn": 798.88,
+      "priced": 798.88
+    },
+    "added_plush_bins": {
+      "pre": 59.94,
+      "tax": 4.94505,
+      "cont": 5.994,
+      "total": 70.87905,
+      "furn": 59.94,
+      "priced": 59.94
+    },
+    "elliott_storage": {
+      "pre": 339.84,
+      "tax": 28.0368,
+      "cont": 33.984,
+      "total": 401.8608,
+      "furn": 339.84,
+      "priced": 339.84
+    },
+    "cinema_tv": {
+      "pre": 86543.81,
+      "tax": 6149.864325,
+      "cont": 8654.381,
+      "total": 101348.055325,
+      "furn": 57428.45,
+      "priced": 63043.81
+    },
+    "room_tv": {
+      "pre": 9838.72,
+      "tax": 811.6944,
+      "cont": 983.872,
+      "total": 11634.2864,
+      "furn": 6938.79,
+      "priced": 9838.72
+    },
+    "cinema_projector": {
+      "pre": 88592.83,
+      "tax": 6318.908475,
+      "cont": 8859.283,
+      "total": 103771.021475,
+      "furn": 57428.45,
+      "priced": 65092.83
+    },
+    "room_projector": {
+      "pre": 11887.74,
+      "tax": 980.73855,
+      "cont": 1188.774,
+      "total": 14057.25255,
+      "furn": 6938.79,
+      "priced": 11887.74
+    }
+  },
+  "dataSHA256": "3239c00658be6979f5b85388f4cc68ee7207c007c4c59ba3b1f736fa95ceb587",
+  "verified_content_commit": "fed23b8a8424d5bd36a657b93b51c4282691a733",
+  "verified_on": "2026-12-06T08:37:15.439432-06:00",
+  "publicDataMatchesLocalBytes": true
+}
