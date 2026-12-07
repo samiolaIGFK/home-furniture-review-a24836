@@ -53,3 +53,5 @@ before modification; archive README records each. Current README, data, price/vi
 registers, budget scenarios and publication pointers repointed to catalog10.
 No Word twin or War Room receipt applies. Source camera matching and orientation
 review includes independent Astra review; source/model fit remains unmeasured.
+
+2026-12-07: Added the December8 visit checklist with room source pictures, measured-layout capture, movie/storage/shade fit checks, delivery route, inspector/document questions, device-local notes and export/print controls. Existing catalog10 prices, purchase choices and room images are unchanged.

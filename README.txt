@@ -1,5 +1,8 @@
 ROYAL CREST FAMILY FURNITURE PLAN — CURRENT CATALOG10
 Family link: https://samiolaigfk.github.io/home-furniture-review-a24836/?view=rooms
+Walkthrough field guide: walkthrough-checklist.html (mobile, print, local notes/export).
+Source: source/build_walkthrough.py and walkthrough-checklist-data.json.
+
 Current model: project-data.json. UI source: source/app.js and source/template.html.
 
 ROOM ANGLES
