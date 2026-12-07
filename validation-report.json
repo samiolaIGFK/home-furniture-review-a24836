@@ -26,5 +26,13 @@
   "dataSHA256": "c1f36a5fcee1737c804358ef6c8625b6a6ba8b9ebd8f1902a87bb6bc21ffbf75",
   "verified_content_commit": "a7e8d45d2ad936cd738aa83d37612574be00ffe8",
   "verified_on": "2026-12-06T09:18:07.993591-06:00",
-  "publicDataMatchesLocalBytes": true
+  "publicDataMatchesLocalBytes": true,
+  "walkthroughGuide": {
+    "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/walkthrough-checklist.html",
+    "status": "Published and verified anonymously",
+    "roomCards": 15,
+    "referencePhotos": 32,
+    "verifiedContentCommit": "66488fbfd1db0f2d10a68bbe66dc8610f629712a",
+    "verifiedOn": "2026-12-07T14:30:25.667078-06:00"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "url": "https://samiolaigfk.github.io/home-furniture-review-a24836/walkthrough-checklist.html",
   "purpose": "Furniture-planning capture for the December8 Royal Crest visit",
-  "status": "Local Chrome verification passed; public verification pending",
+  "status": "Published and verified anonymously",
   "roomCards": 15,
   "referencePhotos": 32,
   "catalogUnchanged": "selected-products-10",
@@ -19,5 +19,8 @@
     "walkthrough-checklist.html": "c5f29ddaa050c2a14c4353a7374b323b53196cbf1f941428a8ba44726cc92ec4",
     "walkthrough-checklist-data.json": "c1cb6b1972450a76bed6a1d67f8625c06b469f56827024d2aee0a66b6c6e850e",
     "source/build_walkthrough.py": "a168596e0e4d80cb3c11090781715bc1e24f57029b0d9cac66819b6a5405a71c"
-  }
+  },
+  "verifiedContentCommit": "66488fbfd1db0f2d10a68bbe66dc8610f629712a",
+  "verifiedOn": "2026-12-07T14:30:25.667078-06:00",
+  "publicFileMatchesLocalBytes": true
 }
